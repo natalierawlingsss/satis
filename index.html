@@ -138,6 +138,13 @@ p.thesis{font-size:1.21rem;line-height:1.54;max-width:72ch;margin:22px 0 4px;
         color:var(--ink)}
 p.thesis b{font-weight:600}
 @media (max-width:640px){ p.thesis{padding:18px 18px 19px;font-size:1.12rem} }
+.qband{margin:0 0 30px;padding:0 0 26px;max-width:82ch;
+        border-bottom:1px solid var(--rule-firm)}
+.qband .qq{font-family:var(--ui);font-weight:600;font-size:clamp(1.5rem,2.9vw,2.12rem);
+        line-height:1.16;letter-spacing:-.022em;color:var(--gap);margin:0 0 14px;max-width:26ch}
+.qband .qa{font-family:var(--serif);font-size:1.08rem;line-height:1.58;color:var(--soft);
+        margin:0;max-width:64ch}
+@media (max-width:640px){ .qband{margin:0 0 24px;padding:0 0 20px} }
 .bigband{position:relative;overflow:hidden;background:var(--mast);
         border-top:3px solid var(--gap);border-bottom:1px solid var(--mast-rule);
         padding:118px 0 122px}
@@ -449,6 +456,10 @@ details.d[open] .dbody{animation:dIn .3s cubic-bezier(.22,.68,.3,1)}
     <div class="num">01</div>
     <div class="body">
       <h2>Our mission</h2>
+      <div class="qband">
+        <p class="qq">If a drug is working, how much of it does a child actually need?</p>
+        <p class="qa">Nobody has established the answer, and the exposure these children receive for years was inherited from the diseases the drugs were originally developed for.</p>
+      </div>
       <p class="lead">Sirolimus and alpelisib have immensely improved the prognoses of children
       diagnosed with complex vascular malformations. Sirolimus is an mTOR inhibitor approved for the
       prophylaxis of organ rejection in renal transplantation and for lymphangioleiomyomatosis, and
@@ -965,6 +976,10 @@ L 622.08 152.424
     <div class="num">02</div>
     <div class="body">
       <h2>Our framework</h2>
+      <div class="qband">
+        <p class="qq">How do you estimate a dose that has never been measured?</p>
+        <p class="qa">By pooling the published patient records that already link measured concentrations to symptom control, and stating plainly what those records can and cannot support.</p>
+      </div>
       <p class="lead">We treat the minimum effective exposure as a quantity that can be estimated now,
       refined, and then tested prospectively. Our efforts are focused on three questions, starting
       with sirolimus, because it is titrated to a measured concentration, which makes exposure the
@@ -977,7 +992,7 @@ L 622.08 152.424
       within or above the range would establish the first disease-specific exposure target derived
       from treatment response. If the credible interval spans concentrations both below and within
       the current range, we will conclude that the published evidence is insufficient to resolve the
-      question and that prospective measurement of exposure and response response is needed. This consideration is critical, as there are four different trough
+      question and that prospective measurement of exposure and response is needed. This consideration is critical, as there are four different trough
       targets that have been used interchangeably.</p>
 
       <ol class="aims">
@@ -1037,6 +1052,10 @@ L 622.08 152.424
     <div class="num">03</div>
     <div class="body">
       <h2>What makes Satis Biosciences different</h2>
+      <div class="qband">
+        <p class="qq">Who answers how much, once everyone has answered which drug?</p>
+        <p class="qa">Drug repurposing establishes which molecule a child should receive, while the question of how much of it they need remains unanswered, and that is the question Satis Biosciences takes up.</p>
+      </div>
       <p class="lead">Computational drug repurposing is a mature and well-funded field. TxGNN, a
       graph foundation model built at Harvard Medical School, ranks candidate drugs across 17,080
       diseases,<sup class="r"><a href="#r14">14</a></sup> and ARPA-H has committed up to $76 million
@@ -1166,6 +1185,10 @@ L 622.08 152.424
     <div class="num">04</div>
     <div class="body">
       <h2>Study design and anticipated challenges</h2>
+      <div class="qband">
+        <p class="qq">What would make this estimate trustworthy, and what could undermine it?</p>
+        <p class="qa">Every inclusion criterion, prior and convergence threshold is fixed before any outcome data is examined, and each question is published alongside the limitation most likely to prevent a reliable answer.</p>
+      </div>
       <p class="lead">We preregister inclusion criteria, priors, convergence thresholds, and
       sensitivity analyses before reviewing outcome data. Two reviewers independently extract the
       data, and we report the model estimates and their uncertainty regardless of whether they
@@ -1293,6 +1316,10 @@ L 622.08 152.424
     <div class="num">05</div>
     <div>
       <h2>Why we need your help</h2>
+      <div class="qband">
+        <p class="qq">What would six months of funding actually produce?</p>
+        <p class="qa">A first estimate of the maintenance concentration associated with sustained disease control, reported with its credible interval, and reached without a laboratory, an ethics approval or a single newly recruited patient.</p>
+      </div>
       <p class="lead">We are three medical students seeking six months of funded analyst time and
       literature access to answer one question: does the published evidence justify testing a lower
       sirolimus trough target in children with vascular anomalies?</p>
