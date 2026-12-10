@@ -51,6 +51,7 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);
 .nav.ontop a.l:hover,.nav.ontop a.l.act{color:#f3f2f0}
 .nav.ontop a.l.act::after{background:var(--gap-lt)}
 .nav.ontop .prog{background:var(--gap-lt)}
+@media (max-width:1060px){ .nav-in{gap:17px} .nav a.l{font-size:.76rem} }
 @media (max-width:860px){ .nav a.l{display:none} .nav a.l.keep{display:inline} }
 
 .logo{width:18px;height:18px;vertical-align:-3.5px;margin-right:7px;fill:var(--ink)}
@@ -137,13 +138,23 @@ p.thesis{font-size:1.21rem;line-height:1.54;max-width:72ch;margin:22px 0 4px;
         color:var(--ink)}
 p.thesis b{font-weight:600}
 @media (max-width:640px){ p.thesis{padding:18px 18px 19px;font-size:1.12rem} }
-.bigpic{margin:30px 0 0;padding:22px 24px 24px;background:var(--panel);
-        border-left:3px solid var(--gap)}
-.bigpic .lab{font-family:var(--ui);font-size:.74rem;letter-spacing:.11em;text-transform:uppercase;
-        color:var(--gap);font-weight:650;margin:0 0 10px}
-.bigpic .q{font-family:var(--serif);font-size:1.1rem;line-height:1.4;color:var(--ink);
-        font-weight:500;margin:0 0 10px;max-width:66ch}
-.bigpic p.t{margin:0;font-size:.98rem;color:var(--soft);max-width:74ch}
+.bigband{position:relative;overflow:hidden;background:var(--mast);
+        border-top:3px solid var(--gap);border-bottom:1px solid var(--mast-rule);
+        padding:118px 0 122px}
+.bigband > .wrap{position:relative;z-index:1;display:grid;
+        grid-template-columns:124px minmax(0,1.18fr) minmax(0,1fr);gap:0 30px;align-items:start}
+.bigband .waves{height:100%;opacity:.7}
+.bigband .num{grid-column:1;grid-row:1;color:#f5bbad;padding-top:1.05em}
+.bigband .q{grid-column:2;grid-row:1;font-family:var(--ui);font-weight:600;
+        font-size:clamp(2.3rem,5.1vw,4.05rem);line-height:1.06;letter-spacing:-.03em;
+        color:#f4f6f7;margin:0;max-width:17ch}
+.bigband p.t{grid-column:3;grid-row:1;font-family:var(--serif);
+        font-size:clamp(1.14rem,1.45vw,1.34rem);line-height:1.58;
+        color:#d7dbe0;margin:14px 0 0 34px;max-width:44ch}
+@media (max-width:980px){ .bigband > .wrap{display:block} .bigband{padding:76px 0 80px}
+  .bigband .num{padding:0 0 14px} .bigband .q{max-width:15ch}
+  .bigband p.t{max-width:60ch;margin:30px 0 0} }
+@media (max-width:640px){ .bigband{padding:58px 0 62px} }
 .points{border-top:1px solid var(--rule);margin:24px 0 0}
 .point{border-bottom:1px solid var(--rule);padding:20px 0;display:grid;
        grid-template-columns:minmax(0,26ch) minmax(0,64ch);gap:8px 44px}
@@ -365,6 +376,7 @@ details.d[open] .dbody{animation:dIn .3s cubic-bezier(.22,.68,.3,1)}
     <a class="l" href="#mission">Our mission</a>
     <a class="l" href="#matters">Why it matters</a>
     <a class="l" href="#framework">Our framework</a>
+    <a class="l" href="#bigpicture">Big picture</a>
     <a class="l" href="#different">What&rsquo;s different</a>
     <a class="l" href="#process">Study design</a>
     <a class="l" href="#help">Why we need you</a>
@@ -997,18 +1009,28 @@ L 622.08 152.424
         </li>
       </ol>
 
-      <div class="bigpic">
-        <p class="lab">The big picture</p>
-        <p class="q">How could this framework guide dosing in other diseases?</p>
-        <p class="t">When a drug is repurposed for a new indication, the dose needed to sustain a
-        response may differ from the dose used in the original disease. The same framework could be
-        applied to other rare diseases treated with repurposed drugs: link measured drug
-        concentrations to longitudinal outcomes, estimate the exposure needed to maintain benefit,
-        and test that target in a prospective dosing trial.</p>
-      </div>
     </div>
   </div>
 </section>
+
+<aside class="bigband" id="bigpicture">
+  <div class="waves" aria-hidden="true">
+    <svg viewBox="0 0 2880 420" preserveAspectRatio="none">
+      <path class="w1" fill="var(--wave-a)" d="M0.0 181.5L18.0 182.0L36.0 181.7L54.0 180.6L72.0 178.7L90.0 176.1L108.0 172.9L126.0 169.2L144.0 164.9L162.0 160.3L180.0 155.4L198.0 150.4L216.0 145.4L234.0 140.5L252.0 135.9L270.0 131.5L288.0 127.7L306.0 124.4L324.0 121.7L342.0 119.7L360.0 118.5L378.0 118.0L396.0 118.3L414.0 119.4L432.0 121.3L450.0 123.9L468.0 127.1L486.0 130.8L504.0 135.1L522.0 139.7L540.0 144.6L558.0 149.6L576.0 154.6L594.0 159.5L612.0 164.1L630.0 168.5L648.0 172.3L666.0 175.6L684.0 178.3L702.0 180.3L720.0 181.5L738.0 182.0L756.0 181.7L774.0 180.6L792.0 178.7L810.0 176.1L828.0 172.9L846.0 169.2L864.0 164.9L882.0 160.3L900.0 155.4L918.0 150.4L936.0 145.4L954.0 140.5L972.0 135.9L990.0 131.5L1008.0 127.7L1026.0 124.4L1044.0 121.7L1062.0 119.7L1080.0 118.5L1098.0 118.0L1116.0 118.3L1134.0 119.4L1152.0 121.3L1170.0 123.9L1188.0 127.1L1206.0 130.8L1224.0 135.1L1242.0 139.7L1260.0 144.6L1278.0 149.6L1296.0 154.6L1314.0 159.5L1332.0 164.1L1350.0 168.5L1368.0 172.3L1386.0 175.6L1404.0 178.3L1422.0 180.3L1440.0 181.5L1458.0 182.0L1476.0 181.7L1494.0 180.6L1512.0 178.7L1530.0 176.1L1548.0 172.9L1566.0 169.2L1584.0 164.9L1602.0 160.3L1620.0 155.4L1638.0 150.4L1656.0 145.4L1674.0 140.5L1692.0 135.9L1710.0 131.5L1728.0 127.7L1746.0 124.4L1764.0 121.7L1782.0 119.7L1800.0 118.5L1818.0 118.0L1836.0 118.3L1854.0 119.4L1872.0 121.3L1890.0 123.9L1908.0 127.1L1926.0 130.8L1944.0 135.1L1962.0 139.7L1980.0 144.6L1998.0 149.6L2016.0 154.6L2034.0 159.5L2052.0 164.1L2070.0 168.5L2088.0 172.3L2106.0 175.6L2124.0 178.3L2142.0 180.3L2160.0 181.5L2178.0 182.0L2196.0 181.7L2214.0 180.6L2232.0 178.7L2250.0 176.1L2268.0 172.9L2286.0 169.2L2304.0 164.9L2322.0 160.3L2340.0 155.4L2358.0 150.4L2376.0 145.4L2394.0 140.5L2412.0 135.9L2430.0 131.5L2448.0 127.7L2466.0 124.4L2484.0 121.7L2502.0 119.7L2520.0 118.5L2538.0 118.0L2556.0 118.3L2574.0 119.4L2592.0 121.3L2610.0 123.9L2628.0 127.1L2646.0 130.8L2664.0 135.1L2682.0 139.7L2700.0 144.6L2718.0 149.6L2736.0 154.6L2754.0 159.5L2772.0 164.1L2790.0 168.5L2808.0 172.3L2826.0 175.6L2844.0 178.3L2862.0 180.3L2880.0 181.5L2880 420 L0 420 Z"/>
+      <path class="w2" fill="var(--wave-b)" d="M0.0 236.2L18.0 232.7L36.0 229.4L54.0 226.6L72.0 224.1L90.0 222.2L108.0 220.9L126.0 220.2L144.0 220.0L162.0 220.5L180.0 221.6L198.0 223.2L216.0 225.4L234.0 228.1L252.0 231.2L270.0 234.6L288.0 238.3L306.0 242.2L324.0 246.1L342.0 250.0L360.0 253.8L378.0 257.3L396.0 260.6L414.0 263.4L432.0 265.9L450.0 267.8L468.0 269.1L486.0 269.8L504.0 270.0L522.0 269.5L540.0 268.4L558.0 266.8L576.0 264.6L594.0 261.9L612.0 258.8L630.0 255.4L648.0 251.7L666.0 247.8L684.0 243.9L702.0 240.0L720.0 236.2L738.0 232.7L756.0 229.4L774.0 226.6L792.0 224.1L810.0 222.2L828.0 220.9L846.0 220.2L864.0 220.0L882.0 220.5L900.0 221.6L918.0 223.2L936.0 225.4L954.0 228.1L972.0 231.2L990.0 234.6L1008.0 238.3L1026.0 242.2L1044.0 246.1L1062.0 250.0L1080.0 253.8L1098.0 257.3L1116.0 260.6L1134.0 263.4L1152.0 265.9L1170.0 267.8L1188.0 269.1L1206.0 269.8L1224.0 270.0L1242.0 269.5L1260.0 268.4L1278.0 266.8L1296.0 264.6L1314.0 261.9L1332.0 258.8L1350.0 255.4L1368.0 251.7L1386.0 247.8L1404.0 243.9L1422.0 240.0L1440.0 236.2L1458.0 232.7L1476.0 229.4L1494.0 226.6L1512.0 224.1L1530.0 222.2L1548.0 220.9L1566.0 220.2L1584.0 220.0L1602.0 220.5L1620.0 221.6L1638.0 223.2L1656.0 225.4L1674.0 228.1L1692.0 231.2L1710.0 234.6L1728.0 238.3L1746.0 242.2L1764.0 246.1L1782.0 250.0L1800.0 253.8L1818.0 257.3L1836.0 260.6L1854.0 263.4L1872.0 265.9L1890.0 267.8L1908.0 269.1L1926.0 269.8L1944.0 270.0L1962.0 269.5L1980.0 268.4L1998.0 266.8L2016.0 264.6L2034.0 261.9L2052.0 258.8L2070.0 255.4L2088.0 251.7L2106.0 247.8L2124.0 243.9L2142.0 240.0L2160.0 236.2L2178.0 232.7L2196.0 229.4L2214.0 226.6L2232.0 224.1L2250.0 222.2L2268.0 220.9L2286.0 220.2L2304.0 220.0L2322.0 220.5L2340.0 221.6L2358.0 223.2L2376.0 225.4L2394.0 228.1L2412.0 231.2L2430.0 234.6L2448.0 238.3L2466.0 242.2L2484.0 246.1L2502.0 250.0L2520.0 253.8L2538.0 257.3L2556.0 260.6L2574.0 263.4L2592.0 265.9L2610.0 267.8L2628.0 269.1L2646.0 269.8L2664.0 270.0L2682.0 269.5L2700.0 268.4L2718.0 266.8L2736.0 264.6L2754.0 261.9L2772.0 258.8L2790.0 255.4L2808.0 251.7L2826.0 247.8L2844.0 243.9L2862.0 240.0L2880.0 236.2L2880 420 L0 420 Z"/>
+      <path class="w3" fill="var(--wave-c)" d="M0.0 319.5L18.0 322.1L36.0 324.9L54.0 327.9L72.0 330.9L90.0 333.8L108.0 336.7L126.0 339.4L144.0 341.9L162.0 344.0L180.0 345.9L198.0 347.3L216.0 348.3L234.0 348.9L252.0 349.0L270.0 348.6L288.0 347.8L306.0 346.5L324.0 344.9L342.0 342.8L360.0 340.5L378.0 337.9L396.0 335.1L414.0 332.1L432.0 329.1L450.0 326.2L468.0 323.3L486.0 320.6L504.0 318.1L522.0 316.0L540.0 314.1L558.0 312.7L576.0 311.7L594.0 311.1L612.0 311.0L630.0 311.4L648.0 312.2L666.0 313.5L684.0 315.1L702.0 317.2L720.0 319.5L738.0 322.1L756.0 324.9L774.0 327.9L792.0 330.9L810.0 333.8L828.0 336.7L846.0 339.4L864.0 341.9L882.0 344.0L900.0 345.9L918.0 347.3L936.0 348.3L954.0 348.9L972.0 349.0L990.0 348.6L1008.0 347.8L1026.0 346.5L1044.0 344.9L1062.0 342.8L1080.0 340.5L1098.0 337.9L1116.0 335.1L1134.0 332.1L1152.0 329.1L1170.0 326.2L1188.0 323.3L1206.0 320.6L1224.0 318.1L1242.0 316.0L1260.0 314.1L1278.0 312.7L1296.0 311.7L1314.0 311.1L1332.0 311.0L1350.0 311.4L1368.0 312.2L1386.0 313.5L1404.0 315.1L1422.0 317.2L1440.0 319.5L1458.0 322.1L1476.0 324.9L1494.0 327.9L1512.0 330.9L1530.0 333.8L1548.0 336.7L1566.0 339.4L1584.0 341.9L1602.0 344.0L1620.0 345.9L1638.0 347.3L1656.0 348.3L1674.0 348.9L1692.0 349.0L1710.0 348.6L1728.0 347.8L1746.0 346.5L1764.0 344.9L1782.0 342.8L1800.0 340.5L1818.0 337.9L1836.0 335.1L1854.0 332.1L1872.0 329.1L1890.0 326.2L1908.0 323.3L1926.0 320.6L1944.0 318.1L1962.0 316.0L1980.0 314.1L1998.0 312.7L2016.0 311.7L2034.0 311.1L2052.0 311.0L2070.0 311.4L2088.0 312.2L2106.0 313.5L2124.0 315.1L2142.0 317.2L2160.0 319.5L2178.0 322.1L2196.0 324.9L2214.0 327.9L2232.0 330.9L2250.0 333.8L2268.0 336.7L2286.0 339.4L2304.0 341.9L2322.0 344.0L2340.0 345.9L2358.0 347.3L2376.0 348.3L2394.0 348.9L2412.0 349.0L2430.0 348.6L2448.0 347.8L2466.0 346.5L2484.0 344.9L2502.0 342.8L2520.0 340.5L2538.0 337.9L2556.0 335.1L2574.0 332.1L2592.0 329.1L2610.0 326.2L2628.0 323.3L2646.0 320.6L2664.0 318.1L2682.0 316.0L2700.0 314.1L2718.0 312.7L2736.0 311.7L2754.0 311.1L2772.0 311.0L2790.0 311.4L2808.0 312.2L2826.0 313.5L2844.0 315.1L2862.0 317.2L2880.0 319.5L2880 420 L0 420 Z"/>
+    </svg>
+  </div>
+  <div class="wrap">
+    <div class="num">The big<br>picture</div>
+    <h2 class="q">How could this framework guide dosing in other diseases?</h2>
+    <p class="t">When a drug is repurposed for a new indication, the dose needed to sustain a
+    response may differ from the dose used in the original disease. The same framework could be
+    applied to other rare diseases treated with repurposed drugs: link measured drug
+    concentrations to longitudinal outcomes, estimate the exposure needed to maintain benefit,
+    and test that target in a prospective dosing trial.</p>
+  </div>
+</aside>
 
 <section id="different">
   <div class="wrap sec">
@@ -1443,7 +1465,7 @@ L 622.08 152.424
   /* ---- 1. blocks rise into place as you reach them ---- */
   if (HAS_IO && !REDUCE) {
     var blocks = [].slice.call(document.querySelectorAll(
-      ".mast .wrap > *, .sec > div > *"
+      ".mast .wrap > *, .sec > div > *, .bigband .wrap > *"
     )).filter(function(el){ return el.className !== "num"; });
     var io = new IntersectionObserver(function(entries){
       entries.forEach(function(e){
