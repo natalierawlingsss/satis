@@ -1,0 +1,1647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Satis</title>
+<meta name="description" content="Sirolimus works. How low can the dose go? Satis Bio is identifying the lowest blood level that keeps vascular malformations under control, so clinicians know when the dose can come down. Harvard Medical School.">
+<meta name="author" content="Natalie Rawlings">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Satis Bio &mdash; sirolimus works. How low can the dose go?">
+<meta property="og:description" content="Children whose vascular malformations respond to sirolimus can stay on treatment for years. A 2026 study linked blood levels of the drug to the risk of toxicity. At Satis Bio, we are working to identify the lowest level that keeps the disease under control.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20x='1'%20y='6'%20width='6'%20height='21'%20fill='%23101317'/%3E%3Crect%20x='10'%20y='12'%20width='6'%20height='15'%20fill='%23101317'/%3E%3Crect%20x='19'%20y='18'%20width='6'%20height='9'%20fill='%239c3324'/%3E%3Crect%20x='25'%20y='18'%20width='6'%20height='2.5'%20fill='%239c3324'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Inter+Tight:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#fbfaf8; --ink:#101317; --soft:#5f656b; --faint:#8d9299;
+  --rule:#e4e1da; --rule-firm:#c2bdb3; --panel:#f3f1ec;
+  --known:#16503f; --known-soft:rgba(22,80,63,.085);
+  --gap:#9c3324; --gap-soft:rgba(156,51,36,.08);
+  --gap-lt:#e0705c; --mast:#2a2e34; --mast-rule:#3a3f46;
+  --serif:"Spectral",Georgia,"Times New Roman",serif;
+  --ui:"Inter Tight",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);
+     font-size:17px;line-height:1.62;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1160px;margin:0 auto;padding:0 32px}
+@media (max-width:640px){ .wrap{padding:0 20px} body{font-size:16.5px} }
+
+.nav{position:sticky;top:0;z-index:30;background:rgba(251,250,248,.94);
+     backdrop-filter:saturate(150%) blur(8px);border-bottom:1px solid var(--rule)}
+.nav-in{display:flex;align-items:baseline;gap:26px;padding:13px 0}
+.mark{font-family:var(--mono);font-weight:500;font-size:.92rem;letter-spacing:.015em;
+      color:var(--ink);text-decoration:none}
+.mark span{color:var(--gap)}
+.nav .sp{margin-left:auto}
+.nav a.l{font-family:var(--ui);font-size:.8rem;color:var(--soft);text-decoration:none}
+.nav a.l:hover{color:var(--ink)}
+.nav.ontop{background:rgba(42,46,52,.93);border-bottom-color:var(--mast-rule)}
+.nav.ontop .mark{color:#f3f2f0}
+.nav.ontop .logo{fill:#f3f2f0}
+.nav.ontop .logo .a{fill:var(--gap-lt)}
+.nav.ontop a.l{color:#a3a9b0}
+.nav.ontop a.l:hover,.nav.ontop a.l.act{color:#f3f2f0}
+.nav.ontop a.l.act::after{background:var(--gap-lt)}
+.nav.ontop .prog{background:var(--gap-lt)}
+@media (max-width:860px){ .nav a.l{display:none} .nav a.l.keep{display:inline} }
+
+.logo{width:18px;height:18px;vertical-align:-3.5px;margin-right:7px;fill:var(--ink)}
+.logo .a{fill:var(--gap)}
+
+.mast{padding:76px 0 66px;background:var(--mast);border-bottom:1px solid var(--mast-rule)}
+.mast .kicker{color:#a3a9b0}
+.mast .kicker b{color:var(--gap-lt)}
+.mast .scititle{color:#b4b9bf}
+.mast .standfirst{color:#c3c8ce}
+.mast .byline{color:#9aa1a9}
+.mast .byline b{color:#d6d9dc}
+.mast sup.r a{color:var(--gap-lt)}
+.mast .wrap{display:grid;grid-template-columns:minmax(0,1fr) 344px;gap:0 54px;align-items:start}
+.mast .wrap > *{grid-column:1}
+.mast .mfig{grid-column:2;grid-row:1/span 40;margin:6px 0 0}
+.mast .mfig svg{display:block;width:100%;height:auto}
+.mast .mfig figcaption{font-family:var(--ui);font-size:.78rem;line-height:1.45;
+        color:#9aa1a9;margin:14px 0 0;max-width:40ch}
+@media (max-width:980px){ .mast .wrap{display:block}
+  .mast .mfig{max-width:344px;margin:40px 0 0} }
+.kicker{font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;
+        color:var(--soft);margin:0 0 24px}
+.kicker b{color:var(--gap);font-weight:inherit}
+h1{font-family:var(--serif);font-weight:500;font-size:clamp(2.1rem,4.6vw,3.1rem);line-height:1.12;
+   letter-spacing:-.02em;margin:0 0 20px;max-width:24ch}
+.mast h1{font-family:var(--ui);font-weight:600;font-size:clamp(1.65rem,3.3vw,2.45rem);
+          color:var(--gap-lt);
+          line-height:1.18;letter-spacing:-.022em;max-width:30ch;margin:0 0 14px}
+.mast h1 span{display:block}
+.scititle{font-family:var(--serif);font-size:clamp(.98rem,1.7vw,1.1rem);font-style:italic;
+          font-weight:400;color:var(--soft);max-width:60ch;margin:0 0 26px;line-height:1.45}
+.standfirst{font-size:clamp(1.05rem,2vw,1.22rem);line-height:1.52;color:var(--soft);
+            max-width:66ch;margin:0 0 34px;font-weight:300}
+.byline{font-family:var(--ui);font-size:.82rem;color:var(--faint);
+        display:flex;flex-wrap:wrap;gap:8px 20px}
+.byline b{color:var(--soft);font-weight:550}
+
+section{padding:62px 0;border-bottom:1px solid var(--rule)}
+.sec{display:grid;grid-template-columns:124px minmax(0,1fr);gap:0 30px;align-items:start}
+.num{font-family:var(--mono);font-size:.66rem;color:var(--faint);padding-top:.7em;
+     letter-spacing:.1em;text-transform:uppercase;line-height:1.5}
+h2{font-family:var(--serif);font-weight:500;font-size:clamp(1.45rem,2.8vw,1.95rem);line-height:1.2;
+   letter-spacing:-.016em;margin:0 0 20px;max-width:34ch}
+h3{font-family:var(--ui);font-weight:600;font-size:.93rem;margin:0 0 7px;color:var(--ink)}
+p{margin:0 0 16px;max-width:82ch}
+p:last-child{margin-bottom:0}
+.body{max-width:82ch}
+.lead{font-size:1.06rem;line-height:1.62}
+@media (max-width:860px){ .sec{grid-template-columns:1fr} .num{padding:0 0 10px} }
+
+sup.r{font-family:var(--ui);font-size:.62em;font-weight:600;line-height:0;vertical-align:super}
+sup.r a{color:var(--gap);text-decoration:none;padding:0 .5px}
+sup.r a:hover{text-decoration:underline}
+
+/* aims */
+.aims{counter-reset:a;margin:26px 0 0;padding:0;list-style:none}
+.aims li{counter-increment:a;border-top:1px solid var(--rule);padding:20px 0}
+.aims li:last-child{border-bottom:1px solid var(--rule)}
+.aims h3::before{content:counter(a) ". ";color:var(--gap);font-weight:700}
+.aims p{margin:0;font-size:.98rem;color:var(--soft);max-width:74ch}
+.aims .meta{margin-top:8px;font-family:var(--ui);font-size:.84rem;color:var(--faint)}
+.aims .meta b{color:var(--soft);font-weight:550}
+
+/* generic two-column point rows */
+.bigpic{margin:30px 0 0;padding:22px 24px 24px;background:var(--panel);
+        border-left:3px solid var(--gap)}
+.bigpic .lab{font-family:var(--ui);font-size:.74rem;letter-spacing:.11em;text-transform:uppercase;
+        color:var(--gap);font-weight:650;margin:0 0 10px}
+.bigpic .q{font-family:var(--serif);font-size:1.1rem;line-height:1.4;color:var(--ink);
+        font-weight:500;margin:0 0 10px;max-width:66ch}
+.bigpic p.t{margin:0;font-size:.98rem;color:var(--soft);max-width:74ch}
+.points{border-top:1px solid var(--rule);margin:24px 0 0}
+.point{border-bottom:1px solid var(--rule);padding:20px 0;display:grid;
+       grid-template-columns:minmax(0,26ch) minmax(0,64ch);gap:8px 44px}
+.point p{margin:0;font-size:.97rem;color:var(--soft)}
+@media (max-width:860px){ .point{grid-template-columns:1fr} }
+
+/* figures */
+figure{margin:0}
+.figtop{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 18px;margin:0 0 16px}
+.figlab{font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--faint)}
+.figttl{font-family:var(--ui);font-weight:600;font-size:.95rem}
+.toggle{display:flex;margin-left:auto;border:1px solid var(--rule-firm);border-radius:2px;overflow:hidden}
+.toggle button{font-family:var(--ui);font-size:.76rem;font-weight:500;padding:6px 13px;
+  background:transparent;color:var(--soft);border:0;cursor:pointer}
+.toggle button+button{border-left:1px solid var(--rule-firm)}
+.toggle button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.figbox{border:1px solid var(--rule);background:#fff;padding:18px 16px;border-radius:3px}
+svg.mplfig{display:block;width:100%;height:auto}
+svg.mplfig text{font-family:var(--ui) !important}
+svg.mplfig text[style*="monospace"],svg.mplfig text[font-family*="monospace"]{font-family:var(--mono) !important}
+svg.fig text{font-family:var(--ui);fill:var(--soft)}
+figcaption{font-size:.86rem;line-height:1.56;color:var(--soft);max-width:92ch;margin:16px 0 0}
+figcaption b{color:var(--ink);font-weight:500}
+
+/* vignette */
+.vignette{border-left:2px solid var(--gap);padding:2px 0 2px 24px;margin:0 0 28px}
+.vignette p{font-size:1.04rem;line-height:1.6;margin:0 0 11px;max-width:72ch}
+.vignette .attrib{font-family:var(--ui);font-size:.81rem;color:var(--faint);margin:0}
+.vignette .attrib a{color:var(--gap);text-decoration:none;font-family:var(--mono);font-size:.9em}
+
+/* budget / stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(172px,1fr));gap:1px;
+       background:var(--rule);border:1px solid var(--rule);margin:26px 0 0}
+.stat{background:var(--paper);padding:19px}
+.stat .v{font-family:var(--ui);font-weight:600;font-size:1.6rem;letter-spacing:-.025em;
+         line-height:1;margin:0 0 8px}
+.stat .k{font-size:.83rem;line-height:1.45;color:var(--soft);margin:0}
+.stat.alert .v{color:var(--gap)}
+.stat.good .v{color:var(--known)}
+
+ol.refs{margin:0;padding:0 0 0 1.5em;max-width:92ch}
+ol.refs li{font-size:.87rem;line-height:1.54;color:var(--soft);margin:0 0 11px}
+ol.refs li b{color:var(--ink);font-weight:500}
+ol.refs a{color:var(--gap);text-decoration:none;font-family:var(--mono);font-size:.85em}
+
+#contact{border-bottom:0}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:620px;margin:24px 0 0}
+.f-wide{grid-column:1/-1}
+label{display:block;font-family:var(--ui);font-size:.73rem;font-weight:550;letter-spacing:.02em;
+      text-transform:uppercase;color:var(--faint);margin:0 0 5px}
+input,select,textarea{width:100%;font-family:var(--ui);font-size:.93rem;color:var(--ink);
+  background:#fff;border:1px solid var(--rule-firm);border-radius:2px;padding:9px 11px}
+textarea{min-height:100px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--ink);outline-offset:-2px}
+.btn{font-family:var(--ui);font-size:.87rem;font-weight:550;background:var(--ink);color:var(--paper);
+  border:1px solid var(--ink);border-radius:2px;padding:10px 20px;cursor:pointer;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--ink)}
+#out{display:none;margin:20px 0 0;max-width:620px}
+#out.on{display:block}
+#outt{font-family:var(--mono);font-size:.79rem;line-height:1.56;white-space:pre-wrap;
+  background:var(--panel);border:1px solid var(--rule);border-radius:2px;padding:15px;
+  margin:0 0 12px;max-height:280px;overflow:auto}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+#cs{font-family:var(--ui);font-size:.82rem;color:var(--soft)}
+a.mail{font-family:var(--mono);font-size:.88rem;color:var(--gap);text-decoration:none}
+footer{padding:36px 0 58px;font-family:var(--ui);font-size:.79rem;color:var(--faint);line-height:1.6;
+       border-top:1px solid var(--rule)}
+footer p{max-width:76ch;margin:0 0 7px}
+footer .fmark{font-family:var(--mono);font-weight:500;font-size:.95rem;letter-spacing:.015em;
+       color:var(--ink);margin:0 0 20px}
+footer .fmark .logo{width:20px;height:20px;vertical-align:-4px;margin-right:9px}
+/* --- bullets --- */
+ul.pts{margin:18px 0 0;padding:0;list-style:none;max-width:80ch}
+ul.pts li{position:relative;padding:0 0 0 24px;margin:0 0 13px;font-size:1.0rem;color:var(--soft)}
+ul.pts li::before{content:"";position:absolute;left:4px;top:.72em;width:7px;height:1.5px;
+                  background:var(--gap)}
+ul.pts li b{color:var(--ink);font-weight:550}
+ul.pts li:last-child{margin-bottom:0}
+
+/* --- feature section: the impact argument --- */
+.feature{background:var(--panel);border-bottom:1px solid var(--rule-firm)}
+.feature h2{font-size:clamp(1.7rem,3.4vw,2.3rem);max-width:30ch}
+.feature .lede{font-size:1.14rem;line-height:1.6;color:var(--ink);max-width:76ch;font-weight:300}
+
+/* --- dropdown detail blocks --- */
+details.d{border-top:1px solid var(--rule);padding:0}
+details.d:last-of-type{border-bottom:1px solid var(--rule)}
+details.d>summary{list-style:none;cursor:pointer;padding:17px 30px 17px 0;position:relative;
+      font-family:var(--ui);font-weight:600;font-size:.95rem;color:var(--ink)}
+details.d>summary::-webkit-details-marker{display:none}
+details.d>summary::after{content:"+";position:absolute;right:4px;top:15px;font-family:var(--mono);
+      font-size:1.05rem;color:var(--gap);font-weight:400}
+details.d[open]>summary::after{content:"\2212"}
+details.d>summary:hover{color:var(--gap)}
+details.d .dbody{padding:0 0 20px}
+details.d .dbody p{font-size:.98rem;color:var(--soft);max-width:76ch;margin:0 0 13px}
+details.d .dbody p:last-child{margin-bottom:0}
+details.d .dbody h4{font-family:var(--ui);font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;
+      color:var(--faint);font-weight:600;margin:0 0 7px}
+details.d .dbody .grp{margin:0 0 18px}
+details.d .dbody .grp:last-child{margin:0}
+
+/* --- side annotation --- */
+.annot{margin:30px 0 0;padding:20px 22px;border:1px solid var(--rule-firm);background:#fff}
+.annot .lab{font-family:var(--mono);font-size:.64rem;letter-spacing:.13em;text-transform:uppercase;
+      color:var(--gap);margin:0 0 10px}
+.annot p{font-size:.95rem;color:var(--soft);max-width:76ch;margin:0 0 12px}
+.annot p:last-child{margin:0}
+.annot b{color:var(--ink);font-weight:550}
+
+/* --- dose explorer --- */
+.dose{margin:30px 0 0;border:1px solid var(--rule-firm);background:#fff;padding:22px 24px 24px}
+.dose .dhead{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 18px;margin:0 0 4px}
+.dose .dlab{font-family:var(--mono);font-size:.66rem;letter-spacing:.13em;text-transform:uppercase;
+      color:var(--faint)}
+.dose .dttl{font-family:var(--ui);font-weight:600;font-size:.95rem}
+.dose .dsub{font-size:.9rem;color:var(--soft);margin:0 0 14px;max-width:78ch}
+.dose svg{display:block;width:100%;height:auto}
+.dose .ctl{display:flex;align-items:center;gap:16px;margin:12px 0 0}
+.dose input[type=range]{flex:1;accent-color:#9c3324;height:22px}
+.dose .read{font-family:var(--mono);font-size:1.02rem;color:var(--ink);min-width:9.5ch;
+      text-align:right;font-weight:500}
+.dose .read span{font-size:.7rem;color:var(--faint);margin-left:3px}
+.dcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1px;
+      background:var(--rule);border:1px solid var(--rule);margin:20px 0 0}
+.dcard{background:#fff;padding:16px 18px}
+.dcard .k{font-family:var(--ui);font-size:.76rem;letter-spacing:.04em;color:var(--faint);
+      margin:0 0 8px;font-weight:600}
+.dcard .v{font-family:var(--ui);font-size:1.02rem;font-weight:600;color:var(--ink);margin:0 0 6px;
+      line-height:1.3}
+.dcard .n{font-size:.87rem;color:var(--soft);margin:0;line-height:1.5}
+.dcard.unknown{background:var(--gap-soft)}
+.dcard.unknown .v{color:var(--gap)}
+.dose .note{font-size:.84rem;color:var(--faint);margin:16px 0 0;max-width:80ch;line-height:1.55}
+
+/* --- team line --- */
+.teamline{font-family:var(--ui);font-size:1.0rem;color:var(--ink);max-width:72ch}
+.teamline b{font-weight:600}
+h3.sub{font-family:var(--ui);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+       color:var(--faint);font-weight:600;margin:36px 0 13px}
+h3.step{font-family:var(--ui);font-size:1.14rem;font-weight:650;letter-spacing:-.012em;
+        color:var(--ink);margin:34px 0 12px}
+
+/* --- motion: blocks rise into place once, then stay --- */
+.rv{opacity:0;transform:translateY(16px);
+    transition:opacity .6s cubic-bezier(.22,.68,.3,1),transform .6s cubic-bezier(.22,.68,.3,1)}
+.rv.in{opacity:1;transform:none}
+
+/* --- reading progress and the section you are in --- */
+.nav .prog{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:var(--gap);
+    transition:width .1s linear}
+.nav a.l{position:relative;transition:color .18s ease}
+.nav a.l.act{color:var(--ink)}
+.nav a.l.act::after{content:"";position:absolute;left:0;right:0;bottom:-5px;height:1.5px;
+    background:var(--gap)}
+
+/* --- a reference you can read without leaving the sentence --- */
+.cite{position:absolute;z-index:60;background:var(--ink);color:#f3f2f0;font-family:var(--ui);
+    font-size:.79rem;line-height:1.46;padding:11px 14px;border-radius:3px;
+    box-shadow:0 8px 26px rgba(16,19,23,.2);opacity:0;visibility:hidden;pointer-events:none;
+    transition:opacity .16s ease}
+.cite.on{opacity:1;visibility:visible}
+sup.r a{border-radius:2px;transition:background .15s ease,color .15s ease}
+sup.r a:hover,sup.r a:focus{background:var(--gap);color:#fff;text-decoration:none;outline:none}
+
+/* --- dropdowns --- */
+details.d[open] .dbody{animation:dIn .3s cubic-bezier(.22,.68,.3,1)}
+@keyframes dIn{from{opacity:0;transform:translateY(-7px)}to{opacity:1;transform:none}}
+
+/* --- the unanswered panel keeps asking --- */
+@keyframes qpulse{0%,100%{opacity:.4}50%{opacity:1}}
+.dose #dq{animation:qpulse 2.8s ease-in-out infinite}
+.dose .play{font-family:var(--ui);font-size:.78rem;font-weight:600;color:var(--gap);
+    background:transparent;border:1px solid var(--rule-firm);border-radius:2px;
+    padding:7px 13px;cursor:pointer;white-space:nowrap;transition:background .18s ease}
+.dose .play:hover{background:var(--gap-soft)}
+.dose .play:focus-visible{outline:2px solid var(--gap);outline-offset:2px}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rv,.rv.in{opacity:1;transform:none;transition:none}
+  details.d[open] .dbody{animation:none}
+  .dose #dq{animation:none;opacity:1}
+  .nav .prog{transition:none}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav ontop">
+  <div class="wrap"><div class="nav-in">
+    <a class="mark" href="#top"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect x="1" y="6" width="6" height="21"/><rect x="10" y="12" width="6" height="15"/><rect class="a" x="19" y="18" width="6" height="9"/><rect class="a" x="25" y="18" width="6" height="2.5"/></svg>Satis</a>
+    <span class="sp"></span>
+    <a class="l" href="#mission">Our mission</a>
+    <a class="l" href="#matters">Why it matters</a>
+    <a class="l" href="#framework">Our framework</a>
+    <a class="l" href="#different">What&rsquo;s different</a>
+    <a class="l" href="#process">Study design</a>
+    <a class="l" href="#help">Why we need you</a>
+    <a class="l" href="#team">Team</a>
+    <a class="l keep" href="#contact">Contact</a>
+  </div></div>
+</nav>
+
+<header class="mast" id="top">
+  <div class="wrap">
+    <p class="kicker"><b>Satis Biosciences</b> &middot; Health Care &amp; Life Sciences</p>
+    <h1>Sirolimus works.<span>How low can the dose go?</span></h1>
+    <p class="scititle">Deriving the minimum effective dose for children on long-term targeted
+    therapy, beginning with vascular anomalies.</p>
+    <p class="standfirst">Children whose vascular malformations respond to sirolimus can stay on
+    treatment for years. A 2026 study linked blood levels of the drug to the risk of toxicity. At
+    Satis Bio, we&rsquo;re working to identify the lowest level that keeps the disease under
+    control, so clinicians can make better-informed decisions about when to lower the dose.</p>
+    <p class="byline">
+      <b>Natalie Rawlings &middot; Lucile Zhu &middot; Om Kar</b>
+      <span>Co-founders, Satis Biosciences</span><span>Harvard Medical School</span>
+      <span>Concept proposal</span>
+    </p>
+
+    <figure class="mfig">
+      <svg viewBox="0 0 344 372" role="img"
+           aria-label="A vertical scale of sirolimus trough concentration from 0 to 15 nanograms per
+           millilitre. Two narrow bands, 8.0 to 10.2 and 5.0 to 7.5, are marked as the windows derived
+           from measured toxicity. The whole region below 5.0 is empty and labelled not established.">
+        <text x="0" y="14" font-family="IBM Plex Mono, monospace" font-size="9.5"
+              letter-spacing="1.3" fill="#8d9299">SIROLIMUS TROUGH, ng/mL</text>
+        <line x1="44" y1="34" x2="44" y2="344" stroke="#50575f" stroke-width="1"/>
+        <g font-family="IBM Plex Mono, monospace" font-size="10" fill="#8d9299" text-anchor="end">
+          <line x1="38" y1="40" x2="44" y2="40" stroke="#50575f"/><text x="33" y="43.5">15</text>
+          <line x1="38" y1="140" x2="44" y2="140" stroke="#50575f"/><text x="33" y="143.5">10</text>
+          <line x1="38" y1="240" x2="44" y2="240" stroke="#50575f"/><text x="33" y="243.5">5</text>
+          <line x1="38" y1="340" x2="44" y2="340" stroke="#50575f"/><text x="33" y="343.5">0</text>
+        </g>
+        <rect x="60" y="136" width="172" height="44" fill="rgba(224,112,92,.17)"
+              stroke="#e0705c" stroke-width="1"/>
+        <rect x="60" y="190" width="172" height="50" fill="rgba(224,112,92,.17)"
+              stroke="#e0705c" stroke-width="1"/>
+        <g font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#e0705c">
+          <text x="242" y="161">8.0&#8211;10.2</text>
+          <text x="242" y="218">5.0&#8211;7.5</text>
+        </g>
+        <path d="M60 244 L52 244 L52 336 L60 336" fill="none" stroke="#e0705c" stroke-width="1"/>
+        <text x="66" y="276" font-family="IBM Plex Mono, monospace" font-size="9.5"
+              letter-spacing="1.3" fill="#e0705c">NOT ESTABLISHED</text>
+        <text x="66" y="300" font-family="Spectral, Georgia, serif" font-style="italic"
+              font-size="14" fill="#b4b9bf">the lowest exposure</text>
+        <text x="66" y="318" font-family="Spectral, Georgia, serif" font-style="italic"
+              font-size="14" fill="#b4b9bf">that limits disease</text>
+      </svg>
+      <figcaption>Both windows were derived from measured toxicity in 257 children.<sup
+        class="r"><a href="#r2">2</a></sup> Nothing below them has been estimated.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<section id="mission">
+  <div class="wrap sec">
+    <div class="num">01</div>
+    <div class="body">
+      <h2>Our mission</h2>
+      <p class="lead">Sirolimus and alpelisib have immensely improved the prognoses of children
+      diagnosed with complex vascular malformations. Sirolimus is an mTOR inhibitor approved for the
+      prophylaxis of organ rejection in renal transplantation and for lymphangioleiomyomatosis, and
+      is used off-label in vascular anomalies; alpelisib is a PI3K&alpha; inhibitor developed for
+      breast cancer that now carries an accelerated approval for severe <i>PIK3CA</i>-related
+      overgrowth spectrum in patients two years and older.<sup class="r"><a href="#r16">16</a>,<a href="#r17">17</a></sup>
+      These lesions are driven by post-zygotic activating variants in <i>PIK3CA</i> and the MAPK
+      pathway, so an inhibitor of that pathway acts on the mechanism of the disease rather than on
+      its consequences, and children who would once have faced repeated sclerotherapy, debulking
+      surgery, or a tracheotomy can now be treated with a drug that targets the lesion
+      directly.<sup class="r"><a href="#r4">4</a>,<a href="#r5">5</a></sup> Despite the positive
+      impact these medications have made for these patients, there remains an open question about
+      how much of a drug is necessary for children who are responding positively.</p>
+
+      <p>The importance of this question cannot be overstated. Lesions regrow when the drug is
+      withdrawn, so children must receive therapy for years: in the largest recent cohort study of
+      children with vascular malformations, those treated for two years or longer received therapy
+      for a median of 35 months. Critically, adverse effects accumulate over the course of
+      treatment, with mucositis, infection, metabolic disturbance and menstrual disturbance reported
+      in roughly half of all treated
+      patients.<sup class="r"><a href="#r1">1</a>,<a href="#r6">6</a>,<a href="#r10">10</a></sup> In
+      2026, a study of 257 children established for the first time the blood concentrations of
+      sirolimus that carry a risk of toxicity.<sup class="r"><a href="#r2">2</a></sup> However, no
+      study has ever established which blood concentration the disease requires in order to stay
+      controlled. <strong>At Satis Biosciences, we seek to bridge that gap, so that the treatment
+      team deciding whether to lower a child&rsquo;s dose is evidence-backed instead of relying
+      solely on an exposure target the drug brought with it from another
+      indication.</strong></p>
+
+      <h3 class="step" id="know">Here&rsquo;s what we know</h3>
+
+      <ul class="pts">
+        <li><b>The drugs are effective; the dose is inherited.</b> The 4&ndash;10 ng/mL sirolimus
+        trough target in routine use came from transplant immunosuppression, and alpelisib is given
+        to children as a flat 50 mg dose regardless of weight. Neither exposure target was derived
+        from efficacy in vascular anomalies.<sup class="r"><a href="#r1">1</a>,<a href="#r3">3</a></sup></li>
+        <li><b>There is no clear consensus on the minimum effective dose in the literature.</b> For
+        the same drug in the same disease, the literature reports 4&ndash;10, 5&ndash;15, 7&ndash;12
+        and 5.0&ndash;7.5 ng/mL as the interval to aim for. Only the last was derived from measured
+        data, and it was derived from
+        toxicity.<sup class="r"><a href="#r1">1</a>,<a href="#r2">2</a>,<a href="#r11">11</a>,<a href="#r12">12</a></sup></li>
+        <li><b>Exposure&ndash;toxicity is known; the dose has never been optimized against it.</b>
+        Half of the dose&ndash;response relationship now exists. Exposure&ndash;toxicity was
+        quantified in this population in 2026; exposure&ndash;efficacy has never been estimated in
+        it at all. We seek to close the gap between the exposure now known to harm and the exposure
+        still not known to work.</li>
+        <li><b>The current standard of care needs to be updated.</b> No published guideline states a
+        sirolimus exposure derived from response in this disease, so the target a child is held to
+        for years rests on evidence from transplantation. Until that number is estimated in vascular
+        anomalies, every decision to lower a dose is made without the one piece of evidence it
+        requires.</li>
+      </ul>
+
+      <h3 class="step" id="stepin">Here&rsquo;s where we step in</h3>
+
+      <p>The first estimate requires no new patients and no laboratory. Published patient-level
+      records already link measured sirolimus concentrations to symptom control over time, including
+      in children whose dose was deliberately reduced. Pooling those records in a Bayesian
+      hierarchical model yields a first estimate of the minimum effective exposure, with credible
+      intervals that state what the pooled data can and cannot
+      support.<sup class="r"><a href="#r9">9</a></sup></p>
+    </div>
+  </div>
+</section>
+
+<section id="matters" class="feature">
+  <div class="wrap sec">
+    <div class="num">Why it<br>matters</div>
+    <div>
+      <h2>If the drug is working, nobody can tell you how little of it a child needs</h2>
+      <p class="lede">A child who responds to sirolimus will most likely be taking it for years, and
+      the harm that accumulates across those years is now measurable at any given blood
+      concentration. The benefit at that same concentration is not measurable at all, because it has
+      never been estimated.</p>
+
+      <p>This has direct clinical consequences; when a family asks whether their child can take less
+      of a drug that is visibly working, the honest answer today is that nobody knows, and so the
+      dose usually stays where it is. The same imbalance in the evidence exists in every disease
+      where an approved drug was moved into a new indication and brought its exposure target along
+      with it, as sirolimus has in Evans syndrome and tacrolimus has in steroid-dependent nephrotic
+      syndrome. The method we are building for vascular anomalies can therefore extend to other
+      conditions with similar evidence gaps.</p>
+
+      <div class="dose">
+        <div class="dhead">
+          <span class="dlab">Interactive</span>
+          <span class="dttl">Slide the sirolimus trough concentration</span>
+        </div>
+        <p class="dsub">The upper panel is what the literature can tell a clinician about harm. The
+        lower panel is what it can tell them about benefit.</p>
+        <svg viewBox="0 0 720 392" role="img" aria-label="Two stacked panels against sirolimus trough concentration. The upper panel shows a schematic curve of adverse-reaction risk rising with concentration, with the two published toxicity-derived windows shaded. The lower panel, for the probability that disease response is maintained, is empty because no published estimate exists.">
+          <style>
+            .ax{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11px;fill:#8d9299}
+            .pt{font-family:"Inter Tight",system-ui,sans-serif;font-size:12.5px;font-weight:600;fill:#101317}
+            .pu{font-family:"Inter Tight",system-ui,sans-serif;font-size:11px;fill:#8d9299}
+            .wl{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:10px;fill:#9c3324}
+            .empty{font-family:"Inter Tight",system-ui,sans-serif;font-size:13px;font-weight:600;fill:#9c3324}
+            .empty2{font-family:"Inter Tight",system-ui,sans-serif;font-size:11.5px;fill:#5f656b}
+          </style>
+          <defs>
+            <pattern id="hatch" width="7" height="7" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+              <line x1="0" y1="0" x2="0" y2="7" stroke="#d8d4cb" stroke-width="1"/>
+            </pattern>
+          </defs>
+
+          <text x="78" y="30" class="pt">Risk of an adverse reaction</text>
+          <text x="297" y="30" class="pu">schematic &mdash; direction only, not a fitted model</text>
+    <line x1="78" y1="140.0" x2="690" y2="140.0" stroke="#e4e1da" stroke-width="1"/>
+    <line x1="78" y1="110.0" x2="690" y2="110.0" stroke="#e4e1da" stroke-width="1"/>
+    <line x1="78" y1="80.0" x2="690" y2="80.0" stroke="#e4e1da" stroke-width="1"/>
+    <line x1="78" y1="50.0" x2="690" y2="50.0" stroke="#e4e1da" stroke-width="1"/>
+          <rect x="282.0" y="50" width="102.0" height="120" fill="rgba(156,51,36,.09)"/>
+          <rect x="404.4" y="50" width="89.8" height="120" fill="rgba(156,51,36,.09)"/>
+          <text x="333" y="64" text-anchor="middle" class="wl">5.0&ndash;7.5</text>
+          <text x="449" y="64" text-anchor="middle" class="wl">8.0&ndash;10.2</text>
+          <polyline points="78.0,169.6 83.1,169.5 88.2,169.5 93.3,169.5 98.4,169.4 103.5,169.4 108.6,169.3 113.7,169.3 118.8,169.2 123.9,169.1 129.0,169.1 134.1,169.0 139.2,168.9 144.3,168.8 149.4,168.7 154.5,168.6 159.6,168.5 164.7,168.4 169.8,168.3 174.9,168.1 180.0,168.0 185.1,167.8 190.2,167.6 195.3,167.4 200.4,167.2 205.5,167.0 210.6,166.8 215.7,166.5 220.8,166.3 225.9,166.0 231.0,165.7 236.1,165.3 241.2,164.9 246.3,164.6 251.4,164.1 256.5,163.7 261.6,163.2 266.7,162.7 271.8,162.1 276.9,161.5 282.0,160.9 287.1,160.2 292.2,159.5 297.3,158.7 302.4,157.9 307.5,157.0 312.6,156.1 317.7,155.1 322.8,154.0 327.9,152.9 333.0,151.8 338.1,150.5 343.2,149.2 348.3,147.8 353.4,146.4 358.5,144.9 363.6,143.3 368.7,141.6 373.8,139.9 378.9,138.1 384.0,136.2 389.1,134.3 394.2,132.3 399.3,130.3 404.4,128.2 409.5,126.0 414.6,123.8 419.7,121.6 424.8,119.3 429.9,117.0 435.0,114.7 440.1,112.3 445.2,110.0 450.3,107.7 455.4,105.3 460.5,103.0 465.6,100.7 470.7,98.4 475.8,96.2 480.9,94.0 486.0,91.8 491.1,89.7 496.2,87.7 501.3,85.7 506.4,83.8 511.5,81.9 516.6,80.1 521.7,78.4 526.8,76.7 531.9,75.1 537.0,73.6 542.1,72.2 547.2,70.8 552.3,69.5 557.4,68.2 562.5,67.1 567.6,66.0 572.7,64.9 577.8,63.9 582.9,63.0 588.0,62.1 593.1,61.3 598.2,60.5 603.3,59.8 608.4,59.1 613.5,58.5 618.6,57.9 623.7,57.3 628.8,56.8 633.9,56.3 639.0,55.9 644.1,55.4 649.2,55.1 654.3,54.7 659.4,54.3 664.5,54.0 669.6,53.7 674.7,53.5 679.8,53.2 684.9,53.0 690.0,52.8" fill="none" stroke="#101317" stroke-width="2" stroke-linejoin="round"/>
+          <line x1="78" y1="170" x2="690" y2="170" stroke="#5f656b" stroke-width="1.2"/>
+          <line x1="78" y1="50" x2="78" y2="170" stroke="#5f656b" stroke-width="1.2"/>
+          <text x="70" y="174" text-anchor="end" class="ax">lower</text>
+          <text x="70" y="54" text-anchor="end" class="ax">higher</text>
+          <text x="186" y="190" class="pu">Shaded: the two windows derived from measured toxicity data in 257 children</text>
+
+          <text x="78" y="214" class="pt">Chance the response is maintained</text>
+          <text x="329" y="214" class="pu">no published estimate exists</text>
+          <rect x="78" y="230" width="612" height="100" fill="url(#hatch)" stroke="#c2bdb3" stroke-width="1" stroke-dasharray="4 4"/>
+          <text x="384" y="272" text-anchor="middle" class="empty">Never estimated</text>
+          <text x="384" y="292" text-anchor="middle" class="empty2">No study has related sirolimus exposure to sustained disease control in this population.</text>
+    <line x1="78.0" y1="330" x2="78.0" y2="335" stroke="#8d9299" stroke-width="1"/>
+    <text x="78.0" y="348" text-anchor="middle" class="ax">0</text>
+    <line x1="180.0" y1="330" x2="180.0" y2="335" stroke="#8d9299" stroke-width="1"/>
+    <text x="180.0" y="348" text-anchor="middle" class="ax">2.5</text>
+    <line x1="282.0" y1="330" x2="282.0" y2="335" stroke="#8d9299" stroke-width="1"/>
+    <text x="282.0" y="348" text-anchor="middle" class="ax">5</text>
+    <line x1="384.0" y1="330" x2="384.0" y2="335" stroke="#8d9299" stroke-width="1"/>
+    <text x="384.0" y="348" text-anchor="middle" class="ax">7.5</text>
+    <line x1="486.0" y1="330" x2="486.0" y2="335" stroke="#8d9299" stroke-width="1"/>
+    <text x="486.0" y="348" text-anchor="middle" class="ax">10</text>
+    <line x1="588.0" y1="330" x2="588.0" y2="335" stroke="#8d9299" stroke-width="1"/>
+    <text x="588.0" y="348" text-anchor="middle" class="ax">12.5</text>
+    <line x1="690.0" y1="330" x2="690.0" y2="335" stroke="#8d9299" stroke-width="1"/>
+    <text x="690.0" y="348" text-anchor="middle" class="ax">15</text>
+          <text x="384" y="372" text-anchor="middle" class="pu">Sirolimus whole-blood trough concentration (ng/mL)</text>
+
+          <line id="dcur" x1="505" y1="44" x2="505" y2="176" stroke="#9c3324" stroke-width="1.5"/>
+          <line id="dcur2" x1="505" y1="224" x2="505" y2="336" stroke="#9c3324" stroke-width="1.5"/>
+          <circle id="dmark" cx="505" cy="100" r="5" fill="#9c3324" stroke="#fff" stroke-width="1.5"/>
+          <text id="dq" x="505" y="320" text-anchor="middle" style="font-family:'IBM Plex Mono',monospace;font-size:17px;fill:#9c3324;font-weight:600">?</text>
+        </svg>
+        <div class="ctl">
+          <input id="dsl" type="range" min="1" max="15" step="0.1" value="9"
+                 aria-label="Sirolimus trough concentration in nanograms per millilitre">
+          <span class="read"><b id="dval">9.0</b><span>ng/mL</span></span>
+        </div>
+        <div class="dcards">
+          <div class="dcard">
+            <p class="k">Where this sits for harm</p>
+            <p class="v" id="dc1">In the upper published window</p>
+            <p class="n" id="dc1n">8.0&ndash;10.2 ng/mL, one of the two windows the 2026 safety analysis derived from measured adverse-reaction data.</p>
+          </div>
+          <div class="dcard unknown">
+            <p class="k">Where this sits for benefit</p>
+            <p class="v">No published estimate</p>
+            <p class="n">Nothing in the literature says how likely it is that a child&rsquo;s disease stays controlled at this exposure. That is the quantity we were founded to estimate.</p>
+          </div>
+          <div class="dcard">
+            <p class="k">What a treating team can conclude today</p>
+            <p class="v" id="dc3">Within the upper published window.</p>
+            <p class="n" id="dc3n">Adverse effects are documented across this range, and many children are maintained here for years because no lower exposure has been shown to be enough.</p>
+          </div>
+        </div>
+        <p class="note">The adverse-reaction curve is drawn to show direction and is explicitly not a
+        fitted model; the shaded intervals are the published windows derived from measured toxicity
+        data.<sup class="r"><a href="#r2">2</a></sup> The lower panel is empty because the
+        corresponding efficacy relationship has never been estimated in this population. The
+        contrast between these two panels is the gap Satis Biosciences was built to close.</p>
+      </div>
+      <div class="vignette" style="margin:28px 0">
+        <p>In the series that first described the airway response to sirolimus in complex pediatric
+        lymphatic malformations, one child&rsquo;s airway disease was severe enough to require a
+        tracheotomy and was reduced on treatment, and a second child, treated earlier, avoided a
+        tracheotomy altogether. When treatment was withdrawn, the lesion regrew.
+        <strong>Everything that followed for those children, how long they remained on the drug and
+        at what concentration, was decided without any estimate of the exposure their response
+        actually required.</strong></p>
+        <p class="attrib">Alemi AS, Rosbe KW, Chan DK, Meyer AK. <i>Int J Pediatr Otorhinolaryngol</i>
+        2015;79:2466&ndash;9. <a href="https://doi.org/10.1016/j.ijporl.2015.10.031">10.1016/j.ijporl.2015.10.031</a></p>
+      </div>
+      <figure style="margin-top:26px">
+        <div class="figtop">
+          <span class="figlab">Figure 1</span>
+          <span class="figttl">Four published trough targets, one drug, one disease</span>
+        </div>
+        <div class="figbox">
+<svg class="mplfig" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 691.2 208.8" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:c2pa="http://c2pa.org/manifest">
+ <metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpjMzgyMDUxYy00YjFiLTRkN2QtOTQzNi04ODE1NjdkYjJjYmYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaHh9MxineXjA9wnlkmTuZXEAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoyODlmMTc1OS04MWM4LTQ2MTMtOWFmNi0zN2QzMzUxODgxNzVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoZ7EgMPpOPQ7WHC8Xc1Q/ggAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggHOSoWnJirJ+ax3f1DBgN8Ns5Z2v0jUCrT0tExgrwBP+kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaO2FlQZIvCsrhJ9UyNc+OCcAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIFDfHskUK8HEj8vBLKxUqPH4G/U6qS96H4/a/nkt4rrTZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GQF5Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmMzODIwNTFjLTRiMWItNGQ3ZC05NDM2LTg4MTU2N2RiMmNiZi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmUxNmZhMDNmLTI1NzItNGUxMS1hNzM4LWRhZDBjMTM0ZWRhNnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAc5KhacmKsn5rHd/UMGA3w2zlna/SNQKtPS0TGCvAE/6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg+xN2rjiSlTfPfgnsb6PAoJVO2gX9x+uAfJK6/0ObDeyiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgglxx+O8NO751lChgS8/n7Y1veQQJY4pD+qHB5dJ2P/Bx0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQF0pt5Jumq1BsUlgkhdlfPB6OnO33GxeExL8/gyZOn+zsDKJVg6OfsOMZsvw3byyZBo2+vkduVmLHKkI/+tMufM=</c2pa:manifest>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-08T21:24:16.848759</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="f2-figure_1">
+  <g id="f2-patch_1">
+   <path d="M 0 208.8 
+L 691.2 208.8 
+L 691.2 0 
+L 0 0 
+L 0 208.8 
+z
+" style="fill: none"/>
+  </g>
+  <g id="f2-axes_1">
+   <g id="f2-patch_2">
+    <path d="M 176.256 152.424 
+L 622.08 152.424 
+L 622.08 12.528 
+L 176.256 12.528 
+L 176.256 152.424 
+z
+" style="fill: none"/>
+   </g>
+   <g id="f2-line2d_1">
+    <path d="M 176.256 34.784182 
+L 622.08 34.784182 
+" clip-path="url(#f2-pd5b5eefbb5)" style="fill: none; stroke: #e4e1da; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="f2-line2d_2">
+    <path d="M 176.256 66.578727 
+L 622.08 66.578727 
+" clip-path="url(#f2-pd5b5eefbb5)" style="fill: none; stroke: #e4e1da; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="f2-line2d_3">
+    <path d="M 176.256 98.373273 
+L 622.08 98.373273 
+" clip-path="url(#f2-pd5b5eefbb5)" style="fill: none; stroke: #e4e1da; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="f2-line2d_4">
+    <path d="M 176.256 130.167818 
+L 622.08 130.167818 
+" clip-path="url(#f2-pd5b5eefbb5)" style="fill: none; stroke: #e4e1da; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="f2-matplotlib.axis_1">
+    <g id="f2-xtick_1">
+     <g id="f2-line2d_5">
+      <defs>
+       <path id="f2-m67011e7bae" d="M 0 0 
+L 0 5 
+" style="stroke: #c2bdb3; stroke-width: 0.9"/>
+      </defs>
+      <g>
+       <use xlink:href="#f2-m67011e7bae" x="176.256" y="152.424" style="fill: #c2bdb3; stroke: #c2bdb3; stroke-width: 0.9"/>
+      </g>
+     </g>
+     <g id="f2-text_1">
+      <text style="font-size: 10px; font-family: 'Inter Tight', 'Helvetica Neue', 'Arial', sans-serif; text-anchor: middle; fill: #8d9299" x="176.256" y="168.521656" transform="rotate(-0 176.256 168.521656)">0</text>
+     </g>
+    </g>
+    <g id="f2-xtick_2">
+     <g id="f2-line2d_6">
+      <g>
+       <use xlink:href="#f2-m67011e7bae" x="287.712" y="152.424" style="fill: #c2bdb3; stroke: #c2bdb3; stroke-width: 0.9"/>
+      </g>
+     </g>
+     <g id="f2-text_2">
+      <text style="font-size: 10px; font-family: 'Inter Tight', 'Helvetica Neue', 'Arial', sans-serif; text-anchor: middle; fill: #8d9299" x="287.712" y="168.521656" transform="rotate(-0 287.712 168.521656)">4</text>
+     </g>
+    </g>
+    <g id="f2-xtick_3">
+     <g id="f2-line2d_7">
+      <g>
+       <use xlink:href="#f2-m67011e7bae" x="399.168" y="152.424" style="fill: #c2bdb3; stroke: #c2bdb3; stroke-width: 0.9"/>
+      </g>
+     </g>
+     <g id="f2-text_3">
+      <text style="font-size: 10px; font-family: 'Inter Tight', 'Helvetica Neue', 'Arial', sans-serif; text-anchor: middle; fill: #8d9299" x="399.168" y="168.521656" transform="rotate(-0 399.168 168.521656)">8</text>
+     </g>
+    </g>
+    <g id="f2-xtick_4">
+     <g id="f2-line2d_8">
+      <g>
+       <use xlink:href="#f2-m67011e7bae" x="510.624" y="152.424" style="fill: #c2bdb3; stroke: #c2bdb3; stroke-width: 0.9"/>
+      </g>
+     </g>
+     <g id="f2-text_4">
+      <text style="font-size: 10px; font-family: 'Inter Tight', 'Helvetica Neue', 'Arial', sans-serif; text-anchor: middle; fill: #8d9299" x="510.624" y="168.521656" transform="rotate(-0 510.624 168.521656)">12</text>
+     </g>
+    </g>
+    <g id="f2-xtick_5">
+     <g id="f2-line2d_9">
+      <g>
+       <use xlink:href="#f2-m67011e7bae" x="622.08" y="152.424" style="fill: #c2bdb3; stroke: #c2bdb3; stroke-width: 0.9"/>
+      </g>
+     </g>
+     <g id="f2-text_5">
+      <text style="font-size: 10px; font-family: 'Inter Tight', 'Helvetica Neue', 'Arial', sans-serif; text-anchor: middle; fill: #8d9299" x="622.08" y="168.521656" transform="rotate(-0 622.08 168.521656)">16</text>
+     </g>
+    </g>
+    <g id="f2-xtick_6">
+     <g id="f2-line2d_10">
+      <defs>
+       <path id="f2-mdf13d4188e" d="M 0 0 
+L 0 3 
+" style="stroke: #c2bdb3; stroke-width: 0.9"/>
+      </defs>
+      <g>
+       <use xlink:href="#f2-mdf13d4188e" x="204.12" y="152.424" style="fill: #c2bdb3; stroke: #c2bdb3; stroke-width: 0.9"/>
+      </g>
+     </g>
+    </g>
+    <g id="f2-xtick_7">
+     <g id="f2-line2d_11">
+      <g>
+       <use xlink:href="#f2-mdf13d4188e" x="231.984" y="152.424" style="fill: #c2bdb3; stroke: #c2bdb3; stroke-width: 0.9"/>
+      </g>
+     </g>
+    </g>
+    <g id="f2-xtick_8">
+     <g id="f2-line2d_12">
+      <g>
+       <use xlink:href="#f2-mdf13d4188e" x="259.848" y="152.424" style="fill: #c2bdb3; stroke: #c2bdb3; stroke-width: 0.9"/>
+      </g>
+     </g>
+    </g>
+    <g id="f2-xtick_9">
+     <g id="f2-line2d_13">
+      <g>
+       <use xlink:href="#f2-mdf13d4188e" x="315.576" y="152.424" style="fill: #c2bdb3; stroke: #c2bdb3; stroke-width: 0.9"/>
+      </g>
+     </g>
+    </g>
+    <g id="f2-xtick_10">
+     <g id="f2-line2d_14">
+      <g>
+       <use xlink:href="#f2-mdf13d4188e" x="343.44" y="152.424" style="fill: #c2bdb3; stroke: #c2bdb3; stroke-width: 0.9"/>
+      </g>
+     </g>
+    </g>
+    <g id="f2-xtick_11">
+     <g id="f2-line2d_15">
+      <g>
+       <use xlink:href="#f2-mdf13d4188e" x="371.304" y="152.424" style="fill: #c2bdb3; stroke: #c2bdb3; stroke-width: 0.9"/>
+      </g>
+     </g>
+    </g>
+    <g id="f2-xtick_12">
+     <g id="f2-line2d_16">
+      <g>
+       <use xlink:href="#f2-mdf13d4188e" x="427.032" y="152.424" style="fill: #c2bdb3; stroke: #c2bdb3; stroke-width: 0.9"/>
+      </g>
+     </g>
+    </g>
+    <g id="f2-xtick_13">
+     <g id="f2-line2d_17">
+      <g>
+       <use xlink:href="#f2-mdf13d4188e" x="454.896" y="152.424" style="fill: #c2bdb3; stroke: #c2bdb3; stroke-width: 0.9"/>
+      </g>
+     </g>
+    </g>
+    <g id="f2-xtick_14">
+     <g id="f2-line2d_18">
+      <g>
+       <use xlink:href="#f2-mdf13d4188e" x="482.76" y="152.424" style="fill: #c2bdb3; stroke: #c2bdb3; stroke-width: 0.9"/>
+      </g>
+     </g>
+    </g>
+    <g id="f2-xtick_15">
+     <g id="f2-line2d_19">
+      <g>
+       <use xlink:href="#f2-mdf13d4188e" x="538.488" y="152.424" style="fill: #c2bdb3; stroke: #c2bdb3; stroke-width: 0.9"/>
+      </g>
+     </g>
+    </g>
+    <g id="f2-xtick_16">
+     <g id="f2-line2d_20">
+      <g>
+       <use xlink:href="#f2-mdf13d4188e" x="566.352" y="152.424" style="fill: #c2bdb3; stroke: #c2bdb3; stroke-width: 0.9"/>
+      </g>
+     </g>
+    </g>
+    <g id="f2-xtick_17">
+     <g id="f2-line2d_21">
+      <g>
+       <use xlink:href="#f2-mdf13d4188e" x="594.216" y="152.424" style="fill: #c2bdb3; stroke: #c2bdb3; stroke-width: 0.9"/>
+      </g>
+     </g>
+    </g>
+    <g id="f2-text_6">
+     <text style="font-size: 11px; font-family: 'Inter Tight', 'Helvetica Neue', 'Arial', sans-serif; text-anchor: middle; fill: #5f656b" x="399.168" y="188.282281" transform="rotate(-0 399.168 188.282281)">Sirolimus trough concentration (ng/mL)</text>
+    </g>
+   </g>
+   <g id="f2-matplotlib.axis_2"/>
+   <g id="f2-line2d_22">
+    <path d="M 287.712 34.784182 
+L 454.896 34.784182 
+" clip-path="url(#f2-pd5b5eefbb5)" style="fill: none; stroke: #16503f; stroke-opacity: 0.82; stroke-width: 8"/>
+   </g>
+   <g id="f2-line2d_23">
+    <path d="M 315.576 66.578727 
+L 594.216 66.578727 
+" clip-path="url(#f2-pd5b5eefbb5)" style="fill: none; stroke: #16503f; stroke-opacity: 0.82; stroke-width: 8"/>
+   </g>
+   <g id="f2-line2d_24">
+    <path d="M 371.304 98.373273 
+L 510.624 98.373273 
+" clip-path="url(#f2-pd5b5eefbb5)" style="fill: none; stroke: #16503f; stroke-opacity: 0.82; stroke-width: 8"/>
+   </g>
+   <g id="f2-line2d_25">
+    <path d="M 315.576 130.167818 
+L 385.236 130.167818 
+" clip-path="url(#f2-pd5b5eefbb5)" style="fill: none; stroke: #9c3324; stroke-opacity: 0.82; stroke-width: 8"/>
+   </g>
+   <g id="f2-line2d_26">
+    <path d="M 399.168 130.167818 
+L 460.4688 130.167818 
+" clip-path="url(#f2-pd5b5eefbb5)" style="fill: none; stroke: #9c3324; stroke-opacity: 0.82; stroke-width: 8"/>
+   </g>
+   <g id="f2-patch_3">
+    <path d="M 176.256 152.424 
+L 622.08 152.424 
+" style="fill: none; stroke: #c2bdb3; stroke-width: 0.9; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="f2-text_7">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #16503f" x="462.69792" y="37.251955" transform="rotate(-0 462.69792 37.251955)">4–10</text>
+   </g>
+   <g id="f2-text_8">
+    <text style="font-weight: 600; font-size: 11.5px; font-family: 'Inter Tight', 'Helvetica Neue', 'Arial', sans-serif; text-anchor: start; fill: #101317" x="60.34176" y="32.366414" transform="rotate(-0 60.34176 32.366414)">Jung 2026</text>
+   </g>
+   <g id="f2-text_9">
+    <text style="font-size: 10px; font-family: 'Inter Tight', 'Helvetica Neue', 'Arial', sans-serif; text-anchor: start; fill: #5f656b" x="60.34176" y="43.423192" transform="rotate(-0 60.34176 43.423192)">target in routine use, 144 children</text>
+   </g>
+   <g id="f2-text_10">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #16503f" x="602.01792" y="69.046501" transform="rotate(-0 602.01792 69.046501)">5–15</text>
+   </g>
+   <g id="f2-text_11">
+    <text style="font-weight: 600; font-size: 11.5px; font-family: 'Inter Tight', 'Helvetica Neue', 'Arial', sans-serif; text-anchor: start; fill: #101317" x="60.34176" y="64.161408" transform="rotate(-0 60.34176 64.161408)">Ozeki 2024</text>
+   </g>
+   <g id="f2-text_12">
+    <text style="font-size: 10px; font-family: 'Inter Tight', 'Helvetica Neue', 'Arial', sans-serif; text-anchor: start; fill: #5f656b" x="60.34176" y="75.217738" transform="rotate(-0 60.34176 75.217738)">prospective trial protocol</text>
+   </g>
+   <g id="f2-text_13">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #16503f" x="518.42592" y="100.841046" transform="rotate(-0 518.42592 100.841046)">7–12</text>
+   </g>
+   <g id="f2-text_14">
+    <text style="font-weight: 600; font-size: 11.5px; font-family: 'Inter Tight', 'Helvetica Neue', 'Arial', sans-serif; text-anchor: start; fill: #101317" x="60.34176" y="96.185954" transform="rotate(-0 60.34176 96.185954)">Cîrstoveanu 2021</text>
+   </g>
+   <g id="f2-text_15">
+    <text style="font-size: 10px; font-family: 'Inter Tight', 'Helvetica Neue', 'Arial', sans-serif; text-anchor: start; fill: #5f656b" x="60.34176" y="107.012283" transform="rotate(-0 60.34176 107.012283)">newborns, “lowest therapeutic dose”</text>
+   </g>
+   <g id="f2-text_16">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #9c3324" x="468.27072" y="132.635592" transform="rotate(-0 468.27072 132.635592)">5.0–7.5  /  8.0–10.2</text>
+   </g>
+   <g id="f2-text_17">
+    <text style="font-weight: 600; font-size: 11.5px; font-family: 'Inter Tight', 'Helvetica Neue', 'Arial', sans-serif; text-anchor: start; fill: #101317" x="60.34176" y="127.750499" transform="rotate(-0 60.34176 127.750499)">Liu 2026</text>
+   </g>
+   <g id="f2-text_18">
+    <text style="font-size: 10px; font-family: 'Inter Tight', 'Helvetica Neue', 'Arial', sans-serif; text-anchor: start; fill: #5f656b" x="60.34176" y="138.806829" transform="rotate(-0 60.34176 138.806829)">derived from toxicity, simple / complex</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="f2-pd5b5eefbb5">
+   <rect x="176.256" y="12.528" width="445.824" height="139.896"/>
+  </clipPath>
+ </defs>
+</svg>
+
+        </div>
+        <figcaption><b>Published sirolimus trough targets in pediatric vascular anomalies.</b>
+        Green, targets in clinical use or written into trial protocols.<sup class="r"><a href="#r1">1</a>,<a href="#r11">11</a>,<a href="#r12">12</a></sup>
+        Red, the only windows derived from measured data &mdash; and they were derived from
+        toxicity.<sup class="r"><a href="#r2">2</a></sup> None was derived from efficacy. The
+        authors of the neonatal series state that their aim was to use the lowest therapeutic dose
+        that avoids adverse effects; that objective cannot be operationalized until a minimum
+        effective concentration has been estimated.</figcaption>
+      </figure>
+      <div class="stats">
+        <div class="stat alert"><p class="v">53%</p><p class="k">of treated patients report adverse effects, across
+        324 patients in 68 reports<sup class="r"><a href="#r6">6</a></sup></p></div>
+        <div class="stat alert"><p class="v">49%</p><p class="k">regrowth or recurrence among those who discontinued
+        treatment<sup class="r"><a href="#r6">6</a></sup></p></div>
+        <div class="stat"><p class="v">35 mo</p><p class="k">median duration of therapy among children treated for two
+        years or longer<sup class="r"><a href="#r1">1</a></sup></p></div>
+        <div class="stat alert"><p class="v">0</p><p class="k">published estimates of the exposure a response actually
+        requires</p></div>
+      </div>
+      <ul class="pts">
+        <li>Treatment is effective, and stopping it can compromise disease control.</li>
+        <li>Children who remain on therapy continue to bear the burden of treatment.</li>
+        <li>A minimum effective exposure would allow a clinician to minimize harmful drug exposure,
+        reduce treatment cost, and give families answers.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="framework">
+  <div class="wrap sec">
+    <div class="num">02</div>
+    <div class="body">
+      <h2>Our framework</h2>
+      <p class="lead">We treat the minimum effective exposure as a quantity that can be estimated now,
+      refined, and then tested prospectively. Our efforts are focused on three questions, starting
+      with sirolimus, because it is titrated to a measured concentration, which makes exposure the
+      variable we care about, while alpelisib is our next objective, because it is prescribed as a
+      flat dose.<sup class="r"><a href="#r3">3</a></sup></p>
+
+      <p class="lead">We hypothesize that a clinically identifiable subgroup of children achieves a
+      therapeutic response at trough concentrations below the range used in routine care. A pooled
+      estimate below that range would support a prospective trial of dose de-escalation. An estimate
+      within or above the range would establish the first disease-specific exposure target derived
+      from treatment response. If the credible interval spans concentrations both below and within
+      the current range, we will conclude that the published evidence is insufficient to resolve the
+      question and that prospective measurement of exposure and response response is needed. This consideration is critical, as there are four different trough
+      targets that have been used interchangeably.</p>
+
+      <ol class="aims">
+        <li>
+          <h3>What sirolimus concentration sustains treatment response in children with vascular
+          malformations?</h3>
+          <p>We will pool whole-blood sirolimus trough concentrations and treatment outcomes from
+          children who initially responded to therapy. Using these data, we will estimate how the
+          probability of sustained response varies with trough concentration and report a candidate
+          minimum effective concentration with a Bayesian credible interval.</p>
+          <p class="meta"><b>Feasibility:</b> published data only. No lab, no IRB, no patient contact. Months 0&ndash;6.</p>
+        </li>
+        <li>
+          <h3>Could a lower sirolimus dose preserve that response?</h3>
+          <p>If the estimated minimum falls below the trough range used in practice, a prospective
+          trial could test whether children maintain clinical and radiographic control after dose
+          reduction. If it falls within or above that range, the estimate would provide a
+          disease-specific target for prospective evaluation. A credible interval spanning both
+          possibilities would leave the case for dose reduction unresolved.</p>
+          <p class="meta"><b>Design:</b> de-escalation only, in children already stable and responding, with a pre-specified rescue rule. See Ethics.</p>
+        </li>
+        <li>
+          <h3>How would this guide treatment for an individual child?</h3>
+          <p>The prospective trial would test whether a child&rsquo;s measured sirolimus trough
+          concentration can guide dose reduction and whether the initial response persists at the
+          lower exposure. The clinical goal is to help treating teams decide when to lower the dose
+          and how to monitor for loss of response afterward.</p>
+          <p class="meta"><b>Deliverable:</b> a target concentration a treating team can act on, and a monitoring schedule to act on it with.</p>
+        </li>
+      </ol>
+
+      <div class="bigpic">
+        <p class="lab">The big picture</p>
+        <p class="q">How could this framework guide dosing in other diseases?</p>
+        <p class="t">When a drug is repurposed for a new indication, the dose needed to sustain a
+        response may differ from the dose used in the original disease. The same framework could be
+        applied to other rare diseases treated with repurposed drugs: link measured drug
+        concentrations to longitudinal outcomes, estimate the exposure needed to maintain benefit,
+        and test that target in a prospective dosing trial.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="different">
+  <div class="wrap sec">
+    <div class="num">03</div>
+    <div class="body">
+      <h2>What makes Satis Biosciences different</h2>
+      <p class="lead">Computational drug repurposing is a mature and well-funded field. TxGNN, a
+      graph foundation model built at Harvard Medical School, ranks candidate drugs across 17,080
+      diseases,<sup class="r"><a href="#r14">14</a></sup> and ARPA-H has committed up to $76 million
+      to move AI-identified candidates into preclinical and clinical
+      testing.<sup class="r"><a href="#r15">15</a></sup> None of that work produces a dose. A
+      repurposed drug arrives in its new indication carrying the exposure of
+      the indication it came from, as sirolimus did from transplant immunosuppression, or with no
+      concentration target at all, as alpelisib has at a fixed 50 mg daily dose in children, and
+      that number is then used for years in children whose disease has nothing in common with the
+      one it was derived in.<sup class="r"><a href="#r3">3</a>,<a href="#r17">17</a></sup> Children
+      who receive more drug than they need may face a higher risk of toxicity without additional
+      clinical benefit. What remains uncertain is how much drug exposure a patient needs to maintain
+      disease control.</p>
+
+      <p class="lead">Satis Biosciences focuses on bridging this gap first in pediatric vascular
+      malformations, with the goal of ultimately expanding this approach to numerous other diseases
+      with a similar challenge, such as Evans syndrome and tuberous sclerosis complex.
+      <strong>Together we ask, how can we minimize drug exposure while maintaining a sufficient
+      response over time?</strong> We analyze published exposure and response data to determine
+      whether the evidence justifies a trial of lower doses in a clinically identifiable subgroup.
+      We also built a tool to assess how reliably a model can reproduce observed dose&ndash;response
+      relationships before using it to simulate the effects of lower doses.</p>
+
+      <h3 class="sub">Five things that follow from this focus</h3>
+
+      <details class="d">
+        <summary>We estimate the minimum effective exposure, not the maximum tolerated dose</summary>
+        <div class="dbody">
+          <p>Dose-finding methodology in oncology was built to answer how much of a drug a patient
+          can withstand, because the drug is given for a bounded number of cycles against a disease
+          that will otherwise kill them. For a child who will take sirolimus for three years against
+          a malformation that is disabling rather than fatal, the number that matters is the least
+          that still works, and no established methodology produces it.</p>
+          <p>We therefore specify the estimand explicitly as a minimum effective concentration, and
+          report it as a posterior distribution rather than a point estimate, so that the uncertainty
+          travels with the number into the clinic instead of being discarded on the way
+          there.<sup class="r"><a href="#r9">9</a></sup></p>
+        </div>
+      </details>
+
+      <details class="d">
+        <summary>We go straight at the half of the dose&ndash;response relationship nobody has drawn</summary>
+        <div class="dbody">
+          <p>Exposure&ndash;toxicity for sirolimus in pediatric vascular anomalies was quantified for
+          the first time in 2026, in 257 children.<sup class="r"><a href="#r2">2</a></sup>
+          Exposure&ndash;efficacy has never been quantified in this population at all, and the
+          reviews that identify the gap have been asking for the work for at least five
+          years.<sup class="r"><a href="#r1">1</a>,<a href="#r6">6</a></sup></p>
+          <p>The first pass at the missing half runs entirely on records that have already been
+          published, which means the question gets an answer, with a stated interval, before anyone
+          changes a single prescription or opens a single trial.</p>
+        </div>
+      </details>
+
+      <details class="d">
+        <summary>Every prospective step lowers exposure; none raises it</summary>
+        <div class="dbody">
+          <p>The prospective arm of this work is a de-escalation study and nothing else. It would
+          enroll only children who are already stable and responding, exclude any lesion whose
+          regrowth would threaten function, and carry a pre-specified rescue rule that returns a
+          child to full dose on protocol-defined progression, under both IRB and data safety
+          monitoring board oversight.</p>
+          <p>This is not a novel design that needs to be justified from first principles. Pediatric
+          oncology has spent three decades running successive trials that deliberately reduce
+          cumulative exposure in children who are responding, and has built the statistical and
+          ethical machinery for doing it safely.<sup class="r"><a href="#r8">8</a></sup></p>
+        </div>
+      </details>
+
+      <details class="d">
+        <summary>We built the instrument that tests whether dose-aware models can be trusted</summary>
+        <div class="dbody">
+          <p>Perturbation foundation models now accept a concentration as part of the input prompt,
+          which makes them look like a way to simulate a dose&ndash;response curve instead of
+          measuring one. We checked whether their evaluations would detect it if they got the dose
+          wrong, and built a benchmark to find out.</p>
+          <p>The result is that the field-standard metric, the Pearson correlation of differential
+          expression, is scale-invariant, so a tenfold potency error is essentially undetectable:
+          it costs almost nothing against a replicate ceiling, and a fully dose-blind baseline can
+          score highest of all. This is a gap in how these models are evaluated rather than a
+          demonstrated defect in any particular model.<sup class="r"><a href="#r7">7</a></sup> It is
+          a capability we hold and a reason to be careful, not a dependency of the clinical plan
+          above.</p>
+        </div>
+      </details>
+
+      <details class="d">
+        <summary>The commercial category already exists everywhere except here</summary>
+        <div class="dbody">
+          <p>Model-informed precision dosing is an established product category. It is sold into
+          hospital pharmacy for aminoglycosides, vancomycin and transplant immunosuppressants, and
+          the measurement it runs on is already reimbursed as therapeutic drug
+          monitoring.<sup class="r"><a href="#r9">9</a></sup> Children with vascular anomalies have
+          their sirolimus troughs measured routinely for exactly this reason.</p>
+          <p>The category is absent in this disease for one reason, which is that nobody ever
+          defined the concentration to aim for. Defining it does not improve an existing product; it
+          is what creates one.</p>
+        </div>
+      </details>
+
+      <h3 class="sub">Future implications</h3>
+
+      <p>We are starting with pediatric vascular anomalies because published studies have already
+      quantified the relationship between drug exposure and toxicity. Our study asks whether lower
+      sirolimus trough concentrations can sustain disease control in an identifiable group of
+      children. If we validate this approach, we plan to apply it next to tacrolimus in pediatric
+      steroid-dependent nephrotic syndrome, where the recommended trough range of 3&ndash;7 ng/mL
+      carries a grade C recommendation and rests in part on indirect evidence from pediatric kidney
+      transplantation.<sup class="r"><a href="#r18">18</a></sup> By linking measured tacrolimus
+      concentrations to subsequent remission or relapse, we could estimate how much exposure
+      children need to remain in remission.</p>
+
+      <p>Our longer-term goal is to build an index of pediatric drug uses for which the exposure
+      needed to maintain disease control remains uncertain. We would screen drug-repurposing and
+      safety databases for candidates, then review the clinical literature for three features:
+      long-term treatment, a measurable clinical endpoint, and published records linking each
+      child&rsquo;s drug concentrations to outcomes over time. For indications that meet those
+      criteria, we would use prescribing or registry data to estimate how many children receive
+      treatment. The index would help prioritize dose-optimization studies by both the number of
+      children they could benefit and the strength of the evidence available to guide a trial.</p>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap sec">
+    <div class="num">04</div>
+    <div class="body">
+      <h2>Study design and anticipated challenges</h2>
+      <p class="lead">We preregister inclusion criteria, priors, convergence thresholds, and
+      sensitivity analyses before reviewing outcome data. Two reviewers independently extract the
+      data, and we report the model estimates and their uncertainty regardless of whether they
+      support our hypothesis. For each of our three research questions, we outline the proposed
+      design and the specific limitations that could prevent a reliable answer.</p>
+
+      <details class="d">
+        <summary>Question 1 &mdash; estimating the minimum effective concentration</summary>
+        <div class="dbody">
+          <div class="grp">
+            <h4>Design</h4>
+            <p>Systematic retrieval with pre-registered inclusion criteria and a PRISMA flow, and
+            duplicate independent extraction of every individual record. The model is a hierarchical
+            Emax fit with partial pooling of EC&#8325;&#8320; across studies, a non-centered
+            parameterization, and weakly informative priors fixed before any outcome data is
+            examined. Convergence thresholds and five sensitivity analyses are specified in
+            advance.<sup class="r"><a href="#r9">9</a></sup></p>
+          </div>
+          <div class="grp">
+            <h4>What could go wrong</h4>
+            <p><b>Confounding by indication is the central threat to this estimate, and we would
+            rather name it than manage it quietly.</b> Clinicians preferentially reduce the dose in
+            children who are already doing well, so low concentrations appear disproportionately in
+            the records of children who were likely to remain well at any exposure. Each
+            child&rsquo;s clinical course before the dose change is therefore carried as a
+            covariate, and the estimate is tested in an independent group rather than reported from
+            the fitting sample alone.</p>
+            <p>Response is not measured the same way from one report to the next, so heterogeneity is
+            handled with study-specific response scaling rather than by forcing everything onto a
+            single scale. If fewer than roughly forty patients with usable individual data turn out
+            to be retrievable, EC&#8325;&#8320; will not be identified at all; in that event the
+            deliverable becomes a quantified statement of what the published literature cannot
+            support, which is both informative and publishable.</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="d">
+        <summary>Question 2 &mdash; testing whether a lower dose preserves the response</summary>
+        <div class="dbody">
+          <div class="grp">
+            <h4>Design</h4>
+            <p>A prospective de-escalation trial run across multidisciplinary vascular anomalies
+            centers, with enrollment restricted to children who are already stable and responding
+            and with function-threatening lesions excluded. The dose is reduced toward the target
+            implied by the posterior from question one, the primary endpoint is maintenance of
+            clinical and radiographic control, and monitoring runs at a cadence faster than clinical
+            deterioration, with a pre-specified rescue rule, IRB oversight and an independent data
+            safety monitoring board.</p>
+          </div>
+          <div class="grp">
+            <h4>What could go wrong</h4>
+            <p>Accrual is the binding constraint in any rare disease, which is why the trial is
+            designed as a multicenter study from the outset rather than scaled up later. If accrual
+            fails anyway, the fallback is a registry-based comparison of children whose dose was
+            reduced in routine care against those whose dose was held, analyzed with the same
+            covariates used to handle confounding by indication.</p>
+            <p>A credible interval wide enough to span both directions is a reportable result rather
+            than a failure, because it states that the available data cannot answer the question and
+            names the data that would.</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="d">
+        <summary>Question 3 &mdash; turning the estimate into guidance for one child</summary>
+        <div class="dbody">
+          <div class="grp">
+            <h4>Design</h4>
+            <p>Test whether an individual child&rsquo;s measured trough predicts maintenance of
+            response at the reduced exposure, refitting the model as trial data accrue. What a
+            treating team receives is not a dose but a target concentration together with a
+            monitoring schedule built around it, which is the form in which model-informed dosing is
+            already used for other drugs.</p>
+          </div>
+          <div class="grp">
+            <h4>What could go wrong</h4>
+            <p>A target that holds on average need not hold for a particular child, variant or lesion
+            type. Subgroup analysis by variant and by lesion type is pre-specified rather than
+            exploratory, and the monitoring schedule is built to detect loss of response before it
+            becomes clinically consequential. Where the data cannot support a subgroup-specific
+            target, the honest output is the wider interval and a statement of what it would take to
+            narrow it.</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="d">
+        <summary>Regulatory position and data governance</summary>
+        <div class="dbody">
+          <p>The first deliverable is a retrospective research analysis and makes no recommendation
+          about any individual patient. Before any tool that proposes a dose for a named child is
+          tested, its intended use is defined, the applicable FDA pathway is assessed and a clinical
+          validation plan is established. For analyses that draw on hospital records, research
+          approvals and privacy protections are obtained through each participating institution.</p>
+        </div>
+      </details>
+
+      <div class="annot">
+        <p class="lab">A note on ethics</p>
+        <p><b>Is it ethical to look for a lower dose?</b> It is the first question anyone asks, and
+        answering it means correcting the premise it rests on, which is that an established dose
+        already exists. It does not. Sirolimus is used off-label at a trough target inherited from
+        transplant immunosuppression, and the largest review in this disease, covering 324 patients
+        across 68 reports, closes by calling for trials to identify the required serum levels and
+        duration of treatment.<sup class="r"><a href="#r6">6</a></sup> Current practice is already an
+        unmeasured exposure.</p>
+        <p>Risk also runs in both directions. Across those same 324 patients, adverse effects
+        occurred in 53%, while 49% of the children who discontinued experienced regrowth &mdash;
+        which means that roughly half of them did not, on heterogeneous
+        follow-up.<sup class="r"><a href="#r6">6</a></sup> Treating indefinitely at an inherited
+        target is not the neutral choice; it is simply the unexamined one.</p>
+        <p>The first stage of our work changes no prescription, because it is a secondary analysis of
+        records that have already been published. Only the prospective stage touches a child&rsquo;s
+        care, and it only ever lowers exposure, in children who are already stable and responding,
+        under a pre-specified rescue rule that returns a child to full dose on protocol-defined
+        progression.<sup class="r"><a href="#r8">8</a></sup></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="help">
+  <div class="wrap sec">
+    <div class="num">05</div>
+    <div>
+      <h2>Why we need your help</h2>
+      <p class="lead">We are three medical students seeking six months of funded analyst time and
+      literature access to answer one question: does the published evidence justify testing a lower
+      sirolimus trough target in children with vascular anomalies?</p>
+
+      <p>Our first deliverable is an estimate of the maintenance trough concentration associated
+      with sustained disease control, together with its credible interval. This phase uses published
+      data and requires no laboratory work or patient recruitment. A sufficiently precise estimate
+      below the current range would support a dose de-escalation trial. An estimate within or above
+      that range would inform the choice of maintenance target. If the interval is too wide to
+      distinguish these possibilities, funders will know that prospective exposure&ndash;response
+      data are needed before committing to a trial.</p>
+
+      <div class="stats">
+        <div class="stat"><p class="v">6 months</p><p class="k">to the first answer. Question one
+        needs analyst time and literature access: no lab, no IRB, no patient contact.</p></div>
+        <div class="stat good"><p class="v">No null</p><p class="k">A negative result gives the
+        field a measured target where it had an inherited one. A positive result takes years of
+        avoidable exposure off a child.</p></div>
+        <div class="stat"><p class="v">~20 centers</p><p class="k">Multidisciplinary vascular
+        anomalies centers in North America: a concentrated first market, reachable by one
+        person.</p></div>
+        <div class="stat alert"><p class="v">0</p><p class="k">competing efforts. At least four
+        published papers name this gap. None has closed it.</p></div>
+      </div>
+
+      <h3 class="sub">Clinical and commercial value</h3>
+      <p>Precision-dosing platforms can estimate the dose needed to reach a chosen
+      concentration.<sup class="r"><a href="#r9">9</a></sup> The decision facing pediatric
+      hematologist-oncologists and clinical pharmacists comes one step earlier: what concentration
+      should they aim for once a child&rsquo;s disease is controlled? We would validate the model
+      with pediatric vascular anomalies centers by testing whether it predicts which children
+      sustain improvement after a dose reduction.</p>
+
+      <p>Approximately 20 multidisciplinary vascular anomalies centers in North America form our
+      initial market. If the model predicts outcomes in an independent cohort, we would pursue
+      annual licenses with children&rsquo;s hospitals, either directly or through their existing
+      precision-dosing platforms.</p>
+
+      <h3 class="sub">What we are asking for</h3>
+      <ul class="pts">
+        <li><b>A clinical advisor who manages long-term sirolimus therapy</b> and can identify where
+        a pooled target may be unreliable for an individual child.</li>
+        <li><b>A technical co-founder</b> with expertise in Bayesian population pharmacokinetic and
+        pharmacodynamic modeling.</li>
+        <li><b>Clinical partners for independent validation</b> who can provide institutionally
+        approved access to patient-level trough concentrations and outcomes after dose
+        reduction.</li>
+        <li><b>A funder for the six-month analysis,</b> so the decision to pursue a trial rests on
+        the estimated target and its uncertainty.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="team">
+  <div class="wrap sec">
+    <div class="num">Team</div>
+    <div class="body">
+      <h2>Team</h2>
+      <p class="teamline"><b>Natalie Rawlings, Lucile Zhu and Om Kar</b> are medical students at
+      Harvard Medical School and the co-founders of Satis Biosciences.</p>
+    </div>
+  </div>
+</section>
+
+<section id="refs">
+  <div class="wrap sec">
+    <div class="num">References</div>
+    <div>
+      <h2>References</h2>
+      <ol class="refs">
+        <li id="r1"><b>Jung S-M, et al.</b> Age-stratified sirolimus trough concentrations in pediatric vascular malformations. <i>Ther Drug Monit</i> 2026. 144 patients, 2,054 measurements; 73.4% within a 4&ndash;10 ng/mL target; median 35.1 months among those treated &ge;24 months; calls for prospective PK&ndash;PD studies to define optimal troughs. <a href="https://doi.org/10.1097/FTD.0000000000001554">10.1097/FTD.0000000000001554</a></li>
+        <li id="r2"><b>Liu B, et al.</b> Safety of sirolimus in pediatric vascular anomalies: a BKMR&ndash;PopPK exposure&ndash;response framework. <i>World J Pediatr</i> 2026;22:1040&ndash;54. 257 patients; first quantification of trough concentration against adverse reactions in this population. <a href="https://doi.org/10.1007/s12519-026-01076-9">10.1007/s12519-026-01076-9</a></li>
+        <li id="r3"><b>Etingin A, et al.</b> Alpelisib in pediatric <i>PIK3CA</i>- and <i>TIE2</i>-mutant vascular anomalies. <i>Pediatr Hematol Oncol</i> 2025;42:228&ndash;41. Flat 50 mg dose; AUC 3,036&ndash;16,620 &micro;g&middot;h/L; insulin resistance in 8 of 8. <a href="https://doi.org/10.1080/08880018.2025.2498660">10.1080/08880018.2025.2498660</a></li>
+        <li id="r4"><b>Zerbib L, et al.</b> Targeted therapy for capillary&ndash;venous malformations. <i>Signal Transduct Target Ther</i> 2024;9:146. 25 patients on alpelisib, all improved; median volume &minus;33.4% at six months. <a href="https://doi.org/10.1038/s41392-024-01862-9">10.1038/s41392-024-01862-9</a></li>
+        <li id="r5"><b>Morin G, Galasso I, Canaud G.</b> Vascular malformations: from genetics to therapeutics. <i>EMBO Mol Med</i> 2026;18:1&ndash;21. <a href="https://doi.org/10.1038/s44321-025-00344-x">10.1038/s44321-025-00344-x</a></li>
+        <li id="r6"><b>Geeurickx M, Labarque V.</b> Sirolimus in congenital vascular malformations: a narrative review. <i>J Vasc Surg Venous Lymphat Disord</i> 2021;9:1321&ndash;33. 324 patients across 68 reports; adverse effects in 53%; regrowth in 49% of those who discontinued; calls for trials to identify the required serum levels and duration. <a href="https://doi.org/10.1016/j.jvsv.2021.03.001">10.1016/j.jvsv.2021.03.001</a></li>
+        <li id="r7"><b>Wang E, Mahmoudieh P, et al.</b> Predicting transcriptional responses to diverse perturbations with CellGemma. Google DeepMind / University of Pennsylvania, 1 Dec 2026. Apache 2.0, open weights. Concentration enters as a prompt field, but none of its seven generalization regimes holds out a dose and no reported metric measures dose&ndash;response coherence. <a href="https://deepmind.google/models/gemma/cellgemma/">deepmind.google</a></li>
+        <li id="r8"><b>Kahn JM, et al.</b> Pediatric and adolescent Hodgkin lymphoma. <i>ASCO Educ Book</i> 2024;44:e432420. Three decades of successive trials safely reducing cumulative alkylator, anthracycline and radiation exposure. <a href="https://doi.org/10.1200/EDBK_432420">10.1200/EDBK_432420</a></li>
+        <li id="r9"><b>Ngougni Pokem P, et al.</b> Dose optimisation in children: from population pharmacokinetics to individualised therapy. <i>Expert Opin Drug Metab Toxicol</i> 2024;20:787&ndash;804. <a href="https://doi.org/10.1080/17425255.2024.2385403">10.1080/17425255.2024.2385403</a></li>
+        <li id="r10"><b>Triana P, L&oacute;pez-Gutierrez JC.</b> Menstrual disorders associated with sirolimus treatment. <i>Pediatr Blood Cancer</i> 2021;68:e28867. 136 patients reviewed; alterations attributable to sirolimus in 7 of 74 women (9.4%); mean treatment 27.5 months; resolved after dose reduction or withdrawal in five. <a href="https://doi.org/10.1002/pbc.28867">10.1002/pbc.28867</a></li>
+        <li id="r11"><b>Ozeki M, et al.</b> Sirolimus for intractable lymphatic anomalies: open-label, single-arm, multicenter prospective trial. <i>Front Med</i> 2024;11:1335469. Trough target 5&ndash;15 ng/mL. <a href="https://doi.org/10.3389/fmed.2024.1335469">10.3389/fmed.2024.1335469</a></li>
+        <li id="r12"><b>C&icirc;rstoveanu C, et al.</b> Antiproliferative therapy with sirolimus and propranolol for congenital vascular anomalies in newborns. <i>Exp Ther Med</i> 2021;22:1097. Therapeutic interval taken as 7&ndash;12 ng/mL; the authors state their aim was to use the lowest therapeutic dose to avoid side effects. <a href="https://doi.org/10.3892/etm.2021.10531">10.3892/etm.2021.10531</a></li>
+        <li id="r13"><b>Alemi AS, Rosbe KW, Chan DK, Meyer AK.</b> Airway response to sirolimus for complex pediatric lymphatic malformations. <i>Int J Pediatr Otorhinolaryngol</i> 2015;79:2466&ndash;9. <a href="https://doi.org/10.1016/j.ijporl.2015.10.031">10.1016/j.ijporl.2015.10.031</a></li>
+        <li id="r14"><b>Huang K, Chandak P, et al.; Zitnik M.</b> A foundation model for clinician-centered drug repurposing. <i>Nat Med</i> 2024;30:3601&ndash;13. TxGNN; zero-shot ranking across 17,080 diseases; +49.2% on indications, +35.1% on contraindications. <a href="https://doi.org/10.1038/s41591-024-03233-x">10.1038/s41591-024-03233-x</a></li>
+        <li id="r15"><b>ARPA-H / Every Cure.</b> Up to $76 million over three years to advance AI-identified repurposing candidates into preclinical studies and clinical trials, following an initial $48.3 million award. <a href="https://www.arpa-h.gov/news-and-events/arpa-h-awards-ai-driven-project-repurpose-approved-medications">arpa-h.gov</a></li>
+        <li id="r16"><b>Rapamune (sirolimus) prescribing information.</b> Indicated for prophylaxis of organ rejection in renal transplantation and for lymphangioleiomyomatosis; use in vascular anomalies is off-label. <a href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/021083s065%2C021110s084lbl.pdf">accessdata.fda.gov</a></li>
+        <li id="r17"><b>US Food and Drug Administration.</b> FDA approves alpelisib for <i>PIK3CA</i>-related overgrowth spectrum, 5 April 2022. Accelerated approval in adults and children two years and older with severe PROS requiring systemic therapy; starting dose 50 mg once daily in children, increased to 125 mg after 24 weeks if clinically indicated. <a href="https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-alpelisib-pik3ca-related-overgrowth-spectrum">fda.gov</a></li>
+        <li id="r18"><b>Trautmann A, et al.</b> IPNA clinical practice recommendations for the diagnosis and management of children with steroid-sensitive nephrotic syndrome. <i>Pediatr Nephrol</i> 2023;38:877&ndash;919. Tacrolimus trough target 3&ndash;7 ng/mL, graded C, resting in part on indirect evidence from pediatric kidney transplantation. <a href="https://doi.org/10.1007/s00467-022-05739-3">10.1007/s00467-022-05739-3</a></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap sec">
+    <div class="num">Contact</div>
+    <div class="body">
+      <h2>Contact</h2>
+      <p><b>We are open to collaborations.</b> We are looking for a clinical advisor who manages
+      long-term sirolimus therapy, collaborators at vascular anomalies centers, expertise in
+      pediatric clinical pharmacology and Bayesian population pharmacokinetics, and funders who want
+      to see the first estimate before the trial. If you work on any part of this problem, including
+      the parts you think we have got wrong, we would like to hear from you. Direct:
+      <a class="mail" href="mailto:natalie_rawlings@hms.harvard.edu">natalie_rawlings@hms.harvard.edu</a></p>
+      <form id="cf" class="form" novalidate>
+        <div><label for="n">Name</label><input id="n" type="text" autocomplete="name"></div>
+        <div><label for="e">Email</label><input id="e" type="email" autocomplete="email"></div>
+        <div><label for="o">Institution</label><input id="o" type="text" autocomplete="organization"></div>
+        <div><label for="r">Reaching out as</label>
+          <select id="r">
+            <option>Clinician</option><option>Clinical pharmacologist</option>
+            <option>Computational biologist</option><option>Funder or investor</option>
+            <option>Patient or family</option><option>Other</option>
+          </select>
+        </div>
+        <div class="f-wide"><label for="m">Message</label><textarea id="m"></textarea></div>
+        <div class="f-wide row">
+          <button class="btn" type="submit">Prepare message</button>
+          <span style="font-family:var(--ui);font-size:.8rem;color:var(--faint)">Nothing is sent from this page. Your message is formatted for you to send.</span>
+        </div>
+      </form>
+      <div id="out">
+        <pre id="outt"></pre>
+        <div class="row">
+          <a class="btn" id="ml" href="#">Open in mail client</a>
+          <button class="btn ghost" id="copy" type="button">Copy text</button>
+          <span id="cs"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p class="fmark"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect x="1" y="6" width="6" height="21"/><rect x="10" y="12" width="6" height="15"/><rect class="a" x="19" y="18" width="6" height="9"/><rect class="a" x="25" y="18" width="6" height="2.5"/></svg>Satis Biosciences</p>
+    <p>Satis Bio is a research enterprise founded by medical students at Harvard Medical School.
+    Nothing on this page is a product, a clinical recommendation or medical advice, and no dose
+    described here has been validated in a patient.</p>
+    <p><b>Sources and reproducibility.</b> Clinical literature was retrieved from PubMed and every
+    numeric claim traces to a numbered reference with a DOI. Figure 1 is generated by a matplotlib
+    script from the published values in those references. The interactive panel is drawn in the
+    browser: its adverse-reaction curve is labeled schematic because it shows direction only and is
+    not a fitted model, while the shaded windows in it are published values. The scale-invariance
+    result described under What makes Satis Biosciences different is reproducible from a standalone
+    script with a fixed random seed. Figure code, benchmark code and the reference table are
+    available on request.</p>
+    <p>&copy; 2026 Natalie Rawlings.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var REDUCE = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var HAS_IO = "IntersectionObserver" in window;
+
+  /* ---- 0. the nav stays dark only while the masthead is behind it ---- */
+  var navEl = document.querySelector(".nav"), mastEl = document.querySelector(".mast");
+  if (navEl && mastEl) {
+    var syncTop = function(){
+      navEl.classList.toggle("ontop",
+        mastEl.getBoundingClientRect().bottom > navEl.offsetHeight + 4);
+    };
+    addEventListener("scroll", syncTop, { passive: true });
+    addEventListener("resize", syncTop);
+    syncTop();
+  }
+
+  /* ---- 1. blocks rise into place as you reach them ---- */
+  if (HAS_IO && !REDUCE) {
+    var blocks = [].slice.call(document.querySelectorAll(
+      ".mast .wrap > *, .sec > div > *"
+    )).filter(function(el){ return el.className !== "num"; });
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); }
+      });
+    }, { rootMargin: "0px 0px -7% 0px", threshold: 0.05 });
+    blocks.forEach(function(el){
+      var i = 0, sib = el;
+      while ((sib = sib.previousElementSibling)) i++;
+      el.style.transitionDelay = Math.min(i, 4) * 55 + "ms";
+      el.classList.add("rv");
+      io.observe(el);
+    });
+    /* nothing may stay invisible: if anything is still hidden after 4s, show it */
+    setTimeout(function(){
+      blocks.forEach(function(el){
+        if (!el.classList.contains("in") && el.getBoundingClientRect().top < window.innerHeight)
+          el.classList.add("in");
+      });
+    }, 4000);
+  }
+
+  /* ---- 2. the numbers count up the first time you see them ---- */
+  if (HAS_IO && !REDUCE) {
+    var nums = [].slice.call(document.querySelectorAll(".stat .v"));
+    var io2 = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (!e.isIntersecting) return;
+        io2.unobserve(e.target);
+        var el = e.target, m = /^(\D*?)(\d+(?:\.\d+)?)(.*)$/.exec(el.textContent.trim());
+        if (!m) return;
+        var pre = m[1], target = parseFloat(m[2]), post = m[3];
+        var dec = (m[2].indexOf(".") >= 0) ? 1 : 0;
+        if (!(target > 0)) return;
+        var t0 = null, dur = 850;
+        function step(ts){
+          if (t0 === null) t0 = ts;
+          var k = Math.min(1, (ts - t0) / dur);
+          var v = target * (1 - Math.pow(1 - k, 3));
+          el.textContent = pre + v.toFixed(dec) + post;
+          if (k < 1) requestAnimationFrame(step);
+          else el.textContent = pre + m[2] + post;
+        }
+        requestAnimationFrame(step);
+      });
+    }, { threshold: 0.6 });
+    nums.forEach(function(el){ io2.observe(el); });
+  }
+
+  /* ---- 3. reading progress, and the section you are in ---- */
+  var nav = document.querySelector(".nav");
+  if (nav) {
+    var bar = document.createElement("div");
+    bar.className = "prog";
+    nav.appendChild(bar);
+    var tick = false;
+    function prog(){
+      var h = document.documentElement;
+      var max = h.scrollHeight - h.clientHeight;
+      bar.style.width = (max > 0 ? Math.min(100, (h.scrollTop / max) * 100) : 0) + "%";
+      tick = false;
+    }
+    window.addEventListener("scroll", function(){
+      if (!tick){ tick = true; requestAnimationFrame(prog); }
+    }, { passive: true });
+    prog();
+
+    if (HAS_IO) {
+      var links = [].slice.call(nav.querySelectorAll("a.l")), map = {};
+      links.forEach(function(a){
+        var id = (a.getAttribute("href") || "").slice(1);
+        if (id) map[id] = a;
+      });
+      var io3 = new IntersectionObserver(function(entries){
+        entries.forEach(function(e){
+          if (!e.isIntersecting) return;
+          links.forEach(function(a){ a.classList.remove("act"); });
+          var a = map[e.target.id];
+          if (a) a.classList.add("act");
+        });
+      }, { rootMargin: "-45% 0px -50% 0px" });
+      Object.keys(map).forEach(function(id){
+        var sec = document.getElementById(id);
+        if (sec) io3.observe(sec);
+      });
+    }
+  }
+
+  /* ---- 4. a reference you can read without leaving the sentence ---- */
+  var sups = [].slice.call(document.querySelectorAll("sup.r a"));
+  if (sups.length) {
+    var box = document.createElement("div");
+    box.className = "cite";
+    document.body.appendChild(box);
+    var hideT = null;
+    function hide(){ box.classList.remove("on"); }
+    function show(a){
+      if (hideT) { clearTimeout(hideT); hideT = null; }
+      var li = document.getElementById((a.getAttribute("href") || "").slice(1));
+      if (!li) return;
+      var t = (li.textContent || "").replace(/\s+/g, " ").trim();
+      if (t.length > 250) t = t.slice(0, 247) + "…";
+      box.textContent = t;
+      var w = Math.min(390, window.innerWidth - 32);
+      box.style.width = w + "px";
+      box.classList.add("on");
+      var r = a.getBoundingClientRect();
+      var left = r.left + window.pageXOffset + r.width / 2 - w / 2;
+      left = Math.max(16, Math.min(left, window.pageXOffset + window.innerWidth - w - 16));
+      box.style.left = left + "px";
+      var above = r.top + window.pageYOffset - box.offsetHeight - 10;
+      box.style.top = (r.top - box.offsetHeight - 10 < 8
+        ? r.bottom + window.pageYOffset + 10 : above) + "px";
+    }
+    sups.forEach(function(a){
+      a.addEventListener("mouseenter", function(){ show(a); });
+      a.addEventListener("focus", function(){ show(a); });
+      a.addEventListener("mouseleave", function(){ hideT = setTimeout(hide, 90); });
+      a.addEventListener("blur", hide);
+    });
+    window.addEventListener("scroll", hide, { passive: true });
+  }
+})();
+</script>
+
+<script>
+(function(){
+  /* dose explorer */
+  var sl = document.getElementById("dsl");
+  if (sl) {
+    var X0 = 78, X1 = 690, T0 = 50, T1 = 170;
+    var cur = document.getElementById("dcur"), cur2 = document.getElementById("dcur2"),
+        mark = document.getElementById("dmark"),
+        q = document.getElementById("dq"), val = document.getElementById("dval"),
+        c1 = document.getElementById("dc1"), c1n = document.getElementById("dc1n"),
+        c3 = document.getElementById("dc3"), c3n = document.getElementById("dc3n");
+    var Z = [
+      ["Below every published window",
+       "Under 5.0 ng/mL, below both of the windows the 2026 safety analysis derived from measured adverse-reaction data.",
+       "An exposure this low is rarely maintained on purpose.",
+       "Not because it has been shown to be insufficient, but because nobody has ever estimated whether the disease would stay controlled here. That is an absence of evidence, and it currently works as though it were evidence of absence."],
+      ["In the lower published window",
+       "5.0–7.5 ng/mL, the lower of the two windows derived from measured adverse-reaction data in 257 children.",
+       "Fewer adverse effects are expected here than higher up.",
+       "Whether this exposure is also enough to hold the disease is unknown, which is exactly why a team with a stable patient hesitates to come down to it."],
+      ["Between the two published windows",
+       "Between 7.5 and 8.0 ng/mL, in the interval the published safety analysis does not resolve.",
+       "Guidance here comes from inherited targets, not from data.",
+       "The 4–10 ng/mL range in routine use came from transplant immunosuppression, and three other published targets for this disease disagree with it and with each other."],
+      ["In the upper published window",
+       "8.0–10.2 ng/mL, one of the two windows the 2026 safety analysis derived from measured adverse-reaction data.",
+       "Many children are maintained in this range for years.",
+       "Adverse effects are documented across it, and the reason teams stay here is not evidence of benefit at this exposure but the absence of evidence at any lower one."],
+      ["Above every published window",
+       "Above 10.2 ng/mL, higher than both published windows and above the 4–10 ng/mL target in routine use.",
+       "Reducing the dose is clearly indicated here.",
+       "How far it can be reduced is the open question, and it is the one this company was founded to answer."]
+    ];
+    function zone(c){
+      if (c < 5.0) return 0;
+      if (c <= 7.5) return 1;
+      if (c < 8.0) return 2;
+      if (c <= 10.2) return 3;
+      return 4;
+    }
+    function draw(){
+      var c = parseFloat(sl.value);
+      var x = X0 + (c / 15) * (X1 - X0);
+      var p = 1 / (1 + Math.exp(-(c - 9) / 1.6));
+      var y = T1 - p * (T1 - T0);
+      cur.setAttribute("x1", x); cur.setAttribute("x2", x);
+      cur2.setAttribute("x1", x); cur2.setAttribute("x2", x);
+      mark.setAttribute("cx", x); mark.setAttribute("cy", y);
+      q.setAttribute("x", x);
+      val.textContent = c.toFixed(1);
+      var z = Z[zone(c)];
+      c1.textContent = z[0]; c1n.textContent = z[1];
+      c3.textContent = z[2]; c3n.textContent = z[3];
+    }
+    /* a control that walks the dose down to the place nobody has measured */
+    var REDUCE2 = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "play";
+    var LOWER = "Lower the dose", RESET = "Start again";
+    btn.textContent = LOWER;
+    sl.parentNode.insertBefore(btn, sl);
+    var raf = null;
+    function stop(){ if (raf) { cancelAnimationFrame(raf); raf = null; } }
+    function label(){ btn.textContent = (parseFloat(sl.value) <= 1.25) ? RESET : LOWER; }
+    function glide(to, dur){
+      stop();
+      if (REDUCE2) { sl.value = to; draw(); label(); return; }
+      var from = parseFloat(sl.value), t0 = null;
+      btn.disabled = true;
+      (function run(ts){
+        if (t0 === null) t0 = ts;
+        var k = Math.min(1, (ts - t0) / dur);
+        var e = 1 - Math.pow(1 - k, 3);
+        sl.value = (from + (to - from) * e).toFixed(1);
+        draw();
+        if (k < 1) raf = requestAnimationFrame(run);
+        else { raf = null; btn.disabled = false; label(); }
+      })(performance.now());
+    }
+    btn.addEventListener("click", function(){
+      if (parseFloat(sl.value) <= 1.25) glide(9, 1400);
+      else glide(1, 2600);
+    });
+    sl.addEventListener("input", function(){ stop(); btn.disabled = false; draw(); label(); });
+    draw();
+    label();
+  }
+})();
+</script>
+
+<script>
+(function(){
+
+  var ADDR = "natalie_rawlings@hms.harvard.edu";
+  var form = document.getElementById("cf");
+  var out = document.getElementById("out"), outt = document.getElementById("outt");
+  var ml = document.getElementById("ml"), cs = document.getElementById("cs");
+  function v(id){ return (document.getElementById(id).value || "").trim(); }
+
+  form.addEventListener("submit", function(ev){
+    ev.preventDefault();
+    var name = v("n"), email = v("e"), org = v("o"), msg = v("m");
+    var role = document.getElementById("r").value;
+    var subject = "Satis" + (name ? " — from " + name : " — enquiry");
+    var lines = [];
+    if (msg){ lines.push(msg); lines.push(""); }
+    lines.push("—");
+    if (name) lines.push("Name: " + name);
+    if (email) lines.push("Email: " + email);
+    if (org) lines.push("Institution: " + org);
+    lines.push("Reaching out as: " + role);
+    lines.push("Sent from the Satis concept page.");
+    var body = lines.join("\n");
+    outt.textContent = "To: " + ADDR + "\nSubject: " + subject + "\n\n" + body;
+    ml.href = "mailto:" + ADDR + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+    cs.textContent = "";
+    out.className = "on";
+    out.scrollIntoView({block:"nearest"});
+  });
+
+  document.getElementById("copy").addEventListener("click", function(){
+    var text = outt.textContent;
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ cs.textContent = "Copied."; },
+        function(){ cs.textContent = "Copying was blocked. Select the text above and copy it."; });
+    } else {
+      cs.textContent = "Copying was blocked. Select the text above and copy it.";
+    }
+  });
+
+})();
+</script>
+
+</body>
+</html>
