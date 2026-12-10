@@ -20,7 +20,8 @@
   --rule:#e4e1da; --rule-firm:#c2bdb3; --panel:#f3f1ec;
   --known:#16503f; --known-soft:rgba(22,80,63,.085);
   --gap:#9c3324; --gap-soft:rgba(156,51,36,.08);
-  --gap-lt:#e0705c; --mast:#2a2e34; --mast-rule:#3a3f46;
+  --gap-lt:#e8806a; --mast:#383e46; --mast-rule:#4a515a;
+  --wave-a:#333942; --wave-b:#414954; --wave-c:#4a5361;
   --serif:"Spectral",Georgia,"Times New Roman",serif;
   --ui:"Inter Tight",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
   --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
@@ -42,11 +43,11 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);
 .nav .sp{margin-left:auto}
 .nav a.l{font-family:var(--ui);font-size:.8rem;color:var(--soft);text-decoration:none}
 .nav a.l:hover{color:var(--ink)}
-.nav.ontop{background:rgba(42,46,52,.93);border-bottom-color:var(--mast-rule)}
+.nav.ontop{background:rgba(56,62,70,.93);border-bottom-color:var(--mast-rule)}
 .nav.ontop .mark{color:#f3f2f0}
 .nav.ontop .logo{fill:#f3f2f0}
 .nav.ontop .logo .a{fill:var(--gap-lt)}
-.nav.ontop a.l{color:#a3a9b0}
+.nav.ontop a.l{color:#b0b6bd}
 .nav.ontop a.l:hover,.nav.ontop a.l.act{color:#f3f2f0}
 .nav.ontop a.l.act::after{background:var(--gap-lt)}
 .nav.ontop .prog{background:var(--gap-lt)}
@@ -55,20 +56,30 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);
 .logo{width:18px;height:18px;vertical-align:-3.5px;margin-right:7px;fill:var(--ink)}
 .logo .a{fill:var(--gap)}
 
-.mast{padding:76px 0 66px;background:var(--mast);border-bottom:1px solid var(--mast-rule)}
-.mast .kicker{color:#a3a9b0}
+.mast{position:relative;overflow:hidden;padding:76px 0 66px;background:var(--mast);
+      border-bottom:1px solid var(--mast-rule)}
+.mast > .wrap{position:relative;z-index:1}
+.waves{position:absolute;left:0;right:0;bottom:0;height:74%;overflow:hidden;z-index:0;
+       pointer-events:none;opacity:.85}
+.waves svg{position:absolute;left:0;bottom:0;width:200%;height:100%}
+.waves path{will-change:transform}
+.waves .w1{animation:drift 52s linear infinite}
+.waves .w2{animation:drift 37s linear infinite;opacity:.8}
+.waves .w3{animation:drift 26s linear infinite;opacity:.62}
+@keyframes drift{from{transform:translateX(0)}to{transform:translateX(-1440px)}}
+.mast .kicker{color:#bcc2c8}
 .mast .kicker b{color:var(--gap-lt)}
-.mast .scititle{color:#b4b9bf}
-.mast .standfirst{color:#c3c8ce}
-.mast .byline{color:#9aa1a9}
-.mast .byline b{color:#d6d9dc}
+.mast .scititle{color:#c3c8ce}
+.mast .standfirst{color:#d2d7dc}
+.mast .byline{color:#c0c6cc}
+.mast .byline b{color:#e2e5e8}
 .mast sup.r a{color:var(--gap-lt)}
 .mast .wrap{display:grid;grid-template-columns:minmax(0,1fr) 344px;gap:0 54px;align-items:start}
 .mast .wrap > *{grid-column:1}
 .mast .mfig{grid-column:2;grid-row:1/span 40;margin:6px 0 0}
 .mast .mfig svg{display:block;width:100%;height:auto}
 .mast .mfig figcaption{font-family:var(--ui);font-size:.78rem;line-height:1.45;
-        color:#9aa1a9;margin:14px 0 0;max-width:40ch}
+        color:#c0c6cc;margin:14px 0 0;max-width:40ch}
 @media (max-width:980px){ .mast .wrap{display:block}
   .mast .mfig{max-width:344px;margin:40px 0 0} }
 .kicker{font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;
@@ -88,7 +99,13 @@ h1{font-family:var(--serif);font-weight:500;font-size:clamp(2.1rem,4.6vw,3.1rem)
         display:flex;flex-wrap:wrap;gap:8px 20px}
 .byline b{color:var(--soft);font-weight:550}
 
-section{padding:62px 0;border-bottom:1px solid var(--rule)}
+.bgwaves{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.bgwaves svg{position:absolute;left:0;top:0;width:200%;height:100%}
+.bgwaves .b1{animation:drift 150s linear infinite;opacity:.65}
+.bgwaves .b2{animation:drift 112s linear infinite;opacity:.55}
+.bgwaves .b3{animation:drift 86s linear infinite;opacity:.45}
+section{position:relative;padding:62px 0;border-bottom:1px solid var(--rule)}
+section > .wrap{position:relative;z-index:1}
 .sec{display:grid;grid-template-columns:124px minmax(0,1fr);gap:0 30px;align-items:start}
 .num{font-family:var(--mono);font-size:.66rem;color:var(--faint);padding-top:.7em;
      letter-spacing:.1em;text-transform:uppercase;line-height:1.5}
@@ -115,6 +132,11 @@ sup.r a:hover{text-decoration:underline}
 .aims .meta b{color:var(--soft);font-weight:550}
 
 /* generic two-column point rows */
+p.thesis{font-size:1.21rem;line-height:1.54;max-width:72ch;margin:22px 0 4px;
+        padding:22px 26px 23px;background:var(--panel);border-left:3px solid var(--gap);
+        color:var(--ink)}
+p.thesis b{font-weight:600}
+@media (max-width:640px){ p.thesis{padding:18px 18px 19px;font-size:1.12rem} }
 .bigpic{margin:30px 0 0;padding:22px 24px 24px;background:var(--panel);
         border-left:3px solid var(--gap)}
 .bigpic .lab{font-family:var(--ui);font-size:.74rem;letter-spacing:.11em;text-transform:uppercase;
@@ -202,7 +224,13 @@ ul.pts li b{color:var(--ink);font-weight:550}
 ul.pts li:last-child{margin-bottom:0}
 
 /* --- feature section: the impact argument --- */
-.feature{background:var(--panel);border-bottom:1px solid var(--rule-firm)}
+.feature{position:relative;overflow:hidden;background:var(--panel);
+         border-bottom:1px solid var(--rule-firm)}
+.feature > .wrap{position:relative;z-index:1}
+.fwaves{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;opacity:.85}
+.fwaves svg{position:absolute;left:0;bottom:0;width:200%;height:100%}
+.fwaves .b1{animation:drift 120s linear infinite}
+.fwaves .b2{animation:drift 84s linear infinite;opacity:.8}
 .feature h2{font-size:clamp(1.7rem,3.4vw,2.3rem);max-width:30ch}
 .feature .lede{font-size:1.14rem;line-height:1.6;color:var(--ink);max-width:76ch;font-weight:300}
 
@@ -266,8 +294,16 @@ h3.step{font-family:var(--ui);font-size:1.14rem;font-weight:650;letter-spacing:-
         color:var(--ink);margin:34px 0 12px}
 
 /* --- motion: blocks rise into place once, then stay --- */
-.rv{opacity:0;transform:translateY(16px);
-    transition:opacity .6s cubic-bezier(.22,.68,.3,1),transform .6s cubic-bezier(.22,.68,.3,1)}
+.rv{opacity:0;transform:translateY(28px) scale(.985);
+    transition:opacity .58s cubic-bezier(.2,.72,.3,1),
+               transform .72s cubic-bezier(.16,.88,.28,1.09)}
+.stat,details.d > summary,.dcard{transition:transform .22s cubic-bezier(.2,.8,.3,1.1)}
+.stat:hover,.dcard:hover{transform:translateY(-4px)}
+details.d > summary:hover{transform:translateX(3px)}
+.stat .v.ticking{animation:pop .9s cubic-bezier(.18,.86,.28,1.08)}
+@keyframes pop{0%{transform:scale(.9)}58%{transform:scale(1.055)}100%{transform:scale(1)}}
+.dose .play:hover{background:var(--gap-soft);transform:translateY(-2px)}
+.dose .play{transition:background .18s ease,transform .18s cubic-bezier(.2,.8,.3,1.1)}
 .rv.in{opacity:1;transform:none}
 
 /* --- reading progress and the section you are in --- */
@@ -305,11 +341,22 @@ details.d[open] .dbody{animation:dIn .3s cubic-bezier(.22,.68,.3,1)}
   .rv,.rv.in{opacity:1;transform:none;transition:none}
   details.d[open] .dbody{animation:none}
   .dose #dq{animation:none;opacity:1}
+  .waves path,.bgwaves path,.fwaves path{animation:none}
+  .stat .v.ticking{animation:none}
+  .stat:hover,.dcard:hover,details.d > summary:hover{transform:none}
   .nav .prog{transition:none}
 }
 </style>
 </head>
 <body>
+
+<div class="bgwaves" aria-hidden="true">
+  <svg viewBox="0 0 2880 1200" preserveAspectRatio="none">
+    <path class="b1" fill="#f4f1ea" d="M0.0 330.0L36.0 345.0L72.0 359.7L108.0 373.6L144.0 386.4L180.0 397.9L216.0 407.7L252.0 415.5L288.0 421.3L324.0 424.8L360.0 426.0L396.0 424.8L432.0 421.3L468.0 415.5L504.0 407.7L540.0 397.9L576.0 386.4L612.0 373.6L648.0 359.7L684.0 345.0L720.0 330.0L756.0 315.0L792.0 300.3L828.0 286.4L864.0 273.6L900.0 262.1L936.0 252.3L972.0 244.5L1008.0 238.7L1044.0 235.2L1080.0 234.0L1116.0 235.2L1152.0 238.7L1188.0 244.5L1224.0 252.3L1260.0 262.1L1296.0 273.6L1332.0 286.4L1368.0 300.3L1404.0 315.0L1440.0 330.0L1476.0 345.0L1512.0 359.7L1548.0 373.6L1584.0 386.4L1620.0 397.9L1656.0 407.7L1692.0 415.5L1728.0 421.3L1764.0 424.8L1800.0 426.0L1836.0 424.8L1872.0 421.3L1908.0 415.5L1944.0 407.7L1980.0 397.9L2016.0 386.4L2052.0 373.6L2088.0 359.7L2124.0 345.0L2160.0 330.0L2196.0 315.0L2232.0 300.3L2268.0 286.4L2304.0 273.6L2340.0 262.1L2376.0 252.3L2412.0 244.5L2448.0 238.7L2484.0 235.2L2520.0 234.0L2556.0 235.2L2592.0 238.7L2628.0 244.5L2664.0 252.3L2700.0 262.1L2736.0 273.6L2772.0 286.4L2808.0 300.3L2844.0 315.0L2880.0 330.0L2880 1200 L0 1200 Z"/>
+    <path class="b2" fill="#efebe1" d="M0.0 710.0L36.0 700.8L72.0 690.7L108.0 679.8L144.0 668.4L180.0 656.8L216.0 645.2L252.0 634.1L288.0 623.5L324.0 613.9L360.0 605.4L396.0 598.3L432.0 592.7L468.0 588.7L504.0 586.5L540.0 586.1L576.0 587.5L612.0 590.7L648.0 595.6L684.0 602.1L720.0 610.0L756.0 619.2L792.0 629.3L828.0 640.2L864.0 651.6L900.0 663.2L936.0 674.8L972.0 685.9L1008.0 696.5L1044.0 706.1L1080.0 714.6L1116.0 721.7L1152.0 727.3L1188.0 731.3L1224.0 733.5L1260.0 733.9L1296.0 732.5L1332.0 729.3L1368.0 724.4L1404.0 717.9L1440.0 710.0L1476.0 700.8L1512.0 690.7L1548.0 679.8L1584.0 668.4L1620.0 656.8L1656.0 645.2L1692.0 634.1L1728.0 623.5L1764.0 613.9L1800.0 605.4L1836.0 598.3L1872.0 592.7L1908.0 588.7L1944.0 586.5L1980.0 586.1L2016.0 587.5L2052.0 590.7L2088.0 595.6L2124.0 602.1L2160.0 610.0L2196.0 619.2L2232.0 629.3L2268.0 640.2L2304.0 651.6L2340.0 663.2L2376.0 674.8L2412.0 685.9L2448.0 696.5L2484.0 706.1L2520.0 714.6L2556.0 721.7L2592.0 727.3L2628.0 731.3L2664.0 733.5L2700.0 733.9L2736.0 732.5L2772.0 729.3L2808.0 724.4L2844.0 717.9L2880.0 710.0L2880 1200 L0 1200 Z"/>
+    <path class="b3" fill="#eae5d9" d="M0.0 902.4L36.0 902.1L72.0 903.2L108.0 905.7L144.0 909.5L180.0 914.6L216.0 920.9L252.0 928.0L288.0 936.0L324.0 944.6L360.0 953.5L396.0 962.6L432.0 971.6L468.0 980.4L504.0 988.6L540.0 996.2L576.0 1002.8L612.0 1008.4L648.0 1012.8L684.0 1015.9L720.0 1017.6L756.0 1017.9L792.0 1016.8L828.0 1014.3L864.0 1010.5L900.0 1005.4L936.0 999.1L972.0 992.0L1008.0 984.0L1044.0 975.4L1080.0 966.5L1116.0 957.4L1152.0 948.4L1188.0 939.6L1224.0 931.4L1260.0 923.8L1296.0 917.2L1332.0 911.6L1368.0 907.2L1404.0 904.1L1440.0 902.4L1476.0 902.1L1512.0 903.2L1548.0 905.7L1584.0 909.5L1620.0 914.6L1656.0 920.9L1692.0 928.0L1728.0 936.0L1764.0 944.6L1800.0 953.5L1836.0 962.6L1872.0 971.6L1908.0 980.4L1944.0 988.6L1980.0 996.2L2016.0 1002.8L2052.0 1008.4L2088.0 1012.8L2124.0 1015.9L2160.0 1017.6L2196.0 1017.9L2232.0 1016.8L2268.0 1014.3L2304.0 1010.5L2340.0 1005.4L2376.0 999.1L2412.0 992.0L2448.0 984.0L2484.0 975.4L2520.0 966.5L2556.0 957.4L2592.0 948.4L2628.0 939.6L2664.0 931.4L2700.0 923.8L2736.0 917.2L2772.0 911.6L2808.0 907.2L2844.0 904.1L2880.0 902.4L2880 1200 L0 1200 Z"/>
+  </svg>
+</div>
 
 <nav class="nav ontop">
   <div class="wrap"><div class="nav-in">
@@ -327,6 +374,13 @@ details.d[open] .dbody{animation:dIn .3s cubic-bezier(.22,.68,.3,1)}
 </nav>
 
 <header class="mast" id="top">
+    <div class="waves" aria-hidden="true">
+      <svg viewBox="0 0 2880 420" preserveAspectRatio="none">
+        <path class="w1" fill="var(--wave-a)" d="M0.0 140.0L30.0 148.8L60.0 157.0L90.0 164.0L120.0 169.4L150.0 172.8L180.0 174.0L210.0 172.8L240.0 169.4L270.0 164.0L300.0 157.0L330.0 148.8L360.0 140.0L390.0 131.2L420.0 123.0L450.0 116.0L480.0 110.6L510.0 107.2L540.0 106.0L570.0 107.2L600.0 110.6L630.0 116.0L660.0 123.0L690.0 131.2L720.0 140.0L750.0 148.8L780.0 157.0L810.0 164.0L840.0 169.4L870.0 172.8L900.0 174.0L930.0 172.8L960.0 169.4L990.0 164.0L1020.0 157.0L1050.0 148.8L1080.0 140.0L1110.0 131.2L1140.0 123.0L1170.0 116.0L1200.0 110.6L1230.0 107.2L1260.0 106.0L1290.0 107.2L1320.0 110.6L1350.0 116.0L1380.0 123.0L1410.0 131.2L1440.0 140.0L1470.0 148.8L1500.0 157.0L1530.0 164.0L1560.0 169.4L1590.0 172.8L1620.0 174.0L1650.0 172.8L1680.0 169.4L1710.0 164.0L1740.0 157.0L1770.0 148.8L1800.0 140.0L1830.0 131.2L1860.0 123.0L1890.0 116.0L1920.0 110.6L1950.0 107.2L1980.0 106.0L2010.0 107.2L2040.0 110.6L2070.0 116.0L2100.0 123.0L2130.0 131.2L2160.0 140.0L2190.0 148.8L2220.0 157.0L2250.0 164.0L2280.0 169.4L2310.0 172.8L2340.0 174.0L2370.0 172.8L2400.0 169.4L2430.0 164.0L2460.0 157.0L2490.0 148.8L2520.0 140.0L2550.0 131.2L2580.0 123.0L2610.0 116.0L2640.0 110.6L2670.0 107.2L2700.0 106.0L2730.0 107.2L2760.0 110.6L2790.0 116.0L2820.0 123.0L2850.0 131.2L2880.0 140.0L2880 420 L0 420 Z"/>
+        <path class="w2" fill="var(--wave-b)" d="M0.0 254.4L30.0 250.3L60.0 244.9L90.0 238.6L120.0 231.9L150.0 225.1L180.0 218.9L210.0 213.5L240.0 209.4L270.0 206.8L300.0 206.0L330.0 206.9L360.0 209.6L390.0 213.7L420.0 219.1L450.0 225.4L480.0 232.1L510.0 238.9L540.0 245.1L570.0 250.5L600.0 254.6L630.0 257.2L660.0 258.0L690.0 257.1L720.0 254.4L750.0 250.3L780.0 244.9L810.0 238.6L840.0 231.9L870.0 225.1L900.0 218.9L930.0 213.5L960.0 209.4L990.0 206.8L1020.0 206.0L1050.0 206.9L1080.0 209.6L1110.0 213.7L1140.0 219.1L1170.0 225.4L1200.0 232.1L1230.0 238.9L1260.0 245.1L1290.0 250.5L1320.0 254.6L1350.0 257.2L1380.0 258.0L1410.0 257.1L1440.0 254.4L1470.0 250.3L1500.0 244.9L1530.0 238.6L1560.0 231.9L1590.0 225.1L1620.0 218.9L1650.0 213.5L1680.0 209.4L1710.0 206.8L1740.0 206.0L1770.0 206.9L1800.0 209.6L1830.0 213.7L1860.0 219.1L1890.0 225.4L1920.0 232.1L1950.0 238.9L1980.0 245.1L2010.0 250.5L2040.0 254.6L2070.0 257.2L2100.0 258.0L2130.0 257.1L2160.0 254.4L2190.0 250.3L2220.0 244.9L2250.0 238.6L2280.0 231.9L2310.0 225.1L2340.0 218.9L2370.0 213.5L2400.0 209.4L2430.0 206.8L2460.0 206.0L2490.0 206.9L2520.0 209.6L2550.0 213.7L2580.0 219.1L2610.0 225.4L2640.0 232.1L2670.0 238.9L2700.0 245.1L2730.0 250.5L2760.0 254.6L2790.0 257.2L2820.0 258.0L2850.0 257.1L2880.0 254.4L2880 420 L0 420 Z"/>
+        <path class="w3" fill="var(--wave-c)" d="M0.0 303.7L30.0 302.2L60.0 302.1L90.0 303.4L120.0 305.9L150.0 309.5L180.0 314.0L210.0 319.0L240.0 324.2L270.0 329.3L300.0 333.9L330.0 337.6L360.0 340.3L390.0 341.8L420.0 341.9L450.0 340.6L480.0 338.1L510.0 334.5L540.0 330.0L570.0 325.0L600.0 319.8L630.0 314.7L660.0 310.1L690.0 306.4L720.0 303.7L750.0 302.2L780.0 302.1L810.0 303.4L840.0 305.9L870.0 309.5L900.0 314.0L930.0 319.0L960.0 324.2L990.0 329.3L1020.0 333.9L1050.0 337.6L1080.0 340.3L1110.0 341.8L1140.0 341.9L1170.0 340.6L1200.0 338.1L1230.0 334.5L1260.0 330.0L1290.0 325.0L1320.0 319.8L1350.0 314.7L1380.0 310.1L1410.0 306.4L1440.0 303.7L1470.0 302.2L1500.0 302.1L1530.0 303.4L1560.0 305.9L1590.0 309.5L1620.0 314.0L1650.0 319.0L1680.0 324.2L1710.0 329.3L1740.0 333.9L1770.0 337.6L1800.0 340.3L1830.0 341.8L1860.0 341.9L1890.0 340.6L1920.0 338.1L1950.0 334.5L1980.0 330.0L2010.0 325.0L2040.0 319.8L2070.0 314.7L2100.0 310.1L2130.0 306.4L2160.0 303.7L2190.0 302.2L2220.0 302.1L2250.0 303.4L2280.0 305.9L2310.0 309.5L2340.0 314.0L2370.0 319.0L2400.0 324.2L2430.0 329.3L2460.0 333.9L2490.0 337.6L2520.0 340.3L2550.0 341.8L2580.0 341.9L2610.0 340.6L2640.0 338.1L2670.0 334.5L2700.0 330.0L2730.0 325.0L2760.0 319.8L2790.0 314.7L2820.0 310.1L2850.0 306.4L2880.0 303.7L2880 420 L0 420 Z"/>
+      </svg>
+    </div>
   <div class="wrap">
     <p class="kicker"><b>Satis Biosciences</b> &middot; Health Care &amp; Life Sciences</p>
     <h1>Sirolimus works.<span>How low can the dose go?</span></h1>
@@ -348,29 +402,29 @@ details.d[open] .dbody{animation:dIn .3s cubic-bezier(.22,.68,.3,1)}
            millilitre. Two narrow bands, 8.0 to 10.2 and 5.0 to 7.5, are marked as the windows derived
            from measured toxicity. The whole region below 5.0 is empty and labelled not established.">
         <text x="0" y="14" font-family="IBM Plex Mono, monospace" font-size="9.5"
-              letter-spacing="1.3" fill="#8d9299">SIROLIMUS TROUGH, ng/mL</text>
-        <line x1="44" y1="34" x2="44" y2="344" stroke="#50575f" stroke-width="1"/>
-        <g font-family="IBM Plex Mono, monospace" font-size="10" fill="#8d9299" text-anchor="end">
-          <line x1="38" y1="40" x2="44" y2="40" stroke="#50575f"/><text x="33" y="43.5">15</text>
-          <line x1="38" y1="140" x2="44" y2="140" stroke="#50575f"/><text x="33" y="143.5">10</text>
-          <line x1="38" y1="240" x2="44" y2="240" stroke="#50575f"/><text x="33" y="243.5">5</text>
-          <line x1="38" y1="340" x2="44" y2="340" stroke="#50575f"/><text x="33" y="343.5">0</text>
+              letter-spacing="1.3" fill="#aeb4bb">SIROLIMUS TROUGH, ng/mL</text>
+        <line x1="44" y1="34" x2="44" y2="344" stroke="#6e7681" stroke-width="1"/>
+        <g font-family="IBM Plex Mono, monospace" font-size="10" fill="#aeb4bb" text-anchor="end">
+          <line x1="38" y1="40" x2="44" y2="40" stroke="#6e7681"/><text x="33" y="43.5">15</text>
+          <line x1="38" y1="140" x2="44" y2="140" stroke="#6e7681"/><text x="33" y="143.5">10</text>
+          <line x1="38" y1="240" x2="44" y2="240" stroke="#6e7681"/><text x="33" y="243.5">5</text>
+          <line x1="38" y1="340" x2="44" y2="340" stroke="#6e7681"/><text x="33" y="343.5">0</text>
         </g>
-        <rect x="60" y="136" width="172" height="44" fill="rgba(224,112,92,.17)"
-              stroke="#e0705c" stroke-width="1"/>
-        <rect x="60" y="190" width="172" height="50" fill="rgba(224,112,92,.17)"
-              stroke="#e0705c" stroke-width="1"/>
-        <g font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#e0705c">
+        <rect x="60" y="136" width="172" height="44" fill="rgba(232,128,106,.18)"
+              stroke="#e8806a" stroke-width="1"/>
+        <rect x="60" y="190" width="172" height="50" fill="rgba(232,128,106,.18)"
+              stroke="#e8806a" stroke-width="1"/>
+        <g font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#e8806a">
           <text x="242" y="161">8.0&#8211;10.2</text>
           <text x="242" y="218">5.0&#8211;7.5</text>
         </g>
-        <path d="M60 244 L52 244 L52 336 L60 336" fill="none" stroke="#e0705c" stroke-width="1"/>
+        <path d="M60 244 L52 244 L52 336 L60 336" fill="none" stroke="#e8806a" stroke-width="1"/>
         <text x="66" y="276" font-family="IBM Plex Mono, monospace" font-size="9.5"
-              letter-spacing="1.3" fill="#e0705c">NOT ESTABLISHED</text>
+              letter-spacing="1.3" fill="#e8806a">NOT ESTABLISHED</text>
         <text x="66" y="300" font-family="Spectral, Georgia, serif" font-style="italic"
-              font-size="14" fill="#b4b9bf">the lowest exposure</text>
+              font-size="14" fill="#c3c8ce">the lowest exposure</text>
         <text x="66" y="318" font-family="Spectral, Georgia, serif" font-style="italic"
-              font-size="14" fill="#b4b9bf">that limits disease</text>
+              font-size="14" fill="#c3c8ce">that limits disease</text>
       </svg>
       <figcaption>Both windows were derived from measured toxicity in 257 children.<sup
         class="r"><a href="#r2">2</a></sup> Nothing below them has been estimated.</figcaption>
@@ -438,17 +492,23 @@ details.d[open] .dbody{animation:dIn .3s cubic-bezier(.22,.68,.3,1)}
 
       <h3 class="step" id="stepin">Here&rsquo;s where we step in</h3>
 
-      <p>The first estimate requires no new patients and no laboratory. Published patient-level
-      records already link measured sirolimus concentrations to symptom control over time, including
-      in children whose dose was deliberately reduced. Pooling those records in a Bayesian
-      hierarchical model yields a first estimate of the minimum effective exposure, with credible
-      intervals that state what the pooled data can and cannot
+      <p class="thesis">The first estimate requires no new patients and no laboratory. Published
+      patient-level records already link measured sirolimus concentrations to symptom control over
+      time, including in children whose dose was deliberately reduced. Pooling those records in a
+      Bayesian hierarchical model yields <b>a first estimate of the minimum effective exposure</b>,
+      with credible intervals that state what the pooled data can and cannot
       support.<sup class="r"><a href="#r9">9</a></sup></p>
     </div>
   </div>
 </section>
 
 <section id="matters" class="feature">
+  <div class="fwaves" aria-hidden="true">
+    <svg viewBox="0 0 2880 1200" preserveAspectRatio="none">
+      <path class="b1" fill="#edeae0" d="M0.0 508.4L36.0 513.7L72.0 516.9L108.0 518.0L144.0 516.9L180.0 513.7L216.0 508.4L252.0 501.2L288.0 492.2L324.0 481.7L360.0 469.9L396.0 457.2L432.0 443.7L468.0 430.0L504.0 416.2L540.0 402.8L576.0 390.0L612.0 378.2L648.0 367.7L684.0 358.8L720.0 351.6L756.0 346.3L792.0 343.1L828.0 342.0L864.0 343.1L900.0 346.3L936.0 351.6L972.0 358.8L1008.0 367.8L1044.0 378.3L1080.0 390.1L1116.0 402.8L1152.0 416.3L1188.0 430.0L1224.0 443.8L1260.0 457.2L1296.0 470.0L1332.0 481.8L1368.0 492.3L1404.0 501.2L1440.0 508.4L1476.0 513.7L1512.0 516.9L1548.0 518.0L1584.0 516.9L1620.0 513.7L1656.0 508.4L1692.0 501.2L1728.0 492.2L1764.0 481.7L1800.0 469.9L1836.0 457.2L1872.0 443.7L1908.0 430.0L1944.0 416.2L1980.0 402.8L2016.0 390.0L2052.0 378.2L2088.0 367.7L2124.0 358.8L2160.0 351.6L2196.0 346.3L2232.0 343.1L2268.0 342.0L2304.0 343.1L2340.0 346.3L2376.0 351.6L2412.0 358.8L2448.0 367.8L2484.0 378.3L2520.0 390.1L2556.0 402.8L2592.0 416.3L2628.0 430.0L2664.0 443.8L2700.0 457.2L2736.0 470.0L2772.0 481.8L2808.0 492.3L2844.0 501.2L2880.0 508.4L2880 1200 L0 1200 Z"/>
+      <path class="b2" fill="#e7e2d6" d="M0.0 770.8L36.0 761.9L72.0 753.9L108.0 747.1L144.0 741.6L180.0 737.5L216.0 735.0L252.0 734.0L288.0 734.7L324.0 737.0L360.0 740.8L396.0 746.1L432.0 752.7L468.0 760.5L504.0 769.3L540.0 778.8L576.0 788.8L612.0 799.2L648.0 809.5L684.0 819.6L720.0 829.2L756.0 838.1L792.0 846.1L828.0 852.9L864.0 858.4L900.0 862.5L936.0 865.0L972.0 866.0L1008.0 865.3L1044.0 863.0L1080.0 859.2L1116.0 853.9L1152.0 847.3L1188.0 839.5L1224.0 830.7L1260.0 821.2L1296.0 811.2L1332.0 800.8L1368.0 790.5L1404.0 780.4L1440.0 770.8L1476.0 761.9L1512.0 753.9L1548.0 747.1L1584.0 741.6L1620.0 737.5L1656.0 735.0L1692.0 734.0L1728.0 734.7L1764.0 737.0L1800.0 740.8L1836.0 746.1L1872.0 752.7L1908.0 760.5L1944.0 769.3L1980.0 778.8L2016.0 788.8L2052.0 799.2L2088.0 809.5L2124.0 819.6L2160.0 829.2L2196.0 838.1L2232.0 846.1L2268.0 852.9L2304.0 858.4L2340.0 862.5L2376.0 865.0L2412.0 866.0L2448.0 865.3L2484.0 863.0L2520.0 859.2L2556.0 853.9L2592.0 847.3L2628.0 839.5L2664.0 830.7L2700.0 821.2L2736.0 811.2L2772.0 800.8L2808.0 790.5L2844.0 780.4L2880.0 770.8L2880 1200 L0 1200 Z"/>
+    </svg>
+  </div>
   <div class="wrap sec">
     <div class="num">Why it<br>matters</div>
     <div>
@@ -1393,7 +1453,7 @@ L 622.08 152.424
     blocks.forEach(function(el){
       var i = 0, sib = el;
       while ((sib = sib.previousElementSibling)) i++;
-      el.style.transitionDelay = Math.min(i, 4) * 55 + "ms";
+      el.style.transitionDelay = Math.min(i, 5) * 70 + "ms";
       el.classList.add("rv");
       io.observe(el);
     });
@@ -1418,6 +1478,7 @@ L 622.08 152.424
         var pre = m[1], target = parseFloat(m[2]), post = m[3];
         var dec = (m[2].indexOf(".") >= 0) ? 1 : 0;
         if (!(target > 0)) return;
+        el.classList.add("ticking");
         var t0 = null, dur = 850;
         function step(ts){
           if (t0 === null) t0 = ts;
@@ -1425,7 +1486,7 @@ L 622.08 152.424
           var v = target * (1 - Math.pow(1 - k, 3));
           el.textContent = pre + v.toFixed(dec) + post;
           if (k < 1) requestAnimationFrame(step);
-          else el.textContent = pre + m[2] + post;
+          else { el.textContent = pre + m[2] + post; el.classList.remove("ticking"); }
         }
         requestAnimationFrame(step);
       });
