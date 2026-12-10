@@ -6,3 +6,5 @@ no build step. GitHub Pages serves the file directly from the `main` branch.
 
 To update the site, replace `index.html` with the new version and commit it. The live page
 refreshes within a minute or two.
+
+To access the site: https://natalierawlingsss.github.io/satis/
