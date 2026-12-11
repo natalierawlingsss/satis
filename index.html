@@ -252,6 +252,34 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--ink);outline-off
 .bsplit li{font-size:1rem;line-height:1.55;margin:0 0 9px}
 .bsplit li:last-child{margin:0}
 .bcta{display:flex;flex-wrap:wrap;gap:11px;margin:0}
+.bcard ul,.bsplit ul{margin:0;padding:0 0 0 17px}
+.bcard li{font-size:1rem;line-height:1.5;margin:0 0 10px}
+.bcard li:last-child{margin:0}
+.bcard li b,.bsplit li b{color:var(--ink);font-weight:650}
+.bsplit .yes li::marker{color:var(--known)}
+.bsplit .no li::marker{color:var(--gap)}
+.bsplit .yes .bk{color:var(--known)}
+.brief .stats{margin:0 0 26px;border-color:var(--rule-firm);background:var(--rule-firm)}
+.brief .stat{background:#fff}
+.cov{background:#fff;border:1px solid var(--rule-firm);padding:18px 21px 19px;margin:0 0 26px}
+.covrow{display:grid;grid-template-columns:142px minmax(0,1fr);gap:0 14px;align-items:center;
+  margin:0 0 9px}
+.covrow:last-child{margin:0}
+.covlab{font-family:var(--ui);font-weight:650;font-size:.8rem;color:var(--ink)}
+.covtrack{position:relative;height:32px;border:1px solid var(--rule-firm);border-radius:2px;
+  overflow:hidden;background:repeating-linear-gradient(135deg,#fff 0 6px,var(--rule) 6px 7px)}
+.covfill{position:absolute;left:0;top:0;bottom:0;width:0;background:#e6eeea;
+  border-right:2px solid var(--known);animation:covgrow 2.4s cubic-bezier(.22,.9,.3,1) .4s forwards}
+@keyframes covgrow{to{width:100%}}
+.covtag{position:absolute;top:50%;transform:translateY(-50%);z-index:1;font-family:var(--mono);
+  font-size:.71rem;letter-spacing:.04em;left:12px;color:var(--known)}
+.covtag.alt{color:var(--gap);left:36px}
+.covq{position:absolute;left:13px;top:50%;transform:translateY(-50%);font-family:var(--ui);
+  font-weight:700;font-size:1.06rem;color:var(--gap);animation:qpulse 2.8s ease-in-out infinite}
+@media (max-width:640px){
+  .covrow{grid-template-columns:1fr;gap:5px}
+  .covlab{font-size:.76rem}
+}
 @media (max-width:860px){
   .brief{padding:42px 0 46px}
   .brief .bhead{display:block}
@@ -399,6 +427,8 @@ details.d[open] .dbody{animation:dIn .3s cubic-bezier(.22,.68,.3,1)}
   .dose #dq{animation:none;opacity:1}
   .waves path,.bgwaves path,.fwaves path{animation:none}
   .stat .v.ticking{animation:none}
+  .covfill{animation:none;width:100%}
+  .covq{animation:none}
   .stat:hover,.dcard:hover,details.d > summary:hover{transform:none}
   .nav .prog{transition:none}
 }
@@ -495,82 +525,110 @@ details.d[open] .dbody{animation:dIn .3s cubic-bezier(.22,.68,.3,1)}
   <div class="wrap">
     <p class="blab">In brief</p>
     <div class="bhead">
-      <h2 class="vp">We estimate the lowest drug concentration that still holds a child&rsquo;s
-      disease, and give the clinician that target with its uncertainty.</h2>
-      <p class="vsub">We begin with children on long-term sirolimus for vascular anomalies, where
-      the concentration that causes harm was quantified in 2026 and the concentration that is
-      sufficient has never been estimated. The first answer takes six months of analyst time, with
-      no laboratory, no ethics approval and no newly recruited patient.</p>
+      <h2 class="vp">We are finding the lowest sirolimus blood level that keeps a child&rsquo;s
+      vascular malformation under control.</h2>
+      <p class="vsub">Children stay on this drug for years, and the blood level that
+      <b>causes side effects</b> was measured in 2026, while the level that is
+      <b>enough to work</b> has never been measured. Until it is, nobody can tell a family how far
+      the dose could safely come down.</p>
+    </div>
+
+    <div class="stats">
+      <div class="stat good"><p class="v">257</p><p class="k">children in the 2026 cohort that
+      first linked drug exposure to adverse reactions in this disease.<sup class="r"><a href="#r2">2</a></sup></p></div>
+      <div class="stat alert"><p class="v">0</p><p class="k">studies have measured the blood level
+      that is <b>enough</b> to keep the disease controlled.</p></div>
+      <div class="stat"><p class="v">6 months</p><p class="k">to a first answer. No laboratory, no
+      ethics approval, no newly recruited patient.</p></div>
+      <div class="stat"><p class="v">~20 centers</p><p class="k">multidisciplinary vascular
+      anomalies programs in North America: the initial market.</p></div>
+    </div>
+
+    <div class="cov">
+      <p class="bk">How much of the dose&ndash;response relationship exists</p>
+      <div class="covrow">
+        <span class="covlab">Exposure&ndash;toxicity</span>
+        <div class="covtrack"><div class="covfill"></div>
+          <span class="covtag">quantified, 257 children, 2026</span></div>
+      </div>
+      <div class="covrow">
+        <span class="covlab">Exposure&ndash;efficacy</span>
+        <div class="covtrack"><span class="covq">?</span>
+          <span class="covtag alt">never estimated</span></div>
+      </div>
     </div>
 
     <div class="bgrid">
-      <div class="bcard"><p class="bk">Problem</p><p>A child who responds stays on treatment for
-      years at a concentration no trial derived from efficacy, and adverse effects are reported in
-      roughly half of treated patients.<sup class="r"><a href="#r12">12</a></sup></p></div>
-      <div class="bcard"><p class="bk">Method</p><p>A Bayesian hierarchical exposure&ndash;response
-      model fitted to published patient-level records that link measured concentrations to symptom
-      control over time, returning a maintenance target with a credible interval.</p></div>
-      <div class="bcard"><p class="bk">Validation</p><p>Independent cohorts from vascular anomalies
-      centers, testing whether the model predicts which children hold their response after a dose
-      reduction, before any prospective de-escalation trial.</p></div>
+      <div class="bcard"><p class="bk">Problem</p>
+        <ul>
+          <li><b>Years of exposure.</b> A child who responds stays on the drug for years.</li>
+          <li><b>At a concentration nobody derived.</b> No trial set the target from efficacy.</li>
+          <li><b>Harm is measurable.</b> Adverse effects in roughly half of treated
+          patients.<sup class="r"><a href="#r12">12</a></sup></li>
+        </ul>
+      </div>
+      <div class="bcard"><p class="bk">Method</p>
+        <ul>
+          <li><b>Published records</b> that link a measured concentration to symptom control in the
+          same child over time.</li>
+          <li><b>A Bayesian hierarchical model,</b> pooled across studies, preregistered before any
+          outcome data is read.</li>
+          <li><b>A target with a credible interval,</b> not a point estimate.</li>
+        </ul>
+      </div>
+      <div class="bcard"><p class="bk">Validation</p>
+        <ul>
+          <li><b>Independent cohorts</b> from vascular anomalies centers.</li>
+          <li><b>The test:</b> does the model predict who holds their response after a dose
+          reduction?</li>
+          <li><b>Only then</b> a prospective de-escalation trial.</li>
+        </ul>
+      </div>
     </div>
 
     <div class="bsplit">
-      <div>
+      <div class="yes">
         <p class="bk">Established today</p>
         <ul>
-          <li>Adverse reactions rise with trough concentration, and the windows 5.0&ndash;7.5 and
-          8.0&ndash;10.2 ng/mL were derived from 257 children.<sup class="r"><a href="#r2">2</a></sup></li>
-          <li>Symptom control has been demonstrated prospectively at a target of 10&ndash;15 ng/mL
-          and at a target of 4&ndash;10 ng/mL.<sup class="r"><a href="#r3">3</a>,<a href="#r6">6</a></sup></li>
-          <li>Roughly half of children lose control when treatment stops, which is why therapy runs
-          for years.<sup class="r"><a href="#r5">5</a>,<a href="#r12">12</a></sup></li>
+          <li>Adverse reactions <b>rise</b> with trough concentration; the windows 5.0&ndash;7.5 and
+          8.0&ndash;10.2 ng/mL came from 257 children.<sup class="r"><a href="#r2">2</a></sup></li>
+          <li>Symptom control has been shown prospectively at <b>10&ndash;15</b> ng/mL and at
+          <b>4&ndash;10</b> ng/mL.<sup class="r"><a href="#r3">3</a>,<a href="#r6">6</a></sup></li>
+          <li>Roughly <b>half</b> of children lose control when treatment stops.<sup class="r"><a href="#r5">5</a>,<a href="#r12">12</a></sup></li>
         </ul>
       </div>
-      <div>
-        <p class="bk">What our model would estimate</p>
+      <div class="no">
+        <p class="bk">Never estimated</p>
         <ul>
-          <li>The lowest maintenance concentration at which control is sustained, reported with its
-          credible interval.</li>
-          <li>Whether a child held at one concentration would still be held at a lower one.</li>
-          <li>Which children a pooled target is unreliable for, so that the recommendation can say
-          when not to lower.</li>
+          <li>The <b>lowest</b> maintenance concentration at which control is sustained.</li>
+          <li>Whether a child held at one concentration would <b>still be held</b> at a lower
+          one.</li>
+          <li>Which children a pooled target is <b>unreliable</b> for.</li>
         </ul>
       </div>
     </div>
 
     <div class="bgrid two">
-      <div class="bcard"><p class="bk">What we sell, and who pays</p><p>A maintenance-target
-      recommendation with its uncertainty, delivered into the therapeutic drug monitoring a center
-      already runs rather than as a separate system. The buyer is the children&rsquo;s hospital
-      vascular anomalies program, under an annual license held with its clinical pharmacology or
-      pharmacy service, either directly or through the precision-dosing platform the hospital
-      already licenses. Approximately 20 multidisciplinary centers in North America are the initial
-      market.</p></div>
-      <div class="bcard"><p class="bk">Why a published range is not the product</p><p>A target
-      range, once published, can be applied by any pharmacist without buying anything, so the range
-      is a paper rather than a company. The product is the algorithm that turns it into this
-      child&rsquo;s dose, carrying weight, maturation and CYP3A5 genotype, which are the covariates
-      shown to govern sirolimus clearance in children with vascular
-      tumors,<sup class="r"><a href="#r8">8</a>,<a href="#r25">25</a></sup> and returning the number inside the ordering workflow at the
-      visit where the decision is made.</p></div>
-    </div>
-
-    <div class="bgrid two">
-      <div class="bcard"><p class="bk">Where the money is</p><p>Sirolimus is generic and
-      inexpensive, so the economic case does not rest on the drug. It rests on what a lower
-      sustained exposure avoids: the management of grade 3 or higher toxicity, which occurred in
-      27% of patients in the phase 2 trial;<sup class="r"><a href="#r3">3</a></sup> the interruptions that toxicity
-      forces; and the loss of control, with the procedures it brings back, in roughly half of the
-      children whose treatment stops.<sup class="r"><a href="#r5">5</a>,<a href="#r12">12</a></sup> Unit costs are not yet attached to those
-      categories, and that model is the next thing we build.</p></div>
-      <div class="bcard"><p class="bk">What this is not</p><p>The first deliverable is a research
-      estimate, not a medical device. Any clinician-facing version is clinical decision support, and
-      no target it produces should change a child&rsquo;s dose before it has been tested
-      prospectively under a protocol with a pre-specified rescue rule. The two risks we treat as
-      binding are stated in full under Study design: whether enough individual, time-linked records
-      exist to identify the curve at all, and whether a lower concentration can be told apart from a
-      disease that was going to stay quiet anyway.</p></div>
+      <div class="bcard"><p class="bk">What we sell, and who pays</p>
+        <ul>
+          <li><b>The product:</b> a recommended blood level for this child, with the range of
+          error around it, delivered into the drug monitoring a center already runs.</li>
+          <li><b>The buyer:</b> the children&rsquo;s hospital vascular anomalies program, on an
+          annual license held with clinical pharmacology or pharmacy.</li>
+          <li><b>The saving is not the drug,</b> which is generic. It is the grade 3 or higher
+          toxicity seen in 27% of phase 2 patients,<sup class="r"><a href="#r3">3</a></sup> and the interruptions and
+          recurrences that follow it.<sup class="r"><a href="#r5">5</a>,<a href="#r12">12</a></sup></li>
+        </ul>
+      </div>
+      <div class="bcard"><p class="bk">Why a published range is not the product</p>
+        <ul>
+          <li><b>A range is a paper.</b> Any pharmacist can apply it without buying anything.</li>
+          <li><b>The algorithm is the product.</b> Weight, maturation and CYP3A5 genotype turn a
+          population target into this child&rsquo;s dose.<sup class="r"><a href="#r8">8</a>,<a href="#r25">25</a></sup></li>
+          <li><b>The workflow is the lock.</b> The number arrives in the order, at the visit where
+          the decision is made.</li>
+        </ul>
+      </div>
     </div>
 
     <p class="bcta">
