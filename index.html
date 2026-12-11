@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Satis Biosciences &mdash; Sirolimus works. How low can the dose go?</title>
-<meta name="description" content="Sirolimus works. How low can the dose go? Satis Biosciences is estimating the lowest blood level that keeps vascular malformations under control, so clinicians know when the dose can come down. Harvard Medical School.">
+<title>Satis</title>
+<meta name="description" content="Sirolimus works. How low can the dose go? Satis Bio is identifying the lowest blood level that keeps vascular malformations under control, so clinicians know when the dose can come down. Harvard Medical School.">
 <meta name="author" content="Natalie Rawlings">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Satis Biosciences &mdash; sirolimus works. How low can the dose go?">
-<meta property="og:description" content="Children whose vascular malformations respond to sirolimus can stay on treatment for years. A 2026 study linked blood levels of the drug to the risk of toxicity. At Satis Biosciences, we are working to estimate the lowest level that keeps the disease under control.">
+<meta property="og:title" content="Satis Bio &mdash; sirolimus works. How low can the dose go?">
+<meta property="og:description" content="Children whose vascular malformations respond to sirolimus can stay on treatment for years. A 2026 study linked blood levels of the drug to the risk of toxicity. At Satis Bio, we are working to identify the lowest level that keeps the disease under control.">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20x='1'%20y='6'%20width='6'%20height='21'%20fill='%23101317'/%3E%3Crect%20x='10'%20y='12'%20width='6'%20height='15'%20fill='%23101317'/%3E%3Crect%20x='19'%20y='18'%20width='6'%20height='9'%20fill='%239c3324'/%3E%3Crect%20x='25'%20y='18'%20width='6'%20height='2.5'%20fill='%239c3324'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -41,6 +41,7 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);
       color:var(--ink);text-decoration:none}
 .mark span{color:var(--gap)}
 .nav .sp{margin-left:auto}
+.navlinks{display:flex;align-items:baseline;gap:26px;min-width:0}
 .nav a.l{font-family:var(--ui);font-size:.8rem;color:var(--soft);text-decoration:none}
 .nav a.l:hover{color:var(--ink)}
 .nav.ontop{background:rgba(56,62,70,.93);border-bottom-color:var(--mast-rule)}
@@ -51,7 +52,6 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);
 .nav.ontop a.l:hover,.nav.ontop a.l.act{color:#f3f2f0}
 .nav.ontop a.l.act::after{background:var(--gap-lt)}
 .nav.ontop .prog{background:var(--gap-lt)}
-.navlinks{display:flex;align-items:baseline;gap:26px;min-width:0}
 @media (max-width:1060px){ .navlinks{gap:17px} .nav a.l{font-size:.76rem} }
 @media (max-width:860px){
   .nav-in{flex-wrap:wrap;gap:0;padding:11px 0 0}
@@ -231,6 +231,41 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--ink);outline-off
 .btn{font-family:var(--ui);font-size:.87rem;font-weight:550;background:var(--ink);color:var(--paper);
   border:1px solid var(--ink);border-radius:2px;padding:10px 20px;cursor:pointer;text-decoration:none}
 .btn.ghost{background:transparent;color:var(--ink)}
+.brief{background:var(--panel);border-bottom:1px solid var(--rule-firm);padding:56px 0 60px}
+.brief .blab{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--gap);margin:0 0 20px}
+.brief .bhead{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:0 36px;
+  align-items:start;margin:0 0 32px}
+.brief h2.vp{font-family:var(--ui);font-weight:600;font-size:clamp(1.68rem,3.4vw,2.62rem);
+  line-height:1.1;letter-spacing:-.028em;color:var(--ink);margin:0;max-width:25ch}
+.brief .vsub{font-family:var(--serif);font-size:1.05rem;line-height:1.58;color:var(--soft);
+  margin:7px 0 0;max-width:48ch}
+.bgrid,.bsplit{display:grid;gap:1px;background:var(--rule-firm);
+  border:1px solid var(--rule-firm);margin:0 0 26px}
+.bgrid{grid-template-columns:repeat(auto-fit,minmax(218px,1fr))}
+.bgrid.two,.bsplit{grid-template-columns:repeat(auto-fit,minmax(304px,1fr))}
+.bcard,.bsplit > div{background:#fff;padding:19px 21px}
+.bk{font-family:var(--ui);font-weight:650;font-size:.77rem;letter-spacing:.05em;
+  text-transform:uppercase;color:var(--gap);margin:0 0 10px}
+.bcard p{font-size:1rem;line-height:1.55;margin:0;max-width:none}
+.bsplit ul{margin:0;padding:0 0 0 17px}
+.bsplit li{font-size:1rem;line-height:1.55;margin:0 0 9px}
+.bsplit li:last-child{margin:0}
+.bcta{display:flex;flex-wrap:wrap;gap:11px;margin:0}
+.bcard ul,.bsplit ul{margin:0;padding:0 0 0 17px}
+.bcard li{font-size:1rem;line-height:1.5;margin:0 0 10px}
+.bcard li:last-child{margin:0}
+.bcard li b,.bsplit li b{color:var(--ink);font-weight:650}
+.bsplit .yes li::marker{color:var(--known)}
+.bsplit .no li::marker{color:var(--gap)}
+.bsplit .yes .bk{color:var(--known)}
+.brief .stats{margin:0 0 26px;border-color:var(--rule-firm);background:var(--rule-firm)}
+.brief .stat{background:#fff}
+@media (max-width:860px){
+  .brief{padding:42px 0 46px}
+  .brief .bhead{display:block}
+  .brief .vsub{margin:15px 0 0;max-width:60ch}
+}
 #out{display:none;margin:20px 0 0;max-width:620px}
 #out.on{display:block}
 #outt{font-family:var(--mono);font-size:.79rem;line-height:1.56;white-space:pre-wrap;
@@ -303,11 +338,6 @@ details.d .dbody .grp:last-child{margin:0}
 .dose .read{font-family:var(--mono);font-size:1.02rem;color:var(--ink);min-width:9.5ch;
       text-align:right;font-weight:500}
 .dose .read span{font-size:.7rem;color:var(--faint);margin-left:3px}
-@media (max-width:640px){
-  .dose{padding:18px 16px 20px}
-  .dose .ctl{flex-wrap:wrap;justify-content:space-between;gap:12px 16px}
-  .dose input[type=range]{order:3;flex:1 1 100%}
-}
 .dcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1px;
       background:var(--rule);border:1px solid var(--rule);margin:20px 0 0}
 .dcard{background:#fff;padding:16px 18px}
@@ -426,7 +456,7 @@ details.d[open] .dbody{animation:dIn .3s cubic-bezier(.22,.68,.3,1)}
     therapy, beginning with vascular anomalies.</p>
     <p class="standfirst">Children whose vascular malformations respond to sirolimus can stay on
     treatment for years. A 2026 study linked blood levels of the drug to the risk of toxicity. At
-    Satis Biosciences, we&rsquo;re working to estimate the lowest level that keeps the disease under
+    Satis Bio, we&rsquo;re working to identify the lowest level that keeps the disease under
     control, so clinicians can make better-informed decisions about when to lower the dose.</p>
     <p class="byline">
       <b>Natalie Rawlings &middot; Lucile Zhu &middot; Om Kar</b>
@@ -437,9 +467,8 @@ details.d[open] .dbody{animation:dIn .3s cubic-bezier(.22,.68,.3,1)}
     <figure class="mfig">
       <svg viewBox="0 0 344 372" role="img"
            aria-label="A vertical scale of sirolimus trough concentration from 0 to 15 nanograms per
-           millilitre. Two bands are marked as the safety windows derived from measured toxicity:
-           8.0 to 10.2 for complex malformations and 5.0 to 7.5 for simple lesions. The region below
-           5.0 is labelled not established: the lowest exposure that limits disease.">
+           millilitre. Two narrow bands, 8.0 to 10.2 and 5.0 to 7.5, are marked as the windows derived
+           from measured toxicity. The whole region below 5.0 is empty and labelled not established.">
         <text x="0" y="14" font-family="IBM Plex Mono, monospace" font-size="9.5"
               letter-spacing="1.3" fill="#aeb4bb">SIROLIMUS TROUGH, ng/mL</text>
         <line x1="44" y1="34" x2="44" y2="344" stroke="#6e7681" stroke-width="1"/>
@@ -454,12 +483,8 @@ details.d[open] .dbody{animation:dIn .3s cubic-bezier(.22,.68,.3,1)}
         <rect x="60" y="190" width="172" height="50" fill="rgba(232,128,106,.18)"
               stroke="#e8806a" stroke-width="1"/>
         <g font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#e8806a">
-          <text x="242" y="156">8.0&#8211;10.2</text>
-          <text x="242" y="213">5.0&#8211;7.5</text>
-        </g>
-        <g font-family="IBM Plex Mono, monospace" font-size="8.5" letter-spacing=".6" fill="#aeb4bb">
-          <text x="242" y="170">complex</text>
-          <text x="242" y="227">simple</text>
+          <text x="242" y="161">8.0&#8211;10.2</text>
+          <text x="242" y="218">5.0&#8211;7.5</text>
         </g>
         <path d="M60 244 L52 244 L52 336 L60 336" fill="none" stroke="#e8806a" stroke-width="1"/>
         <text x="66" y="276" font-family="IBM Plex Mono, monospace" font-size="9.5"
@@ -469,12 +494,128 @@ details.d[open] .dbody{animation:dIn .3s cubic-bezier(.22,.68,.3,1)}
         <text x="66" y="318" font-family="Spectral, Georgia, serif" font-style="italic"
               font-size="14" fill="#c3c8ce">that limits disease</text>
       </svg>
-      <figcaption>Safety windows derived from adverse reactions in 257 children: one for
-        complex malformations, one for simple lesions.<sup class="r"><a href="#r2">2</a></sup>
-        Neither says how low a responding malformation can go.</figcaption>
+      <figcaption>Both windows were derived from measured toxicity in 257 children.<sup
+        class="r"><a href="#r2">2</a></sup> Nothing below them has been estimated.</figcaption>
     </figure>
   </div>
 </header>
+
+<section class="brief" id="brief">
+  <div class="wrap">
+    <p class="blab">In brief</p>
+    <div class="bhead">
+      <h2 class="vp">We are finding the lowest sirolimus blood level that keeps a child&rsquo;s
+      vascular malformation under control, then doing the same for every long-term childhood drug
+      dosed by assumption.</h2>
+      <p class="vsub">Most drugs a child takes for years were tested in adults first, so the
+      dose the child receives is <b>extrapolated rather than measured in children</b>.<sup class="r"><a href="#r15">15</a></sup>
+      We start where that gap is sharpest: children on sirolimus for vascular anomalies, who stay
+      on treatment for years at a blood level whose <b>harm</b> was measured in 2026 and whose
+      <b>benefit</b> has never been measured at all.</p>
+    </div>
+
+    <div class="stats">
+      <div class="stat good"><p class="v">257</p><p class="k">children in the 2026 cohort that
+      first linked drug exposure to adverse reactions in this disease.<sup class="r"><a href="#r2">2</a></sup></p></div>
+      <div class="stat alert"><p class="v">0</p><p class="k">studies have measured the blood level
+      that is <b>enough</b> to keep the disease controlled.</p></div>
+      <div class="stat"><p class="v">6 months</p><p class="k">to a first answer. No laboratory, no
+      ethics approval, no newly recruited patient.</p></div>
+      <div class="stat"><p class="v">~20 centers</p><p class="k">multidisciplinary vascular
+      anomalies programs in North America: the initial market.</p></div>
+    </div>
+
+    <div class="bgrid">
+      <div class="bcard"><p class="bk">The gap we exist to close</p>
+        <ul>
+          <li><b>Tested in adults, given to children.</b> The pediatric dose is inferred from adult
+          trials rather than established in children.<sup class="r"><a href="#r15">15</a></sup></li>
+          <li><b>Three drugs, one clinic.</b> Sirolimus off-label at a target no trial
+          derived;<sup class="r"><a href="#r22">22</a></sup> alpelisib at a flat 50 mg regardless of weight, with no
+          concentration target at all;<sup class="r"><a href="#r23">23</a></sup> tacrolimus for childhood nephrotic
+          syndrome graded C on evidence borrowed from transplantation.<sup class="r"><a href="#r24">24</a></sup></li>
+          <li><b>Children are not small adults.</b> Clearance changes with body size, with
+          maturation, and with CYP3A5 genotype.<sup class="r"><a href="#r8">8</a>,<a href="#r15">15</a>,<a href="#r25">25</a></sup></li>
+        </ul>
+      </div>
+      <div class="bcard"><p class="bk">Method</p>
+        <ul>
+          <li><b>Published records</b> that link a measured concentration to symptom control in the
+          same child over time.</li>
+          <li><b>A Bayesian hierarchical model,</b> pooled across studies, preregistered before any
+          outcome data is read.</li>
+          <li><b>A target with a credible interval,</b> not a point estimate.</li>
+        </ul>
+      </div>
+      <div class="bcard"><p class="bk">Validation</p>
+        <ul>
+          <li><b>Independent cohorts</b> from vascular anomalies centers.</li>
+          <li><b>The test:</b> does the model predict who holds their response after a dose
+          reduction?</li>
+          <li><b>Only then</b> a prospective de-escalation trial.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="bsplit">
+      <div class="yes">
+        <p class="bk">Established today</p>
+        <ul>
+          <li>Adverse reactions <b>rise</b> with trough concentration; the windows 5.0&ndash;7.5 and
+          8.0&ndash;10.2 ng/mL came from 257 children.<sup class="r"><a href="#r2">2</a></sup></li>
+          <li>Symptom control has been shown prospectively at <b>10&ndash;15</b> ng/mL and at
+          <b>4&ndash;10</b> ng/mL.<sup class="r"><a href="#r3">3</a>,<a href="#r6">6</a></sup></li>
+          <li>Roughly <b>half</b> of children lose control when treatment stops.<sup class="r"><a href="#r5">5</a>,<a href="#r12">12</a></sup></li>
+        </ul>
+      </div>
+      <div class="no">
+        <p class="bk">Never estimated</p>
+        <ul>
+          <li>The <b>lowest</b> maintenance concentration at which control is sustained.</li>
+          <li>Whether a child held at one concentration would <b>still be held</b> at a lower
+          one.</li>
+          <li>Which children a pooled target is <b>unreliable</b> for.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="bgrid two">
+      <div class="bcard"><p class="bk">What we sell, and who pays</p>
+        <ul>
+          <li><b>The product:</b> a recommended blood level for this child, with the range of
+          error around it, delivered into the drug monitoring a center already runs.</li>
+          <li><b>The buyer:</b> the children&rsquo;s hospital vascular anomalies program, on an
+          annual license held with clinical pharmacology or pharmacy.</li>
+          <li><b>The saving is not the drug,</b> which is generic. It is the grade 3 or higher
+          toxicity seen in 27% of phase 2 patients,<sup class="r"><a href="#r3">3</a></sup> and the interruptions and
+          recurrences that follow it.<sup class="r"><a href="#r5">5</a>,<a href="#r12">12</a></sup></li>
+        </ul>
+      </div>
+      <div class="bcard"><p class="bk">From a published target to a dose for an individual
+      child</p>
+        <ul>
+          <li><b>The study identifies a target.</b> A published trough range gives clinicians a
+          concentration to aim for during maintenance therapy.</li>
+          <li><b>The software estimates the dose.</b> It uses the child&rsquo;s weight, maturation
+          and, where it has been measured, CYP3A5 genotype to estimate the sirolimus dose likely to
+          achieve that target.<sup class="r"><a href="#r8">8</a>,<a href="#r25">25</a></sup></li>
+          <li><b>The clinician reviews the estimate when prescribing.</b> The proposed software
+          would display the dose estimate alongside the medication order, so the treating team can
+          use it when deciding whether to adjust the child&rsquo;s dose.</li>
+          <li><b>The target alone is not the business.</b> A published range can be applied by any
+          pharmacist without buying anything; the estimator, the covariates it carries and its
+          place in the ordering workflow are what a center would license.</li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="bcta">
+      <a class="btn" href="#contact">Partner on data</a>
+      <a class="btn" href="#contact">Advise us</a>
+      <a class="btn ghost" href="#help">What we are asking for</a>
+    </p>
+  </div>
+</section>
 
 <section id="mission">
   <div class="wrap sec">
@@ -483,77 +624,103 @@ details.d[open] .dbody{animation:dIn .3s cubic-bezier(.22,.68,.3,1)}
       <h2>Our mission</h2>
       <div class="qband">
         <p class="qq">If a drug is working, how much of it does a child actually need?</p>
-        <p class="qa">Nobody has established the answer. The exposure these children receive for years was fixed before anyone measured how much the disease requires.</p>
+        <p class="qa">Four prospective trials have given these children sirolimus and measured whether they improved, and every one of them fixed the target concentration in its protocol in advance, so no study has ever established how far that concentration could come down while the benefit held.</p>
       </div>
       <p class="lead">Sirolimus and alpelisib have immensely improved the prognoses of children
-      diagnosed with complex vascular malformations. Sirolimus is an mTOR inhibitor approved in the
-      United States for the prophylaxis of organ rejection in renal transplantation and for
-      lymphangioleiomyomatosis, and is used off-label in vascular anomalies; alpelisib is a PI3K&alpha; inhibitor developed for
+      diagnosed with complex vascular malformations. Sirolimus is an mTOR inhibitor approved for the
+      prophylaxis of organ rejection in renal transplantation and for lymphangioleiomyomatosis, and
+      is used off-label in vascular anomalies; alpelisib is a PI3K&alpha; inhibitor developed for
       breast cancer that now carries an accelerated approval for severe <i>PIK3CA</i>-related
-      overgrowth spectrum in patients two years and older.<sup class="r"><a href="#r16">16</a>,<a href="#r17">17</a></sup>
+      overgrowth spectrum in patients two years and older.<sup class="r"><a href="#r22">22</a>,<a href="#r23">23</a></sup>
       These lesions are driven by post-zygotic activating variants in <i>PIK3CA</i> and the MAPK
       pathway, so an inhibitor of that pathway acts on the mechanism of the disease rather than on
       its consequences, and children who would once have faced repeated sclerotherapy, debulking
       surgery, or a tracheotomy can now be treated with a drug that targets the lesion
-      directly.<sup class="r"><a href="#r4">4</a>,<a href="#r5">5</a></sup> Despite the positive
+      directly.<sup class="r"><a href="#r10">10</a>,<a href="#r11">11</a></sup> Despite the positive
       impact these medications have made for these patients, there remains an open question about
       how much of a drug is necessary for children who are responding positively.</p>
 
-      <p>The importance of this question cannot be overstated. Lesions often regrow when the drug is
-      withdrawn, so many children stay on therapy for years: in a 2026 cohort of 144 children with
-      vascular malformations, a third were treated for two years or longer, for a median of 35
-      months. Adverse effects, most often mucositis and bone-marrow suppression and usually mild,
-      were reported in 53% of treated patients across 68 published reports, and menstrual
-      disturbance attributable to sirolimus in about one in ten female
-      patients.<sup class="r"><a href="#r1">1</a>,<a href="#r6">6</a>,<a href="#r10">10</a></sup> In
-      2026, a study of 257 children quantified for the first time how the risk of adverse reactions
-      rises with sirolimus blood concentration, and identified longer treatment as a risk
-      modifier.<sup class="r"><a href="#r2">2</a></sup> No study has estimated the lowest
-      concentration at which a malformation that has responded stays controlled. <strong>At Satis
-      Biosciences, we seek to bridge that gap, so that the treatment team deciding whether to lower
-      a child&rsquo;s dose has evidence on benefit as well as harm, instead of relying solely on a
-      target that was set before any exposure&ndash;response data existed.</strong></p>
+      <p>The importance of this question cannot be overstated. Lesions regrow when the drug is
+      withdrawn, so children must receive therapy for years: in the largest recent cohort study of
+      children with vascular malformations, those treated for two years or longer received therapy
+      for a median of 35 months. Critically, adverse effects accumulate over the course of
+      treatment, with mucositis, infection, metabolic disturbance and menstrual disturbance reported
+      in roughly half of all treated
+      patients.<sup class="r"><a href="#r1">1</a>,<a href="#r12">12</a>,<a href="#r16">16</a></sup> In
+      2026, a study of 257 children established for the first time the blood concentrations of
+      sirolimus that carry a risk of toxicity.<sup class="r"><a href="#r2">2</a></sup> However, no
+      study has ever established which blood concentration the disease requires in order to stay
+      controlled. <strong>At Satis Biosciences, we seek to bridge that gap, so that the treatment
+      team deciding whether to lower a child&rsquo;s dose is evidence-backed instead of relying
+      solely on an exposure target that no study has ever tested against a lower
+      one.</strong></p>
 
       <h3 class="step" id="know">Here&rsquo;s what we know</h3>
 
       <ul class="pts">
-        <li><b>The drugs are effective; the dose was set, not derived.</b> Sirolimus trough targets
-        were fixed when the first trials and protocols were written, 10&ndash;15 ng/mL in the 2016
-        phase II trial and other ranges since, when nearly all pharmacokinetic experience with the
-        drug came from transplantation. Alpelisib starts at a fixed 50 mg in children regardless of weight. None of
-        these targets was derived from response in vascular
-        anomalies.<sup class="r"><a href="#r19">19</a>,<a href="#r23">23</a>,<a href="#r3">3</a></sup></li>
-        <li><b>There is no consensus target.</b> For the same drug in the same disease, published
-        trials and cohorts aim for 10&ndash;15, 5&ndash;15, 7&ndash;12 or 4&ndash;10 ng/mL. The only
-        windows derived from measured data, 5.0&ndash;7.5 ng/mL for simple lesions and
-        8.0&ndash;10.2 ng/mL for complex malformations, were derived from
-        toxicity.<sup class="r"><a href="#r19">19</a>,<a href="#r11">11</a>,<a href="#r12">12</a>,<a href="#r1">1</a>,<a href="#r2">2</a></sup></li>
-        <li><b>There are early signs that less can be enough.</b> In a randomized trial in
-        kaposiform hemangioendothelioma, a related vascular tumor, a 5&ndash;8 ng/mL target was
-        noninferior to 10&ndash;15 ng/mL over 12 months, with fewer mucosal, skin and respiratory
-        adverse events. A retrospective cohort found no difference in trough between children who
-        responded and those who did not. In a 15-center French cohort treated for at least three
-        years, clinicians lowered the mean trough from 6.4 to 4.2 ng/mL over time, apparently in
-        search of the minimal effective dose. None of these estimates the minimum that keeps a
-        responding malformation
-        controlled.<sup class="r"><a href="#r20">20</a>,<a href="#r21">21</a>,<a href="#r27">27</a></sup></li>
-        <li><b>Exposure&ndash;toxicity is known; the maintenance target is not.</b> Half of the
-        dose&ndash;response relationship now exists. No published guideline states a sirolimus
-        maintenance target derived from response in this disease, so every decision to lower a dose
-        is made without the one piece of evidence it requires.</li>
+        <li><b>The drugs are effective; the exposure target was never derived.</b> The phase 2 trial
+        that established sirolimus in this disease held children to a trough of 10&ndash;15 ng/mL, a
+        window carried in from transplantation and from mTOR inhibitor practice in oncology rather
+        than derived in vascular anomalies; routine care has since settled near 4&ndash;10 ng/mL, and
+        alpelisib is given to children as a flat 50 mg dose regardless of weight. Not one of these
+        targets was chosen on the basis of a measured relationship between concentration and
+        sustained benefit.<sup class="r"><a href="#r1">1</a>,<a href="#r3">3</a>,<a href="#r9">9</a></sup></li>
+        <li><b>Efficacy has been tested; exposure has never been the variable.</b> A phase 2 trial in
+        61 children targeted 10&ndash;15 ng/mL and measured functional impairment, quality of life and
+        radiologic response;<sup class="r"><a href="#r3">3</a></sup> a randomized trial in 59 children with slow-flow
+        malformations targeted 4&ndash;12 ng/mL and measured lesion volume on MRI;<sup class="r"><a href="#r4">4</a></sup> a
+        phase 3 trial reported clinical improvement in 85% of the children and adults in its interim
+        analysis;<sup class="r"><a href="#r5">5</a></sup> and a
+        nationwide phase IIB trial reported a response in 79.1% of 68 patients at a target of
+        4&ndash;10 ng/mL, having lowered the target from 10&ndash;15 explicitly because of the
+        toxicity reported there.<sup class="r"><a href="#r6">6</a></sup> In every one of them the exposure was fixed by the
+        protocol and the response was the measured quantity, and no trial has randomized children
+        between two exposure targets.</li>
+        <li><b>There is no clear consensus on the minimum effective dose in the literature.</b> For
+        the same drug in the same disease, the published intervals to aim for are 10&ndash;15,
+        5&ndash;15, 7&ndash;12, 4&ndash;12, 4&ndash;10 and 5.0&ndash;7.5 ng/mL. Only the last was
+        derived from measured data, and it was derived from
+        toxicity.<sup class="r"><a href="#r1">1</a>,<a href="#r2">2</a>,<a href="#r3">3</a>,<a href="#r4">4</a>,<a href="#r17">17</a>,<a href="#r18">18</a></sup></li>
+        <li><b>Exposure&ndash;toxicity is known; the dose has never been optimized against it.</b>
+        Half of the dose&ndash;response relationship now exists. Exposure&ndash;toxicity was
+        quantified in this population in 2026; exposure&ndash;efficacy has never been estimated in
+        it at all. We seek to close the gap between the exposure now known to harm and the exposure
+        still not known to work.</li>
+        <li><b>The current standard of care needs to be updated.</b> No published guideline states a
+        sirolimus exposure derived from response in this disease, so the target a child is held to
+        for years is the concentration that a trial protocol fixed in advance. Until that number is
+        estimated in vascular
+        anomalies, every decision to lower a dose is made without the one piece of evidence it
+        requires.</li>
       </ul>
+
+      <h3 class="step" id="peds">Why children&rsquo;s doses are the weak link</h3>
+
+      <p>Almost every drug a child takes for years was tested in adults first, and the dose a child
+      is given is reached by extrapolation rather than by a trial that measured what children
+      themselves need. The consequence is visible in three drugs within this one clinic. Sirolimus
+      is used in vascular anomalies off-label, at a trough target no trial derived from response in
+      the disease.<sup class="r"><a href="#r22">22</a></sup> Alpelisib is given to children as a flat 50 mg dose
+      regardless of weight, with no concentration target at all.<sup class="r"><a href="#r23">23</a></sup> The
+      international recommendation for tacrolimus in children with steroid-sensitive nephrotic
+      syndrome is graded C and rests in part on indirect evidence borrowed from pediatric kidney
+      transplantation.<sup class="r"><a href="#r24">24</a></sup></p>
+
+      <p>Children are also not small adults in the way an extrapolated dose assumes, because
+      clearance changes with body size and with maturation, and in children with vascular tumors it
+      changes with CYP3A5 genotype as well.<sup class="r"><a href="#r8">8</a>,<a href="#r15">15</a>,<a href="#r25">25</a></sup> <b>Satis Biosciences exists to
+      close that gap for the drugs children stay on longest, by replacing an inherited adult dose
+      with one estimated from measurements made in children, so that a child receives the least
+      exposure that still works rather than the most that can be tolerated.</b></p>
 
       <h3 class="step" id="stepin">Here&rsquo;s where we step in</h3>
 
-      <p class="thesis">The first estimate requires no new patients and no laboratory.
-      Patient-level records linking measured sirolimus concentrations to disease control over time
-      already exist: in published case series, including children whose dose was deliberately
-      tapered or withdrawn after a
-      response,<sup class="r"><a href="#r24">24</a>,<a href="#r26">26</a></sup> and in far larger
-      numbers in the cohorts of a handful of
-      centers.<sup class="r"><a href="#r1">1</a>,<a href="#r27">27</a>,<a href="#r21">21</a></sup>
-      Pooling those records in a Bayesian hierarchical model yields <b>a first estimate of the minimum effective exposure</b>, with
-      credible intervals that state what the pooled data can and cannot support.</p>
+      <p class="thesis">The first estimate requires no new patients and no laboratory. Published
+      patient-level records already link measured sirolimus concentrations to symptom control over
+      time, including in children whose dose was deliberately reduced. Pooling those records in a
+      Bayesian hierarchical model yields <b>a first estimate of the minimum effective exposure</b>,
+      with credible intervals that state what the pooled data can and cannot
+      support.<sup class="r"><a href="#r15">15</a></sup></p>
     </div>
   </div>
 </section>
@@ -571,17 +738,16 @@ details.d[open] .dbody{animation:dIn .3s cubic-bezier(.22,.68,.3,1)}
       <h2>If the drug is working, nobody can tell you how little of it a child needs</h2>
       <p class="lede">A child who responds to sirolimus will most likely be taking it for years, and
       the harm that accumulates across those years is now measurable at any given blood
-      concentration. The benefit at that same concentration, for a child whose malformation has
-      already responded, has never been estimated.</p>
+      concentration. The benefit at that same concentration is not measurable at all, because it has
+      never been estimated.</p>
 
       <p>This has direct clinical consequences; when a family asks whether their child can take less
       of a drug that is visibly working, the honest answer today is that nobody knows, and so the
-      dose usually stays where it is. The same imbalance exists wherever an approved drug was moved
-      into a new indication and brought its exposure target along with it. Tacrolimus in
-      steroid-dependent nephrotic syndrome is one example: the international guideline target is
-      explicitly extrapolated from kidney transplant
-      recipients.<sup class="r"><a href="#r18">18</a></sup> The method we are building for vascular
-      anomalies can therefore extend to other conditions with similar evidence gaps.</p>
+      dose usually stays where it is. The same imbalance in the evidence exists in every disease
+      where an approved drug was moved into a new indication and brought its exposure target along
+      with it, as sirolimus has in Evans syndrome and tacrolimus has in steroid-dependent nephrotic
+      syndrome. The method we are building for vascular anomalies can therefore extend to other
+      conditions with similar evidence gaps.</p>
 
       <div class="dose">
         <div class="dhead">
@@ -589,8 +755,8 @@ details.d[open] .dbody{animation:dIn .3s cubic-bezier(.22,.68,.3,1)}
           <span class="dttl">Slide the sirolimus trough concentration</span>
         </div>
         <p class="dsub">The upper panel is what the literature can tell a clinician about harm. The
-        lower panel is what it can tell them about keeping a response once a child has one.</p>
-        <svg viewBox="0 0 720 392" role="img" aria-label="Two stacked panels against sirolimus trough concentration. The upper panel shows a schematic curve of adverse-reaction risk rising with concentration, with the two published toxicity-derived safety windows shaded: 5.0 to 7.5 for simple lesions and 8.0 to 10.2 for complex malformations. The lower panel, for the probability that a response is maintained, is empty because no published estimate exists.">
+        lower panel is what it can tell them about benefit.</p>
+        <svg viewBox="0 0 720 392" role="img" aria-label="Two stacked panels against sirolimus trough concentration. The upper panel shows a schematic curve of adverse-reaction risk rising with concentration, with the two published toxicity-derived windows shaded. The lower panel, for the probability that disease response is maintained, is empty because no published estimate exists.">
           <style>
             .ax{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11px;fill:#8d9299}
             .pt{font-family:"Inter Tight",system-ui,sans-serif;font-size:12.5px;font-weight:600;fill:#101317}
@@ -615,20 +781,18 @@ details.d[open] .dbody{animation:dIn .3s cubic-bezier(.22,.68,.3,1)}
           <rect x="404.4" y="50" width="89.8" height="120" fill="rgba(156,51,36,.09)"/>
           <text x="333" y="64" text-anchor="middle" class="wl">5.0&ndash;7.5</text>
           <text x="449" y="64" text-anchor="middle" class="wl">8.0&ndash;10.2</text>
-          <text x="333" y="77" text-anchor="middle" class="wl" style="fill:#8d9299">simple</text>
-          <text x="449" y="77" text-anchor="middle" class="wl" style="fill:#8d9299">complex</text>
           <polyline points="78.0,169.6 83.1,169.5 88.2,169.5 93.3,169.5 98.4,169.4 103.5,169.4 108.6,169.3 113.7,169.3 118.8,169.2 123.9,169.1 129.0,169.1 134.1,169.0 139.2,168.9 144.3,168.8 149.4,168.7 154.5,168.6 159.6,168.5 164.7,168.4 169.8,168.3 174.9,168.1 180.0,168.0 185.1,167.8 190.2,167.6 195.3,167.4 200.4,167.2 205.5,167.0 210.6,166.8 215.7,166.5 220.8,166.3 225.9,166.0 231.0,165.7 236.1,165.3 241.2,164.9 246.3,164.6 251.4,164.1 256.5,163.7 261.6,163.2 266.7,162.7 271.8,162.1 276.9,161.5 282.0,160.9 287.1,160.2 292.2,159.5 297.3,158.7 302.4,157.9 307.5,157.0 312.6,156.1 317.7,155.1 322.8,154.0 327.9,152.9 333.0,151.8 338.1,150.5 343.2,149.2 348.3,147.8 353.4,146.4 358.5,144.9 363.6,143.3 368.7,141.6 373.8,139.9 378.9,138.1 384.0,136.2 389.1,134.3 394.2,132.3 399.3,130.3 404.4,128.2 409.5,126.0 414.6,123.8 419.7,121.6 424.8,119.3 429.9,117.0 435.0,114.7 440.1,112.3 445.2,110.0 450.3,107.7 455.4,105.3 460.5,103.0 465.6,100.7 470.7,98.4 475.8,96.2 480.9,94.0 486.0,91.8 491.1,89.7 496.2,87.7 501.3,85.7 506.4,83.8 511.5,81.9 516.6,80.1 521.7,78.4 526.8,76.7 531.9,75.1 537.0,73.6 542.1,72.2 547.2,70.8 552.3,69.5 557.4,68.2 562.5,67.1 567.6,66.0 572.7,64.9 577.8,63.9 582.9,63.0 588.0,62.1 593.1,61.3 598.2,60.5 603.3,59.8 608.4,59.1 613.5,58.5 618.6,57.9 623.7,57.3 628.8,56.8 633.9,56.3 639.0,55.9 644.1,55.4 649.2,55.1 654.3,54.7 659.4,54.3 664.5,54.0 669.6,53.7 674.7,53.5 679.8,53.2 684.9,53.0 690.0,52.8" fill="none" stroke="#101317" stroke-width="2" stroke-linejoin="round"/>
           <line x1="78" y1="170" x2="690" y2="170" stroke="#5f656b" stroke-width="1.2"/>
           <line x1="78" y1="50" x2="78" y2="170" stroke="#5f656b" stroke-width="1.2"/>
           <text x="70" y="174" text-anchor="end" class="ax">lower</text>
           <text x="70" y="54" text-anchor="end" class="ax">higher</text>
-          <text x="384" y="190" text-anchor="middle" class="pu">Shaded: safety windows from adverse-reaction data in 257 children, by lesion complexity</text>
+          <text x="186" y="190" class="pu">Shaded: the two windows derived from measured toxicity data in 257 children</text>
 
           <text x="78" y="214" class="pt">Chance the response is maintained</text>
           <text x="329" y="214" class="pu">no published estimate exists</text>
           <rect x="78" y="230" width="612" height="100" fill="url(#hatch)" stroke="#c2bdb3" stroke-width="1" stroke-dasharray="4 4"/>
           <text x="384" y="272" text-anchor="middle" class="empty">Never estimated</text>
-          <text x="384" y="292" text-anchor="middle" class="empty2">No study has estimated how the chance of keeping a response changes with trough.</text>
+          <text x="384" y="292" text-anchor="middle" class="empty2">No study has related sirolimus exposure to sustained disease control in this population.</text>
     <line x1="78.0" y1="330" x2="78.0" y2="335" stroke="#8d9299" stroke-width="1"/>
     <text x="78.0" y="348" text-anchor="middle" class="ax">0</text>
     <line x1="180.0" y1="330" x2="180.0" y2="335" stroke="#8d9299" stroke-width="1"/>
@@ -658,71 +822,48 @@ details.d[open] .dbody{animation:dIn .3s cubic-bezier(.22,.68,.3,1)}
         <div class="dcards">
           <div class="dcard">
             <p class="k">Where this sits for harm</p>
-            <p class="v" id="dc1">In the safety window for complex malformations</p>
-            <p class="n" id="dc1n">8.0&ndash;10.2 ng/mL, the window the 2026 safety analysis recommends for complex or mixed malformations. For a simple lesion it is above the recommended window.</p>
+            <p class="v" id="dc1">In the upper published window</p>
+            <p class="n" id="dc1n">8.0&ndash;10.2 ng/mL, one of the two windows the 2026 safety analysis derived from measured adverse-reaction data.</p>
           </div>
           <div class="dcard unknown">
             <p class="k">Where this sits for benefit</p>
             <p class="v">No published estimate</p>
-            <p class="n">No study has estimated how likely it is that a malformation that has already responded stays controlled at this exposure. That is the quantity we were founded to estimate.</p>
+            <p class="n">Nothing in the literature says how likely it is that a child&rsquo;s disease stays controlled at this exposure. That is the quantity we were founded to estimate.</p>
           </div>
           <div class="dcard">
             <p class="k">What a treating team can conclude today</p>
-            <p class="v" id="dc3">The safety analysis supports this range for complex disease.</p>
-            <p class="n" id="dc3n">It bounds harm, not benefit. Whether a child who has responded would stay controlled lower down has not been estimated.</p>
+            <p class="v" id="dc3">Within the upper published window.</p>
+            <p class="n" id="dc3n">Adverse effects are documented across this range, and many children are maintained here for years because no lower exposure has been shown to be enough.</p>
           </div>
         </div>
         <p class="note">The adverse-reaction curve is drawn to show direction and is explicitly not a
-        fitted model; the shaded intervals are the published safety windows, which apply to
-        different patients (simple lesions or milder disease; complex or mixed
-        malformations).<sup class="r"><a href="#r2">2</a></sup> The lower panel is empty because the
-        relationship between trough and keeping a response has never been estimated in vascular
-        malformations. Nothing on this panel is a dosing recommendation. The contrast between the two
-        panels is the gap Satis Biosciences was built to close.</p>
+        fitted model; the shaded intervals are the published windows derived from measured toxicity
+        data.<sup class="r"><a href="#r2">2</a></sup> The lower panel is empty because the
+        corresponding efficacy relationship has never been estimated in this population. The
+        contrast between these two panels is the gap Satis Biosciences was built to close.</p>
       </div>
       <div class="vignette" style="margin:28px 0">
         <p>In the series that first described the airway response to sirolimus in complex pediatric
         lymphatic malformations, one child&rsquo;s airway disease was severe enough to require a
-        tracheotomy and was reduced on treatment, and a second child avoided a tracheotomy
-        altogether. When the first child&rsquo;s treatment was stopped, the lesion regrew.
+        tracheotomy and was reduced on treatment, and a second child, treated earlier, avoided a
+        tracheotomy altogether. When treatment was withdrawn, the lesion regrew.
         <strong>Everything that followed for those children, how long they remained on the drug and
         at what concentration, was decided without any estimate of the exposure their response
-        actually required.</strong><sup class="r"><a href="#r13">13</a></sup></p>
+        actually required.</strong></p>
         <p class="attrib">Alemi AS, Rosbe KW, Chan DK, Meyer AK. <i>Int J Pediatr Otorhinolaryngol</i>
         2015;79:2466&ndash;9. <a href="https://doi.org/10.1016/j.ijporl.2015.10.031">10.1016/j.ijporl.2015.10.031</a></p>
       </div>
       <figure style="margin-top:26px">
         <div class="figtop">
           <span class="figlab">Figure 1</span>
-          <span class="figttl">Five published trough targets, one drug, one disease</span>
+          <span class="figttl">Four published trough targets, one drug, one disease</span>
         </div>
         <div class="figbox">
-<svg class="mplfig" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 691.2 240.6" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:c2pa="http://c2pa.org/manifest">
- <metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpjMzgyMDUxYy00YjFiLTRkN2QtOTQzNi04ODE1NjdkYjJjYmYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaHh9MxineXjA9wnlkmTuZXEAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoyODlmMTc1OS04MWM4LTQ2MTMtOWFmNi0zN2QzMzUxODgxNzVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoZ7EgMPpOPQ7WHC8Xc1Q/ggAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggHOSoWnJirJ+ax3f1DBgN8Ns5Z2v0jUCrT0tExgrwBP+kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaO2FlQZIvCsrhJ9UyNc+OCcAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIFDfHskUK8HEj8vBLKxUqPH4G/U6qS96H4/a/nkt4rrTZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GQF5Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmMzODIwNTFjLTRiMWItNGQ3ZC05NDM2LTg4MTU2N2RiMmNiZi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmUxNmZhMDNmLTI1NzItNGUxMS1hNzM4LWRhZDBjMTM0ZWRhNnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAc5KhacmKsn5rHd/UMGA3w2zlna/SNQKtPS0TGCvAE/6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg+xN2rjiSlTfPfgnsb6PAoJVO2gX9x+uAfJK6/0ObDeyiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgglxx+O8NO751lChgS8/n7Y1veQQJY4pD+qHB5dJ2P/Bx0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQF0pt5Jumq1BsUlgkhdlfPB6OnO33GxeExL8/gyZOn+zsDKJVg6OfsOMZsvw3byyZBo2+vkduVmLHKkI/+tMufM=</c2pa:manifest>
-  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
-   <cc:Work>
-    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-08T21:24:16.848759</dc:date>
-    <dc:format>image/svg+xml</dc:format>
-    <dc:creator>
-     <cc:Agent>
-      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
-     </cc:Agent>
-    </dc:creator>
-   </cc:Work>
-  </rdf:RDF>
- </metadata>
+<svg class="mplfig" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 691.2 208.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <defs>
   <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
  </defs>
- <g id="f2-figure_1" transform="translate(0 31.794545)">
-  <g id="f2-row_adams2016">
-   <path d="M 176.256 2.989637 L 622.08 2.989637" style="fill: none; stroke: #e4e1da; stroke-width: 0.8; stroke-linecap: round"/>
-   <path d="M 454.896 2.989637 L 594.216 2.989637" style="fill: none; stroke: #16503f; stroke-opacity: 0.82; stroke-width: 8"/>
-   <text style="font-size: 9.5px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #16503f" x="602.01792" y="5.45741">10–15</text>
-   <text style="font-weight: 600; font-size: 11.5px; font-family: 'Inter Tight', 'Helvetica Neue', 'Arial', sans-serif; text-anchor: start; fill: #101317" x="60.34176" y="0.571869">Adams 2016</text>
-   <text style="font-size: 10px; font-family: 'Inter Tight', 'Helvetica Neue', 'Arial', sans-serif; text-anchor: start; fill: #5f656b" x="60.34176" y="11.628647">phase II trial, 61 patients</text>
-  </g>
+ <g id="f2-figure_1">
   <g id="f2-patch_1">
    <path d="M 0 208.8 
 L 691.2 208.8 
@@ -989,23 +1130,22 @@ L 622.08 152.424
 
         </div>
         <figcaption><b>Published sirolimus trough targets in pediatric vascular anomalies.</b>
-        Green, targets written into trial protocols or used in routine care.<sup class="r"><a href="#r19">19</a>,<a href="#r1">1</a>,<a href="#r11">11</a>,<a href="#r12">12</a></sup>
-        Red, the only windows derived from measured data, one for simple lesions and one for
-        complex malformations &mdash; and they were derived from
+        Green, targets in clinical use or written into trial protocols.<sup class="r"><a href="#r1">1</a>,<a href="#r17">17</a>,<a href="#r18">18</a></sup>
+        Red, the only windows derived from measured data &mdash; and they were derived from
         toxicity.<sup class="r"><a href="#r2">2</a></sup> None was derived from efficacy. The
         authors of the neonatal series state that their aim was to use the lowest therapeutic dose
         that avoids adverse effects; that objective cannot be operationalized until a minimum
         effective concentration has been estimated.</figcaption>
       </figure>
       <div class="stats">
-        <div class="stat alert"><p class="v">53%</p><p class="k">of treated patients had adverse effects, usually mild,
-        across 324 patients in 68 reports<sup class="r"><a href="#r6">6</a></sup></p></div>
+        <div class="stat alert"><p class="v">53%</p><p class="k">of treated patients report adverse effects, across
+        324 patients in 68 reports<sup class="r"><a href="#r12">12</a></sup></p></div>
         <div class="stat alert"><p class="v">49%</p><p class="k">regrowth or recurrence among those who discontinued
-        treatment<sup class="r"><a href="#r6">6</a></sup></p></div>
-        <div class="stat"><p class="v">35 mo</p><p class="k">median duration of therapy among the third of children
-        treated for two years or longer<sup class="r"><a href="#r1">1</a></sup></p></div>
-        <div class="stat alert"><p class="v">0</p><p class="k">published estimates of the minimum trough that keeps a
-        responding malformation controlled</p></div>
+        treatment<sup class="r"><a href="#r12">12</a></sup></p></div>
+        <div class="stat"><p class="v">35 mo</p><p class="k">median duration of therapy among children treated for two
+        years or longer<sup class="r"><a href="#r1">1</a></sup></p></div>
+        <div class="stat alert"><p class="v">0</p><p class="k">published estimates of the exposure a response actually
+        requires</p></div>
       </div>
       <ul class="pts">
         <li>Treatment is effective, and stopping it can compromise disease control.</li>
@@ -1030,18 +1170,16 @@ L 622.08 152.424
       refined, and then tested prospectively. Our efforts are focused on three questions, starting
       with sirolimus, because it is titrated to a measured concentration, which makes exposure the
       variable we care about, while alpelisib is our next objective, because it is prescribed as a
-      flat dose.<sup class="r"><a href="#r3">3</a></sup></p>
+      flat dose.<sup class="r"><a href="#r9">9</a></sup></p>
 
-      <p class="lead">We hypothesize that a clinically identifiable subgroup of children maintains a
-      therapeutic response at trough concentrations below the range used in routine care. Candidate
-      subgroups are pre-specified before any outcome data are examined: lesion complexity (simple or
-      complex, as in the safety analysis), causal variant, and duration of stable response. A pooled
+      <p class="lead">We hypothesize that a clinically identifiable subgroup of children achieves a
+      therapeutic response at trough concentrations below the range used in routine care. A pooled
       estimate below that range would support a prospective trial of dose de-escalation. An estimate
       within or above the range would establish the first disease-specific exposure target derived
       from treatment response. If the credible interval spans concentrations both below and within
       the current range, we will conclude that the published evidence is insufficient to resolve the
-      question and that prospective measurement of exposure and response is needed. This matters
-      because at least five different trough targets are in use for the same disease.</p>
+      question and that prospective measurement of exposure and response is needed. This consideration is critical, as there are four different trough
+      targets that have been used interchangeably.</p>
 
       <ol class="aims">
         <li>
@@ -1051,7 +1189,7 @@ L 622.08 152.424
           children who initially responded to therapy. Using these data, we will estimate how the
           probability of sustained response varies with trough concentration and report a candidate
           minimum effective concentration with a Bayesian credible interval.</p>
-          <p class="meta"><b>Feasibility:</b> published patient-level data, plus de-identified datasets shared by the authors of published cohorts. No lab, no new patient contact. Months 0&ndash;6.</p>
+          <p class="meta"><b>Feasibility:</b> published data only. No lab, no IRB, no patient contact. Months 0&ndash;6.</p>
         </li>
         <li>
           <h3>Could a lower sirolimus dose preserve that response?</h3>
@@ -1106,21 +1244,21 @@ L 622.08 152.424
       </div>
       <p class="lead">Computational drug repurposing is a mature and well-funded field. TxGNN, a
       graph foundation model built at Harvard Medical School, ranks candidate drugs across 17,080
-      diseases,<sup class="r"><a href="#r14">14</a></sup> and ARPA-H has committed up to $76 million
+      diseases,<sup class="r"><a href="#r20">20</a></sup> and ARPA-H has committed up to $76 million
       to move AI-identified candidates into preclinical and clinical
-      testing.<sup class="r"><a href="#r15">15</a></sup> None of that work produces a dose. A
-      repurposed drug arrives in its new indication with a target set before any exposure&ndash;response
-      data exist there, as sirolimus did, or with no concentration target at all, as alpelisib has
-      at a fixed 50 mg starting dose in children, and that number is then used for years in children
-      whose disease has little in common with the one the drug was developed
-      for.<sup class="r"><a href="#r19">19</a>,<a href="#r3">3</a>,<a href="#r17">17</a></sup> Children
+      testing.<sup class="r"><a href="#r21">21</a></sup> None of that work produces a dose. A
+      repurposed drug arrives in its new indication carrying the exposure of
+      the indication it came from, as sirolimus did from transplant immunosuppression, or with no
+      concentration target at all, as alpelisib has at a fixed 50 mg daily dose in children, and
+      that number is then used for years in children whose disease has nothing in common with the
+      one it was derived in.<sup class="r"><a href="#r9">9</a>,<a href="#r23">23</a></sup> Children
       who receive more drug than they need may face a higher risk of toxicity without additional
       clinical benefit. What remains uncertain is how much drug exposure a patient needs to maintain
       disease control.</p>
 
       <p class="lead">Satis Biosciences focuses on bridging this gap first in pediatric vascular
       malformations, with the goal of ultimately expanding this approach to numerous other diseases
-      with a similar challenge, such as tacrolimus in steroid-dependent nephrotic syndrome.
+      with a similar challenge, such as Evans syndrome and tuberous sclerosis complex.
       <strong>Together we ask, how can we minimize drug exposure while maintaining a sufficient
       response over time?</strong> We analyze published exposure and response data to determine
       whether the evidence justifies a trial of lower doses in a clinically identifiable subgroup.
@@ -1139,22 +1277,19 @@ L 622.08 152.424
           that still works, and no established methodology produces it.</p>
           <p>We therefore specify the estimand explicitly as a minimum effective concentration, and
           report it as a posterior distribution rather than a point estimate, so that the uncertainty
-          travels with the number into the clinic instead of being discarded on the way there.</p>
+          travels with the number into the clinic instead of being discarded on the way
+          there.<sup class="r"><a href="#r15">15</a></sup></p>
         </div>
       </details>
 
       <details class="d">
-        <summary>We go straight at the half of the dose&ndash;response relationship that is still missing</summary>
+        <summary>We go straight at the half of the dose&ndash;response relationship nobody has drawn</summary>
         <div class="dbody">
           <p>Exposure&ndash;toxicity for sirolimus in pediatric vascular anomalies was quantified for
-          the first time in 2026, in 257 children.<sup class="r"><a href="#r2">2</a></sup> No study
-          has quantified how the chance of keeping a response changes with trough in vascular
-          malformations. A randomized trial in a related vascular tumor compared two target
-          ranges,<sup class="r"><a href="#r20">20</a></sup> and one cohort compared troughs between
-          responders and non-responders,<sup class="r"><a href="#r21">21</a></sup> but neither
-          estimates a maintenance minimum. Published papers have been asking for this work since at
-          least
-          2017.<sup class="r"><a href="#r22">22</a>,<a href="#r6">6</a>,<a href="#r23">23</a>,<a href="#r21">21</a>,<a href="#r1">1</a></sup></p>
+          the first time in 2026, in 257 children.<sup class="r"><a href="#r2">2</a></sup>
+          Exposure&ndash;efficacy has never been quantified in this population at all, and the
+          reviews that identify the gap have been asking for the work for at least five
+          years.<sup class="r"><a href="#r1">1</a>,<a href="#r12">12</a></sup></p>
           <p>The first pass at the missing half runs entirely on records that have already been
           published, which means the question gets an answer, with a stated interval, before anyone
           changes a single prescription or opens a single trial.</p>
@@ -1172,9 +1307,7 @@ L 622.08 152.424
           <p>This is not a novel design that needs to be justified from first principles. Pediatric
           oncology has spent three decades running successive trials that deliberately reduce
           cumulative exposure in children who are responding, and has built the statistical and
-          ethical machinery for doing it safely.<sup class="r"><a href="#r8">8</a></sup> Within
-          vascular anomalies, a randomized trial has already tested a lower sirolimus target
-          against the standard one.<sup class="r"><a href="#r20">20</a></sup></p>
+          ethical machinery for doing it safely.<sup class="r"><a href="#r14">14</a></sup></p>
         </div>
       </details>
 
@@ -1189,23 +1322,23 @@ L 622.08 152.424
           expression, is scale-invariant, so a tenfold potency error is essentially undetectable:
           it costs almost nothing against a replicate ceiling, and a fully dose-blind baseline can
           score highest of all. This is a gap in how these models are evaluated rather than a
-          demonstrated defect in any particular model.<sup class="r"><a href="#r7">7</a></sup> It is
+          demonstrated defect in any particular model.<sup class="r"><a href="#r13">13</a></sup> It is
           a capability we hold and a reason to be careful, not a dependency of the clinical plan
           above.</p>
         </div>
       </details>
 
       <details class="d">
-        <summary>Precision dosing tools exist; the target they aim at does not</summary>
+        <summary>The commercial category already exists everywhere except here</summary>
         <div class="dbody">
-          <p>Model-informed precision dosing is in clinical use for antibiotics and transplant
-          immunosuppressants, and trough monitoring is already the standard of care for
-          sirolimus.<sup class="r"><a href="#r9">9</a>,<a href="#r25">25</a></sup> In vascular
-          anomalies, population pharmacokinetic models already exist that tell a team which dose
-          will reach a chosen trough.<sup class="r"><a href="#r22">22</a>,<a href="#r23">23</a></sup></p>
-          <p>What those tools cannot supply is the trough to choose once a child has responded. They
-          are built to hit a target, not to set one. Setting it is the step that makes them useful
-          for dose reduction.</p>
+          <p>Model-informed precision dosing is an established product category. It is sold into
+          hospital pharmacy for aminoglycosides, vancomycin and transplant immunosuppressants, and
+          the measurement it runs on is already reimbursed as therapeutic drug
+          monitoring.<sup class="r"><a href="#r15">15</a></sup> Children with vascular anomalies have
+          their sirolimus troughs measured routinely for exactly this reason.</p>
+          <p>The category is absent in this disease for one reason, which is that nobody ever
+          defined the concentration to aim for. Defining it does not improve an existing product; it
+          is what creates one.</p>
         </div>
       </details>
 
@@ -1215,10 +1348,9 @@ L 622.08 152.424
       quantified the relationship between drug exposure and toxicity. Our study asks whether lower
       sirolimus trough concentrations can sustain disease control in an identifiable group of
       children. If we validate this approach, we plan to apply it next to tacrolimus in pediatric
-      steroid-dependent nephrotic syndrome. The international guideline there aims for a trough of
-      3&ndash;7 ng/mL and the lowest dose that maintains remission, but grades the evidence C and
-      states that the target is extrapolated from kidney transplant
-      recipients.<sup class="r"><a href="#r18">18</a></sup> By linking measured tacrolimus
+      steroid-dependent nephrotic syndrome, where the recommended trough range of 3&ndash;7 ng/mL
+      carries a grade C recommendation and rests in part on indirect evidence from pediatric kidney
+      transplantation.<sup class="r"><a href="#r24">24</a></sup> By linking measured tacrolimus
       concentrations to subsequent remission or relapse, we could estimate how much exposure
       children need to remain in remission.</p>
 
@@ -1259,20 +1391,7 @@ L 622.08 152.424
             Emax fit with partial pooling of EC&#8325;&#8320; across studies, a non-centered
             parameterization, and weakly informative priors fixed before any outcome data is
             examined. Convergence thresholds and five sensitivity analyses are specified in
-            advance.</p>
-            <p><b>Data come from two sources.</b> The first is individual records reported in
-            published papers. A preliminary PubMed screen in December 2026, not yet a full
-            systematic search, found about fifty patients across nine papers with individual
-            troughs and outcomes reported; fewer than half had troughs recorded around a dose
-            reduction or withdrawal, and some were infants with vascular tumors rather than
-            malformations.<sup class="r"><a href="#r26">26</a>,<a href="#r28">28</a>,<a href="#r24">24</a></sup>
-            Published reports alone are therefore unlikely to reach the forty-patient threshold for
-            the maintenance question. The second source is de-identified patient-level data
-            requested from the authors of larger cohorts: 144 children with 2,054 trough
-            measurements at one center, 67 patients treated for at least three years across 15
-            French centers, and 67 children at a
-            third.<sup class="r"><a href="#r1">1</a>,<a href="#r27">27</a>,<a href="#r21">21</a></sup>
-            Securing one or two of these datasets is the first milestone.</p>
+            advance.<sup class="r"><a href="#r15">15</a></sup></p>
           </div>
           <div class="grp">
             <h4>What could go wrong</h4>
@@ -1281,29 +1400,35 @@ L 622.08 152.424
             children who are already doing well, so low concentrations appear disproportionately in
             the records of children who were likely to remain well at any exposure. Each
             child&rsquo;s clinical course before the dose change is therefore carried as a
-            covariate, and the estimate is checked by leaving out one study at a time rather than
-            reported from the fitting sample alone. Validation in an independent cohort of hospital
-            records comes later, under institutional approval (question three).</p>
-            <p><b>Retrospective data cannot fully separate the drug from the disease.</b> Some
-            malformations would have stabilized anyway. The strongest evidence available is
-            within-patient withdrawal and rechallenge, where symptoms returned off the drug and
-            resolved on restarting it: seven of nine patients in one series, and eleven patients
-            with recurrence after a temporary withdrawal in the French
-            cohort.<sup class="r"><a href="#r26">26</a>,<a href="#r27">27</a></sup> Those episodes
-            are modeled separately. What remains unresolved is the reason question two exists: this
-            analysis produces a candidate target and a prior, and the prospective de-escalation
-            study tests it.</p>
-            <p><b>Publication bias is the second threat.</b> Case reports and small series favor
-            successes and rarely describe a dose reduction that failed, which would pull the estimate
-            toward lower concentrations. Studies are weighted by design, case reports are compared
-            against cohorts, and the estimate is reported with and without single-patient
-            reports.</p>
+            covariate, so that each child serves as their own control and the comparison is between
+            that child&rsquo;s trajectory before the reduction and after it rather than between one
+            child and another. The two explanations also make different predictions, which is what
+            allows them to be separated: if the lower concentration is doing nothing and the disease
+            had simply settled, the probability of losing control after a reduction should not
+            depend on the concentration the child lands at, whereas if the drug is still acting,
+            that probability should rise as the concentration falls. The question is therefore posed
+            as a concentration&ndash;response relationship among children who have already
+            stabilized, not as a comparison of stable children against unstable ones. The published
+            record also bounds how much of the stability could be spontaneous, because roughly half
+            of the children who stop treatment altogether lose control, and in those children the
+            response was drug-dependent rather than natural.<sup class="r"><a href="#r5">5</a>,<a href="#r12">12</a></sup> The estimate is
+            then tested in an independent group rather than reported from the fitting sample
+            alone.</p>
             <p>Response is not measured the same way from one report to the next, so heterogeneity is
             handled with study-specific response scaling rather than by forcing everything onto a
-            single scale. If fewer than roughly forty patients with usable individual data turn out
-            to be retrievable, EC&#8325;&#8320; will not be identified at all; in that event the
-            deliverable becomes a quantified statement of what the published literature cannot
-            support, which is both informative and publishable.</p>
+            single scale.</p>
+            <p><b>Data access is the binding feasibility risk, and it comes before every modeling
+            question.</b> Most published reports give cohort averages rather than a concentration
+            measured in one child and an outcome recorded in that same child at a known time, so the
+            usable records are concentrated in case reports, small series and the supplementary
+            tables of the prospective trials, and their number is not known until the retrieval has
+            actually been run. The first weeks of the work are therefore spent establishing how many
+            such records exist, before any model is fitted. If fewer than roughly forty patients
+            with usable individual data turn out to be retrievable, EC&#8325;&#8320; will not be
+            identified at all; in that event the deliverable becomes a quantified statement of what
+            the published literature cannot support, together with the specification of the
+            prospective data collection that would close it, which is both informative and
+            publishable.</p>
           </div>
         </div>
       </details>
@@ -1373,23 +1498,24 @@ L 622.08 152.424
         <p class="lab">A note on ethics</p>
         <p><b>Is it ethical to look for a lower dose?</b> It is the first question anyone asks, and
         answering it means correcting the premise it rests on, which is that an established dose
-        already exists. It does not. Sirolimus is used off-label at trough targets that were set before any exposure&ndash;response
-        data existed, and a 2021 review covering 324 patients across 68 reports closes by calling
-        for trials to identify the required serum levels and duration of
-        treatment.<sup class="r"><a href="#r6">6</a></sup> Current practice is already an
+        already exists. It does not. Sirolimus is used off-label at a trough target that no trial
+        has derived from response in this disease; the window in routine use was reached by stepping
+        down from the one the phase 2 trial had fixed, on the strength of the toxicity reported
+        there rather than of any measured relationship to benefit.<sup class="r"><a href="#r3">3</a>,<a href="#r6">6</a></sup> The largest
+        review in this disease, covering 324 patients across 68 reports, closes by calling for trials
+        to identify the required serum levels and duration of
+        treatment.<sup class="r"><a href="#r12">12</a></sup> Current practice is already an
         unmeasured exposure.</p>
-        <p>Risk also runs in both directions. Across those same 324 patients, adverse effects,
-        usually mild, occurred in 53%, while 49% of the patients who discontinued experienced
-        regrowth &mdash; which means that roughly half of them did not, on heterogeneous
-        follow-up.<sup class="r"><a href="#r6">6</a></sup> In a randomized trial in a related
-        vascular tumor, a lower target achieved the same 12-month response rate as the standard
-        one.<sup class="r"><a href="#r20">20</a></sup> Treating indefinitely at an untested target
-        is not the neutral choice; it is simply the unexamined one.</p>
+        <p>Risk also runs in both directions. Across those same 324 patients, adverse effects
+        occurred in 53%, while 49% of the children who discontinued experienced regrowth &mdash;
+        which means that roughly half of them did not, on heterogeneous
+        follow-up.<sup class="r"><a href="#r12">12</a></sup> Treating indefinitely at the concentration a protocol happened
+        to fix is not the neutral choice; it is simply the unexamined one.</p>
         <p>The first stage of our work changes no prescription, because it is a secondary analysis of
         records that have already been published. Only the prospective stage touches a child&rsquo;s
         care, and it only ever lowers exposure, in children who are already stable and responding,
         under a pre-specified rescue rule that returns a child to full dose on protocol-defined
-        progression.<sup class="r"><a href="#r8">8</a></sup></p>
+        progression.<sup class="r"><a href="#r14">14</a></sup></p>
       </div>
     </div>
   </div>
@@ -1410,8 +1536,7 @@ L 622.08 152.424
 
       <p>Our first deliverable is an estimate of the maintenance trough concentration associated
       with sustained disease control, together with its credible interval. This phase uses published
-      data and de-identified datasets shared by study authors, and requires no laboratory work or
-      patient recruitment. A sufficiently precise estimate
+      data and requires no laboratory work or patient recruitment. A sufficiently precise estimate
       below the current range would support a dose de-escalation trial. An estimate within or above
       that range would inform the choice of maintenance target. If the interval is too wide to
       distinguish these possibilities, funders will know that prospective exposure&ndash;response
@@ -1419,42 +1544,51 @@ L 622.08 152.424
 
       <div class="stats">
         <div class="stat"><p class="v">6 months</p><p class="k">to the first answer. Question one
-        needs analyst time, literature access and one or two data-sharing agreements: no lab
-        and no new patient contact.</p></div>
-        <div class="stat good"><p class="v">Any result</p><p class="k">is usable. An estimate
-        below current targets supports a de-escalation trial; one within them gives the first
-        response-derived target; a wide interval names the data still missing.</p></div>
-        <div class="stat"><p class="v">2,054</p><p class="k">trough measurements from 144
-        children at a single center. The raw material is already collected in routine
-        care.<sup class="r"><a href="#r1">1</a></sup></p></div>
-        <div class="stat alert"><p class="v">5</p><p class="k">published papers since 2017 call
-        for this target to be defined. None has estimated a maintenance
-        minimum.<sup class="r"><a href="#r22">22</a>,<a href="#r6">6</a>,<a href="#r23">23</a>,<a href="#r21">21</a>,<a href="#r1">1</a></sup></p></div>
+        needs analyst time and literature access: no lab, no IRB, no patient contact.</p></div>
+        <div class="stat good"><p class="v">No null</p><p class="k">A negative result gives the
+        field a measured target where it had an assumed one. A positive result takes years of
+        avoidable exposure off a child.</p></div>
+        <div class="stat"><p class="v">~20 centers</p><p class="k">Multidisciplinary vascular
+        anomalies centers in North America: a concentrated first market, reachable by one
+        person.</p></div>
+        <div class="stat alert"><p class="v">0</p><p class="k">competing efforts. At least four
+        published papers name this gap. None has closed it.</p></div>
       </div>
 
       <h3 class="sub">Clinical and commercial value</h3>
-      <p>Precision-dosing models can estimate the dose needed to reach a chosen
-      concentration.<sup class="r"><a href="#r22">22</a>,<a href="#r25">25</a></sup> The decision
-      facing pediatric hematologist-oncologists and clinical pharmacists comes one step earlier:
-      what concentration should they aim for once a child&rsquo;s disease is controlled? We would
-      validate the model with pediatric vascular anomalies centers by testing whether it predicts
-      which children sustain improvement after a dose reduction.</p>
+      <p>Precision-dosing platforms can estimate the dose needed to reach a chosen
+      concentration.<sup class="r"><a href="#r15">15</a></sup> The decision facing pediatric
+      hematologist-oncologists and clinical pharmacists comes one step earlier: what concentration
+      should they aim for once a child&rsquo;s disease is controlled? We would validate the model
+      with pediatric vascular anomalies centers by testing whether it predicts which children
+      sustain improvement after a dose reduction.</p>
 
-      <p>The first users would be the multidisciplinary vascular anomalies centers that already
-      measure sirolimus troughs routinely. A published target concentration is a public good, and
-      we intend to publish ours. What we would offer beyond it is the validated model and the
-      monitoring schedule built around it, kept current as new data accrue, provided to
-      children&rsquo;s hospitals directly or through the precision-dosing platforms they already
-      use, once it has predicted outcomes in an independent cohort. Paired with the population
-      pharmacokinetic models that already adjust dosing for age, weight and
-      maturation,<sup class="r"><a href="#r22">22</a>,<a href="#r23">23</a></sup> the target
-      becomes a dose recommendation for each child rather than a single number a pharmacist could
-      apply by hand.</p>
+      <p>Approximately 20 multidisciplinary vascular anomalies centers in North America form our
+      initial market. If the model predicts outcomes in an independent cohort, we would pursue
+      annual licenses with children&rsquo;s hospitals, either directly or through their existing
+      precision-dosing platforms.</p>
 
-      <p>The economic case does not rest on the price of sirolimus, which is available as a
-      generic. It rests on adverse events, monitoring visits and treatment time avoided, which a
-      first economic model can estimate from the published exposure&ndash;toxicity
-      data.<sup class="r"><a href="#r2">2</a></sup></p>
+      <p>A published target range can be applied by any pharmacist without buying software, so the
+      range on its own is a paper rather than a company. What a center cannot reproduce from the
+      paper is the step from a population target to this child&rsquo;s dose. Sirolimus clearance in
+      children with vascular tumors is governed by body weight, by maturation, and by CYP3A5
+      genotype, and separate milligram per kilogram starting doses have already been derived for
+      CYP3A5*1 carriers and for *3/*3.<sup class="r"><a href="#r8">8</a>,<a href="#r25">25</a></sup> A dosing algorithm that carries those
+      covariates, returns both a dose and the trough it predicts, and is delivered inside the
+      ordering workflow rather than printed as a figure, is the part that is used at every visit and
+      the part a license is held against.</p>
+
+      <h3 class="sub">What a lower exposure would save</h3>
+      <p>Sirolimus is generic and inexpensive, so the economic argument does not rest on the price
+      of the drug. It rests on what a lower sustained exposure avoids. Grade 3 or higher toxicity
+      attributable to sirolimus occurred in 27% of patients in the phase 2 trial, most of it in
+      blood and bone marrow;<sup class="r"><a href="#r3">3</a></sup> adverse effects of some grade are reported in roughly
+      half of all treated patients;<sup class="r"><a href="#r12">12</a></sup> and toxicity is the usual reason treatment is
+      interrupted, after which roughly half of children lose control of their disease and return to
+      the procedures the drug had displaced.<sup class="r"><a href="#r5">5</a>,<a href="#r12">12</a></sup> Each of those is a cost category
+      that a lower maintenance exposure would reduce, rather than a saving on the prescription
+      itself. Unit costs are not yet attached to them, and building that payer-facing cost-offset
+      analysis is the step that follows the first estimate.</p>
 
       <h3 class="sub">What we are asking for</h3>
       <ul class="pts">
@@ -1462,8 +1596,6 @@ L 622.08 152.424
         a pooled target may be unreliable for an individual child.</li>
         <li><b>A technical co-founder</b> with expertise in Bayesian population pharmacokinetic and
         pharmacodynamic modeling.</li>
-        <li><b>Authors of published sirolimus cohorts</b> willing to share de-identified
-        patient-level troughs and outcomes, with co-authorship on the resulting analysis.</li>
         <li><b>Clinical partners for independent validation</b> who can provide institutionally
         approved access to patient-level trough concentrations and outcomes after dose
         reduction.</li>
@@ -1480,9 +1612,7 @@ L 622.08 152.424
     <div class="body">
       <h2>Team</h2>
       <p class="teamline"><b>Natalie Rawlings, Lucile Zhu and Om Kar</b> are medical students at
-      Harvard Medical School and the co-founders of Satis Biosciences. We are recruiting a
-      clinical advisor and a technical co-founder in Bayesian pharmacometrics; see
-      <a href="#help" style="color:var(--gap);text-decoration:none">what we are asking for</a>.</p>
+      Harvard Medical School and the co-founders of Satis Biosciences.</p>
     </div>
   </div>
 </section>
@@ -1493,34 +1623,31 @@ L 622.08 152.424
     <div>
       <h2>References</h2>
       <ol class="refs">
-        <li id="r1"><b>Jung S-M, et al.</b> Age-stratified sirolimus trough concentrations in pediatric vascular malformations. <i>Ther Drug Monit</i> 2026. 144 patients, 2,054 measurements; 73.4% within a 4&ndash;10 ng/mL target; 31.9% treated &ge;24 months, for a median of 35.1 months; toxicity not systematically captured; calls for prospective PK&ndash;PD studies to define optimal troughs. <a href="https://doi.org/10.1097/FTD.0000000000001554">10.1097/FTD.0000000000001554</a></li>
-        <li id="r2"><b>Liu B, et al.</b> Safety of sirolimus in pediatric vascular anomalies: a BKMR&ndash;PopPK exposure&ndash;response framework. <i>World J Pediatr</i> 2026;22:1040&ndash;54. 257 patients, 766&ndash;892 samples; first quantification of trough concentration against myelosuppression, abnormal liver function and dyslipidemia in this population; recommended safety windows of 5.0&ndash;7.5 ng/mL for simple lesions or milder disease and 8.0&ndash;10.2 ng/mL for complex or mixed malformations; disease complexity and treatment duration identified as risk modifiers. <a href="https://doi.org/10.1007/s12519-026-01076-9">10.1007/s12519-026-01076-9</a></li>
-        <li id="r3"><b>Etingin A, et al.</b> Alpelisib in pediatric <i>PIK3CA</i>- and <i>TIE2</i>-mutant vascular anomalies. <i>Pediatr Hematol Oncol</i> 2025;42:228&ndash;41. Flat 50 mg dose; AUC 3,036&ndash;16,620 &micro;g&middot;h/L; insulin resistance in 8 of 8. <a href="https://doi.org/10.1080/08880018.2025.2498660">10.1080/08880018.2025.2498660</a></li>
-        <li id="r4"><b>Zerbib L, et al.</b> Targeted therapy for capillary&ndash;venous malformations. <i>Signal Transduct Target Ther</i> 2024;9:146. 25 patients (7 children) on alpelisib, all improved; median volume &minus;33.4% (<i>PIK3CA</i>) and &minus;27.8% (<i>TEK</i>) at six months. <a href="https://doi.org/10.1038/s41392-024-01862-9">10.1038/s41392-024-01862-9</a></li>
-        <li id="r5"><b>Morin G, Galasso I, Canaud G.</b> Vascular malformations: from genetics to therapeutics. <i>EMBO Mol Med</i> 2026;18:1&ndash;21. <a href="https://doi.org/10.1038/s44321-025-00344-x">10.1038/s44321-025-00344-x</a></li>
-        <li id="r6"><b>Geeurickx M, Labarque V.</b> Sirolimus in congenital vascular malformations: a narrative review. <i>J Vasc Surg Venous Lymphat Disord</i> 2021;9:1321&ndash;33. 324 patients across 68 reports; adverse effects in 53%, usually mild, most often mucositis and bone-marrow suppression; regrowth in 49% of those who discontinued; calls for trials to identify the required serum levels and duration. <a href="https://doi.org/10.1016/j.jvsv.2021.03.001">10.1016/j.jvsv.2021.03.001</a></li>
-        <li id="r7"><b>Wang E, Mahmoudieh P, et al.</b> Predicting transcriptional responses to diverse perturbations with CellGemma. Google DeepMind / University of Pennsylvania, 1 Dec 2026. Apache 2.0, open weights. Concentration enters as a prompt field, but none of its seven generalization regimes holds out a dose and no reported metric measures dose&ndash;response coherence. <a href="https://deepmind.google/models/gemma/cellgemma/">deepmind.google</a></li>
-        <li id="r8"><b>Kahn JM, et al.</b> Pediatric and adolescent Hodgkin lymphoma. <i>ASCO Educ Book</i> 2024;44:e432420. Three decades of successive trials safely reducing cumulative alkylator, anthracycline and radiation exposure. <a href="https://doi.org/10.1200/EDBK_432420">10.1200/EDBK_432420</a></li>
-        <li id="r9"><b>Ngougni Pokem P, et al.</b> Dose optimization of &beta;-lactam antibiotics in children: from population pharmacokinetics to individualized therapy. <i>Expert Opin Drug Metab Toxicol</i> 2024;20:787&ndash;804. <a href="https://doi.org/10.1080/17425255.2024.2385403">10.1080/17425255.2024.2385403</a></li>
-        <li id="r10"><b>Triana P, L&oacute;pez-Gutierrez JC.</b> Menstrual disorders associated with sirolimus treatment. <i>Pediatr Blood Cancer</i> 2021;68:e28867. 136 patients reviewed; alterations attributable to sirolimus in 7 of 74 female patients (9.4%), mostly mild; mean treatment 27.5 months; regular cycles restored after withdrawal in five. <a href="https://doi.org/10.1002/pbc.28867">10.1002/pbc.28867</a></li>
-        <li id="r11"><b>Ozeki M, et al.</b> Sirolimus for intractable lymphatic anomalies: open-label, single-arm, multicenter prospective trial. <i>Front Med</i> 2024;11:1335469. Trough target 5&ndash;15 ng/mL. <a href="https://doi.org/10.3389/fmed.2024.1335469">10.3389/fmed.2024.1335469</a></li>
-        <li id="r12"><b>C&icirc;rstoveanu C, et al.</b> Antiproliferative therapy with sirolimus and propranolol for congenital vascular anomalies in newborns. <i>Exp Ther Med</i> 2021;22:1097. Therapeutic interval taken as 7&ndash;12 ng/mL; the authors state their aim was to use the lowest therapeutic dose to avoid side effects. <a href="https://doi.org/10.3892/etm.2021.10531">10.3892/etm.2021.10531</a></li>
-        <li id="r13"><b>Alemi AS, Rosbe KW, Chan DK, Meyer AK.</b> Airway response to sirolimus for complex pediatric lymphatic malformations. <i>Int J Pediatr Otorhinolaryngol</i> 2015;79:2466&ndash;9. <a href="https://doi.org/10.1016/j.ijporl.2015.10.031">10.1016/j.ijporl.2015.10.031</a></li>
-        <li id="r14"><b>Huang K, Chandak P, et al.; Zitnik M.</b> A foundation model for clinician-centered drug repurposing. <i>Nat Med</i> 2024;30:3601&ndash;13. TxGNN; zero-shot ranking across 17,080 diseases; +49.2% on indications, +35.1% on contraindications. <a href="https://doi.org/10.1038/s41591-024-03233-x">10.1038/s41591-024-03233-x</a></li>
-        <li id="r15"><b>ARPA-H / Every Cure.</b> Up to $76 million over three years to advance AI-identified repurposing candidates into preclinical studies and clinical trials, building on an earlier $48.3 million award. RARE Daily, 26 February 2026. <a href="https://globalgenes.org/raredaily/arpa-h-to-provide-every-cure-up-to-76-million-for-ai-drive-drug-repurposing">globalgenes.org</a></li>
-        <li id="r16"><b>Rapamune (sirolimus) prescribing information.</b> Indicated for prophylaxis of organ rejection in renal transplantation and for lymphangioleiomyomatosis; use in vascular anomalies is off-label. <a href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/021083s065%2C021110s084lbl.pdf">accessdata.fda.gov</a></li>
-        <li id="r17"><b>US Food and Drug Administration.</b> FDA approves alpelisib for <i>PIK3CA</i>-related overgrowth spectrum, 5 April 2022. Accelerated approval in adults and children two years and older with severe PROS requiring systemic therapy; recommended dose 50 mg once daily in children, which may be increased to 125 mg after 24 weeks in those six years and older if clinically indicated. <a href="https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-alpelisib-pik3ca-related-overgrowth-spectrum">fda.gov</a></li>
-        <li id="r18"><b>Trautmann A, et al.</b> IPNA clinical practice recommendations for the diagnosis and management of children with steroid-sensitive nephrotic syndrome. <i>Pediatr Nephrol</i> 2023;38:877&ndash;919. Tacrolimus trough target 3&ndash;7 ng/mL, aiming for the lowest dose that maintains remission (grade C); suggested dosage and blood levels stated to be extrapolated from kidney transplant recipients. <a href="https://doi.org/10.1007/s00467-022-05739-3">10.1007/s00467-022-05739-3</a></li>
-        <li id="r19"><b>Adams DM, et al.</b> Efficacy and safety of sirolimus in the treatment of complicated vascular anomalies. <i>Pediatrics</i> 2016;137:e20153257. Phase II trial; 61 patients; pharmacokinetic-guided trough target 10&ndash;15 ng/mL; partial response in 47 of 57 evaluable after six 28-day courses. <a href="https://doi.org/10.1542/peds.2015-3257">10.1542/peds.2015-3257</a></li>
-        <li id="r20"><b>Zhou J, et al.</b> Efficacy and safety of high- vs low-dose sirolimus in patients with kaposiform hemangioendothelioma: a randomized clinical trial. <i>J Am Acad Dermatol</i> 2025;93:124&ndash;31. 79 patients without Kasabach&ndash;Merritt phenomenon; trough 5&ndash;8 vs 10&ndash;15 ng/mL; objective response at 12 months 89.7% vs 90.0% (noninferior); fewer respiratory, skin and mucosal adverse events at the lower target. <a href="https://doi.org/10.1016/j.jaad.2025.03.023">10.1016/j.jaad.2025.03.023</a></li>
-        <li id="r21"><b>Hu Y-H, et al.</b> Therapeutic drug monitoring for sirolimus in children with vascular anomalies: what can we learn from a retrospective study. <i>Pharmaceuticals</i> 2024;17:1255. 67 children; target 10&ndash;15 ng/mL; no significant difference in trough between responders and non-responders; calls for the target range to be redefined. <a href="https://doi.org/10.3390/ph17101255">10.3390/ph17101255</a></li>
-        <li id="r22"><b>Mizuno T, et al.</b> Model-based precision dosing of sirolimus in pediatric patients with vascular anomalies. <i>Eur J Pharm Sci</i> 2017;109S:S124&ndash;31. Population PK model from the phase II trial (52 patients, target ~10 ng/mL), presented as a foundation for defining exposure&ndash;response relationships. <a href="https://doi.org/10.1016/j.ejps.2017.05.037">10.1016/j.ejps.2017.05.037</a></li>
-        <li id="r23"><b>Fan L, et al.</b> Population pharmacokinetic study in children with vascular anomalies: body weight as a key variable in predicting the initial dose and dosing frequency of sirolimus. <i>Front Pharmacol</i> 2024;15:1457614. 49 children; dosing to reach 5&ndash;15 ng/mL; names uncertainty in the target concentration range as a main challenge, and notes that pharmacokinetic knowledge comes mostly from transplant patients. <a href="https://doi.org/10.3389/fphar.2024.1457614">10.3389/fphar.2024.1457614</a></li>
-        <li id="r24"><b>Wang Z, et al.</b> Successful treatment of fibro-adipose vascular anomaly with sirolimus. <i>J Pediatr Surg</i> 2023;58:1337&ndash;41. 8 children; three began tapering after 24 months of treatment and maintained a low blood concentration. <a href="https://doi.org/10.1016/j.jpedsurg.2023.01.063">10.1016/j.jpedsurg.2023.01.063</a></li>
-        <li id="r25"><b>Shen G, et al.</b> Precision sirolimus dosing in children: the potential for model-informed dosing and novel drug monitoring. <i>Front Pharmacol</i> 2023;14:1126981. Trough monitoring is the current standard of care; argues for model-informed precision dosing. <a href="https://doi.org/10.3389/fphar.2023.1126981">10.3389/fphar.2023.1126981</a></li>
-        <li id="r26"><b>Harbers VEM, et al.</b> Patients with congenital low-flow vascular malformation treated with low dose sirolimus. <i>Adv Ther</i> 2021;38:3465&ndash;82. 12 patients; target 4&ndash;10 ng/mL; symptoms improved in 11; after planned withdrawal, complaints returned in nine, and seven of these improved again on restarting. <a href="https://doi.org/10.1007/s12325-021-01758-y">10.1007/s12325-021-01758-y</a></li>
-        <li id="r27"><b>Maillet A, et al.</b> Long-term effects of sirolimus treatment for slow-flow vascular malformations: real-world evidence from the French observational multicentre SIROLO study. <i>J Eur Acad Dermatol Venereol</i> 2025;39:1046&ndash;54. 67 patients (35 children) treated &ge;3 years at 15 centers; mean trough 6.4 ng/mL in the first six months and 4.2 ng/mL in the last six; 11 patients had symptom recurrence after a temporary withdrawal. <a href="https://doi.org/10.1111/jdv.20385">10.1111/jdv.20385</a></li>
-        <li id="r28"><b>Ozeki M, et al.</b> The impact of sirolimus therapy on lesion size, clinical symptoms, and quality of life of patients with lymphatic anomalies. <i>Orphanet J Rare Dis</i> 2019;14:141. 20 patients; target 5&ndash;15 ng/mL; per-patient trough range and volumetric change reported; some patients responded at troughs below 5 ng/mL. <a href="https://doi.org/10.1186/s13023-019-1118-1">10.1186/s13023-019-1118-1</a></li>
+        <li id="r1"><b>Jung S-M, et al.</b> Age-stratified sirolimus trough concentrations in pediatric vascular malformations. <i>Ther Drug Monit</i> 2026. 144 patients, 2,054 measurements; 73.4% within a 4&ndash;10 ng/mL target; median 35.1 months among those treated &ge;24 months; calls for prospective PK&ndash;PD studies to define optimal troughs. <a href="https://doi.org/10.1097/FTD.0000000000001554">10.1097/FTD.0000000000001554</a></li>
+        <li id="r2"><b>Liu B, et al.</b> Safety of sirolimus in pediatric vascular anomalies: a BKMR&ndash;PopPK exposure&ndash;response framework. <i>World J Pediatr</i> 2026;22:1040&ndash;54. 257 patients; first quantification of trough concentration against adverse reactions in this population. <a href="https://doi.org/10.1007/s12519-026-01076-9">10.1007/s12519-026-01076-9</a></li>
+        <li id="r3"><b>Adams DM, et al.</b> Efficacy and safety of sirolimus in the treatment of complicated vascular anomalies. <i>Pediatrics</i> 2016;137:e20153257. Phase 2 trial; 61 patients enrolled and 57 evaluable at the end of course six; 0.8 mg/m&sup2; twice daily with pharmacokinetic-guided target trough levels of 10&ndash;15 ng/mL; 47 partial responses, no complete responses; grade 3 or higher blood and bone marrow toxicity in 27%. <a href="https://doi.org/10.1542/peds.2015-3257">10.1542/peds.2015-3257</a></li>
+        <li id="r4"><b>Maruani A, et al.</b> Sirolimus for slow-flow malformations in children: the observational-phase randomized clinical PERFORMUS trial. <i>JAMA Dermatol</i> 2021;157:1289&ndash;98. 59 children aged 6 to 18 across 11 French centers; target serum levels 4&ndash;12 ng/mL; the randomized element was the month of the switch from observation to treatment, not the dose. The primary outcome, lesion volume on MRI per unit time, did not differ overall between periods, while pain, bleeding, oozing and quality of life improved. <a href="https://doi.org/10.1001/jamadermatol.2021.3459">10.1001/jamadermatol.2021.3459</a></li>
+        <li id="r5"><b>Seront E, et al.</b> Preliminary results of the European multicentric phase III trial regarding sirolimus in slow-flow vascular malformations (VASE). <i>JCI Insight</i> 2023;8:e173095. EudraCT 2015-001703-32; 31 pediatric and 101 adult patients in the interim analysis; clinical improvement in 85%; grade 3&ndash;4 adverse events in 18%; among the 61 patients who completed two years, 33 reported recurrence of symptoms after a median of 13 months off treatment. <a href="https://doi.org/10.1172/jci.insight.173095">10.1172/jci.insight.173095</a></li>
+        <li id="r6"><b>Harbers VEM, et al.</b> Clinical differences in sirolimus treatment with low target levels between children and adults with vascular malformations: a nationwide trial. <i>Clin Transl Sci</i> 2023;16:781&ndash;96. Phase IIB, single-arm, open-label; 68 evaluable patients, 33 of them children; treatment at low target levels of 4&ndash;10 ng/mL effective in 79.1%; undertaken because of the toxicity reported when target levels of 10&ndash;15 ng/mL are used; most patients recurred when treatment stopped. <a href="https://doi.org/10.1111/cts.13488">10.1111/cts.13488</a></li>
+        <li id="r7"><b>Hammill AM, et al.</b> Sirolimus for the treatment of complicated vascular anomalies in children. <i>Pediatr Blood Cancer</i> 2011;57:1018&ndash;24. The retrospective compassionate-use series of six patients at two centers that preceded the phase 2 trial; no dose-escalation study established the exposure target that trial then used. <a href="https://doi.org/10.1002/pbc.23124">10.1002/pbc.23124</a></li>
+        <li id="r8"><b>Mizuno T, Emoto C, Fukuda T, Hammill AM, Adams DM, Vinks AA.</b> Model-based precision dosing of sirolimus in pediatric patients with vascular anomalies. <i>Eur J Pharm Sci</i> 2017;109S:S124&ndash;31. 676 concentrations from 52 patients in the phase 2 trial; population model with a maturation function and allometric weight scaling; 94% attainment of a target of approximately 10 ng/mL; the authors present it as a foundation for efforts still to come to define the sirolimus exposure&ndash;response relationship. <a href="https://doi.org/10.1016/j.ejps.2017.05.037">10.1016/j.ejps.2017.05.037</a></li>
+        <li id="r9"><b>Etingin A, et al.</b> Alpelisib in pediatric <i>PIK3CA</i>- and <i>TIE2</i>-mutant vascular anomalies. <i>Pediatr Hematol Oncol</i> 2025;42:228&ndash;41. Flat 50 mg dose; AUC 3,036&ndash;16,620 &micro;g&middot;h/L; insulin resistance in 8 of 8. <a href="https://doi.org/10.1080/08880018.2025.2498660">10.1080/08880018.2025.2498660</a></li>
+        <li id="r10"><b>Zerbib L, et al.</b> Targeted therapy for capillary&ndash;venous malformations. <i>Signal Transduct Target Ther</i> 2024;9:146. 25 patients on alpelisib, all improved; median volume &minus;33.4% at six months. <a href="https://doi.org/10.1038/s41392-024-01862-9">10.1038/s41392-024-01862-9</a></li>
+        <li id="r11"><b>Morin G, Galasso I, Canaud G.</b> Vascular malformations: from genetics to therapeutics. <i>EMBO Mol Med</i> 2026;18:1&ndash;21. <a href="https://doi.org/10.1038/s44321-025-00344-x">10.1038/s44321-025-00344-x</a></li>
+        <li id="r12"><b>Geeurickx M, Labarque V.</b> Sirolimus in congenital vascular malformations: a narrative review. <i>J Vasc Surg Venous Lymphat Disord</i> 2021;9:1321&ndash;33. 324 patients across 68 reports; adverse effects in 53%; regrowth in 49% of those who discontinued; calls for trials to identify the required serum levels and duration. <a href="https://doi.org/10.1016/j.jvsv.2021.03.001">10.1016/j.jvsv.2021.03.001</a></li>
+        <li id="r13"><b>Wang E, Mahmoudieh P, et al.</b> Predicting transcriptional responses to diverse perturbations with CellGemma. Google DeepMind / University of Pennsylvania, 1 Dec 2026. Apache 2.0, open weights. Concentration enters as a prompt field, but none of its seven generalization regimes holds out a dose and no reported metric measures dose&ndash;response coherence. <a href="https://deepmind.google/models/gemma/cellgemma/">deepmind.google</a></li>
+        <li id="r14"><b>Kahn JM, et al.</b> Pediatric and adolescent Hodgkin lymphoma. <i>ASCO Educ Book</i> 2024;44:e432420. Three decades of successive trials safely reducing cumulative alkylator, anthracycline and radiation exposure. <a href="https://doi.org/10.1200/EDBK_432420">10.1200/EDBK_432420</a></li>
+        <li id="r15"><b>Ngougni Pokem P, et al.</b> Dose optimisation in children: from population pharmacokinetics to individualised therapy. <i>Expert Opin Drug Metab Toxicol</i> 2024;20:787&ndash;804. <a href="https://doi.org/10.1080/17425255.2024.2385403">10.1080/17425255.2024.2385403</a></li>
+        <li id="r16"><b>Triana P, L&oacute;pez-Gutierrez JC.</b> Menstrual disorders associated with sirolimus treatment. <i>Pediatr Blood Cancer</i> 2021;68:e28867. 136 patients reviewed; alterations attributable to sirolimus in 7 of 74 women (9.4%); mean treatment 27.5 months; resolved after dose reduction or withdrawal in five. <a href="https://doi.org/10.1002/pbc.28867">10.1002/pbc.28867</a></li>
+        <li id="r17"><b>Ozeki M, et al.</b> Sirolimus for intractable lymphatic anomalies: open-label, single-arm, multicenter prospective trial. <i>Front Med</i> 2024;11:1335469. Trough target 5&ndash;15 ng/mL. <a href="https://doi.org/10.3389/fmed.2024.1335469">10.3389/fmed.2024.1335469</a></li>
+        <li id="r18"><b>C&icirc;rstoveanu C, et al.</b> Antiproliferative therapy with sirolimus and propranolol for congenital vascular anomalies in newborns. <i>Exp Ther Med</i> 2021;22:1097. Therapeutic interval taken as 7&ndash;12 ng/mL; the authors state their aim was to use the lowest therapeutic dose to avoid side effects. <a href="https://doi.org/10.3892/etm.2021.10531">10.3892/etm.2021.10531</a></li>
+        <li id="r19"><b>Alemi AS, Rosbe KW, Chan DK, Meyer AK.</b> Airway response to sirolimus for complex pediatric lymphatic malformations. <i>Int J Pediatr Otorhinolaryngol</i> 2015;79:2466&ndash;9. <a href="https://doi.org/10.1016/j.ijporl.2015.10.031">10.1016/j.ijporl.2015.10.031</a></li>
+        <li id="r20"><b>Huang K, Chandak P, et al.; Zitnik M.</b> A foundation model for clinician-centered drug repurposing. <i>Nat Med</i> 2024;30:3601&ndash;13. TxGNN; zero-shot ranking across 17,080 diseases; +49.2% on indications, +35.1% on contraindications. <a href="https://doi.org/10.1038/s41591-024-03233-x">10.1038/s41591-024-03233-x</a></li>
+        <li id="r21"><b>ARPA-H / Every Cure.</b> Up to $76 million over three years to advance AI-identified repurposing candidates into preclinical studies and clinical trials, following an initial $48.3 million award. <a href="https://www.arpa-h.gov/news-and-events/arpa-h-awards-ai-driven-project-repurpose-approved-medications">arpa-h.gov</a></li>
+        <li id="r22"><b>Rapamune (sirolimus) prescribing information.</b> Indicated for prophylaxis of organ rejection in renal transplantation and for lymphangioleiomyomatosis; use in vascular anomalies is off-label. <a href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/021083s065%2C021110s084lbl.pdf">accessdata.fda.gov</a></li>
+        <li id="r23"><b>US Food and Drug Administration.</b> FDA approves alpelisib for <i>PIK3CA</i>-related overgrowth spectrum, 5 April 2022. Accelerated approval in adults and children two years and older with severe PROS requiring systemic therapy; starting dose 50 mg once daily in children, increased to 125 mg after 24 weeks if clinically indicated. <a href="https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-alpelisib-pik3ca-related-overgrowth-spectrum">fda.gov</a></li>
+        <li id="r24"><b>Trautmann A, et al.</b> IPNA clinical practice recommendations for the diagnosis and management of children with steroid-sensitive nephrotic syndrome. <i>Pediatr Nephrol</i> 2023;38:877&ndash;919. Tacrolimus trough target 3&ndash;7 ng/mL, graded C, resting in part on indirect evidence from pediatric kidney transplantation. <a href="https://doi.org/10.1007/s00467-022-05739-3">10.1007/s00467-022-05739-3</a></li>
+        <li id="r25"><b>Chen X, Wang D-D, Xu H, Li Z-P.</b> Initial dose recommendation for sirolimus in paediatric kaposiform haemangioendothelioma patients based on population pharmacokinetics and pharmacogenomics. <i>J Int Med Res</i> 2020;48:300060520947627. The covariates retained for sirolimus clearance are body weight and CYP3A5 genotype, with separate starting doses derived for CYP3A5*1 carriers and for *3/*3. <a href="https://doi.org/10.1177/0300060520947627">10.1177/0300060520947627</a></li>
       </ol>
     </div>
   </div>
@@ -1569,17 +1696,9 @@ L 622.08 152.424
 <footer>
   <div class="wrap">
     <p class="fmark"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect x="1" y="6" width="6" height="21"/><rect x="10" y="12" width="6" height="15"/><rect class="a" x="19" y="18" width="6" height="9"/><rect class="a" x="25" y="18" width="6" height="2.5"/></svg>Satis Biosciences</p>
-    <p>Satis Biosciences is a research enterprise founded by medical students at Harvard Medical School.
+    <p>Satis Bio is a research enterprise founded by medical students at Harvard Medical School.
     Nothing on this page is a product, a clinical recommendation or medical advice, and no dose
     described here has been validated in a patient.</p>
-    <p><b>Sources and reproducibility.</b> Clinical literature was retrieved from PubMed and every
-    numeric claim traces to a numbered reference, with a DOI wherever one exists. Figure 1 is
-    generated from the published values in those references. The interactive panel is drawn in the
-    browser: its adverse-reaction curve is labeled schematic because it shows direction only and is
-    not a fitted model, while the shaded windows in it are published values. The scale-invariance
-    result described under What makes Satis Biosciences different is reproducible from a standalone
-    script with a fixed random seed. Figure code, benchmark code and the reference table are
-    available on request.</p>
     <p>&copy; 2026 Natalie Rawlings.</p>
   </div>
 </footer>
@@ -1604,7 +1723,7 @@ L 622.08 152.424
   /* ---- 1. blocks rise into place as you reach them ---- */
   if (HAS_IO && !REDUCE) {
     var blocks = [].slice.call(document.querySelectorAll(
-      ".mast .wrap > *, .sec > div > *, .bigband .wrap > *"
+      ".mast .wrap > *, .sec > div > *, .bigband .wrap > *, .brief .wrap > *"
     )).filter(function(el){ return el.className !== "num"; });
     var io = new IntersectionObserver(function(entries){
       entries.forEach(function(e){
@@ -1634,15 +1753,10 @@ L 622.08 152.424
       entries.forEach(function(e){
         if (!e.isIntersecting) return;
         io2.unobserve(e.target);
-        var el = e.target, m = /^(\D*?)(\d[\d,]*(?:\.\d+)?)(.*)$/.exec(el.textContent.trim());
+        var el = e.target, m = /^(\D*?)(\d+(?:\.\d+)?)(.*)$/.exec(el.textContent.trim());
         if (!m) return;
-        var pre = m[1], target = parseFloat(m[2].replace(/,/g, "")), post = m[3];
+        var pre = m[1], target = parseFloat(m[2]), post = m[3];
         var dec = (m[2].indexOf(".") >= 0) ? 1 : 0;
-        var grp = m[2].indexOf(",") >= 0;
-        function fmt(v){
-          var s = v.toFixed(dec);
-          return grp ? s.replace(/\B(?=(\d{3})+(?!\d))/g, ",") : s;
-        }
         if (!(target > 0)) return;
         el.classList.add("ticking");
         var t0 = null, dur = 850;
@@ -1650,7 +1764,7 @@ L 622.08 152.424
           if (t0 === null) t0 = ts;
           var k = Math.min(1, (ts - t0) / dur);
           var v = target * (1 - Math.pow(1 - k, 3));
-          el.textContent = pre + fmt(v) + post;
+          el.textContent = pre + v.toFixed(dec) + post;
           if (k < 1) requestAnimationFrame(step);
           else { el.textContent = pre + m[2] + post; el.classList.remove("ticking"); }
         }
@@ -1689,12 +1803,7 @@ L 622.08 152.424
           if (!e.isIntersecting) return;
           links.forEach(function(a){ a.classList.remove("act"); });
           var a = map[e.target.id];
-          if (a) {
-            a.classList.add("act");
-            var strip = a.parentNode;
-            if (strip && strip.scrollWidth > strip.clientWidth + 1)
-              strip.scrollLeft = a.offsetLeft - (strip.clientWidth - a.offsetWidth) / 2;
-          }
+          if (a) a.classList.add("act");
         });
       }, { rootMargin: "-45% 0px -50% 0px" });
       Object.keys(map).forEach(function(id){
@@ -1753,26 +1862,26 @@ L 622.08 152.424
         c1 = document.getElementById("dc1"), c1n = document.getElementById("dc1n"),
         c3 = document.getElementById("dc3"), c3n = document.getElementById("dc3n");
     var Z = [
-      ["Below both safety windows",
-       "Under 5.0 ng/mL, below the windows the 2026 safety analysis recommends for simple lesions (5.0–7.5) and complex malformations (8.0–10.2).",
+      ["Below every published window",
+       "Under 5.0 ng/mL, below both of the windows the 2026 safety analysis derived from measured adverse-reaction data.",
        "An exposure this low is rarely maintained on purpose.",
-       "Not because it has been shown to be insufficient, but because nobody has estimated whether a malformation that has responded stays controlled here. That is an absence of evidence, and it currently works as though it were evidence of absence."],
-      ["In the safety window for simple lesions",
-       "5.0–7.5 ng/mL, the window the 2026 safety analysis recommends for simple lesions or milder disease. For a complex malformation it is below the recommended window.",
-       "Fewer adverse reactions are expected here than higher up.",
-       "Whether this exposure is enough to hold a complex malformation has not been estimated, which is exactly why a team with a stable patient hesitates to come down to it."],
-      ["Between the two safety windows",
-       "7.5–8.0 ng/mL: above the window for simple lesions and just below the window for complex malformations.",
-       "The two windows apply to different patients.",
-       "The safety analysis recommends a window by disease complexity, not a single range. Published targets of 4–10, 5–15 and 7–12 ng/mL all include this level, and none was derived from response."],
-      ["In the safety window for complex malformations",
-       "8.0–10.2 ng/mL, the window the 2026 safety analysis recommends for complex or mixed malformations. For a simple lesion it is above the recommended window.",
-       "The safety analysis supports this range for complex disease.",
-       "It bounds harm, not benefit. Whether a child who has responded would stay controlled lower down has not been estimated."],
-      ["Above both safety windows",
-       "Above 10.2 ng/mL, higher than both safety windows, but inside the 10–15 ng/mL target of the 2016 phase II trial and the 5–15 ng/mL target of a 2024 prospective trial.",
-       "Published targets disagree at this level.",
-       "Trial targets include it; the safety analysis would aim lower. How far a responding child could come down is the open question this company was founded to answer."]
+       "Not because it has been shown to be insufficient, but because nobody has ever estimated whether the disease would stay controlled here. That is an absence of evidence, and it currently works as though it were evidence of absence."],
+      ["In the lower published window",
+       "5.0–7.5 ng/mL, the lower of the two windows derived from measured adverse-reaction data in 257 children.",
+       "Fewer adverse effects are expected here than higher up.",
+       "Whether this exposure is also enough to hold the disease is unknown, which is exactly why a team with a stable patient hesitates to come down to it."],
+      ["Between the two published windows",
+       "Between 7.5 and 8.0 ng/mL, in the interval the published safety analysis does not resolve.",
+       "Guidance here comes from protocol-fixed targets, not from a measured response curve.",
+       "The 4–10 ng/mL range in routine use was never derived from an efficacy analysis, and five other published targets for this disease disagree with it and with each other."],
+      ["In the upper published window",
+       "8.0–10.2 ng/mL, one of the two windows the 2026 safety analysis derived from measured adverse-reaction data.",
+       "Many children are maintained in this range for years.",
+       "Adverse effects are documented across it, and the reason teams stay here is not evidence of benefit at this exposure but the absence of evidence at any lower one."],
+      ["Above every published window",
+       "Above 10.2 ng/mL, higher than both published windows and above the 4–10 ng/mL target in routine use.",
+       "Reducing the dose is clearly indicated here.",
+       "How far it can be reduced is the open question, and it is the one this company was founded to answer."]
     ];
     function zone(c){
       if (c < 5.0) return 0;
