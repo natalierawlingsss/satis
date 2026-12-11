@@ -252,6 +252,11 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--ink);outline-off
 .bsplit li{font-size:1rem;line-height:1.55;margin:0 0 9px}
 .bsplit li:last-child{margin:0}
 .bcta{display:flex;flex-wrap:wrap;gap:11px;margin:0}
+.vnext{font-family:var(--mono);font-size:.76rem;line-height:1.9;letter-spacing:.02em;
+  color:var(--soft);max-width:none;margin:0 0 26px;padding:11px 0 0;
+  border-top:1px solid var(--rule-firm)}
+.vnext b{color:var(--gap);font-weight:500}
+.vnext span{color:var(--faint)}
 .bcard ul,.bsplit ul{margin:0;padding:0 0 0 17px}
 .bcard li{font-size:1rem;line-height:1.5;margin:0 0 10px}
 .bcard li:last-child{margin:0}
@@ -261,25 +266,6 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--ink);outline-off
 .bsplit .yes .bk{color:var(--known)}
 .brief .stats{margin:0 0 26px;border-color:var(--rule-firm);background:var(--rule-firm)}
 .brief .stat{background:#fff}
-.cov{background:#fff;border:1px solid var(--rule-firm);padding:18px 21px 19px;margin:0 0 26px}
-.covrow{display:grid;grid-template-columns:142px minmax(0,1fr);gap:0 14px;align-items:center;
-  margin:0 0 9px}
-.covrow:last-child{margin:0}
-.covlab{font-family:var(--ui);font-weight:650;font-size:.8rem;color:var(--ink)}
-.covtrack{position:relative;height:32px;border:1px solid var(--rule-firm);border-radius:2px;
-  overflow:hidden;background:repeating-linear-gradient(135deg,#fff 0 6px,var(--rule) 6px 7px)}
-.covfill{position:absolute;left:0;top:0;bottom:0;width:0;background:#e6eeea;
-  border-right:2px solid var(--known);animation:covgrow 2.4s cubic-bezier(.22,.9,.3,1) .4s forwards}
-@keyframes covgrow{to{width:100%}}
-.covtag{position:absolute;top:50%;transform:translateY(-50%);z-index:1;font-family:var(--mono);
-  font-size:.71rem;letter-spacing:.04em;left:12px;color:var(--known)}
-.covtag.alt{color:var(--gap);left:36px}
-.covq{position:absolute;left:13px;top:50%;transform:translateY(-50%);font-family:var(--ui);
-  font-weight:700;font-size:1.06rem;color:var(--gap);animation:qpulse 2.8s ease-in-out infinite}
-@media (max-width:640px){
-  .covrow{grid-template-columns:1fr;gap:5px}
-  .covlab{font-size:.76rem}
-}
 @media (max-width:860px){
   .brief{padding:42px 0 46px}
   .brief .bhead{display:block}
@@ -427,8 +413,6 @@ details.d[open] .dbody{animation:dIn .3s cubic-bezier(.22,.68,.3,1)}
   .dose #dq{animation:none;opacity:1}
   .waves path,.bgwaves path,.fwaves path{animation:none}
   .stat .v.ticking{animation:none}
-  .covfill{animation:none;width:100%}
-  .covq{animation:none}
   .stat:hover,.dcard:hover,details.d > summary:hover{transform:none}
   .nav .prog{transition:none}
 }
@@ -526,12 +510,18 @@ details.d[open] .dbody{animation:dIn .3s cubic-bezier(.22,.68,.3,1)}
     <p class="blab">In brief</p>
     <div class="bhead">
       <h2 class="vp">We are finding the lowest sirolimus blood level that keeps a child&rsquo;s
-      vascular malformation under control.</h2>
+      vascular malformation under control, then doing the same for every long-term childhood drug
+      dosed by assumption.</h2>
       <p class="vsub">Children stay on this drug for years, and the blood level that
       <b>causes side effects</b> was measured in 2026, while the level that is
       <b>enough to work</b> has never been measured. Until it is, nobody can tell a family how far
       the dose could safely come down.</p>
     </div>
+
+    <p class="vnext">Where it goes next &nbsp;<span>&middot;</span>&nbsp; <b>alpelisib</b> in
+    PIK3CA-related overgrowth &nbsp;<span>&middot;</span>&nbsp; <b>sirolimus</b> in Evans syndrome
+    &nbsp;<span>&middot;</span>&nbsp; <b>tacrolimus</b> in steroid-dependent nephrotic
+    syndrome<sup class="r"><a href="#r24">24</a></sup></p>
 
     <div class="stats">
       <div class="stat good"><p class="v">257</p><p class="k">children in the 2026 cohort that
@@ -542,20 +532,6 @@ details.d[open] .dbody{animation:dIn .3s cubic-bezier(.22,.68,.3,1)}
       ethics approval, no newly recruited patient.</p></div>
       <div class="stat"><p class="v">~20 centers</p><p class="k">multidisciplinary vascular
       anomalies programs in North America: the initial market.</p></div>
-    </div>
-
-    <div class="cov">
-      <p class="bk">How much of the dose&ndash;response relationship exists</p>
-      <div class="covrow">
-        <span class="covlab">Exposure&ndash;toxicity</span>
-        <div class="covtrack"><div class="covfill"></div>
-          <span class="covtag">quantified, 257 children, 2026</span></div>
-      </div>
-      <div class="covrow">
-        <span class="covlab">Exposure&ndash;efficacy</span>
-        <div class="covtrack"><span class="covq">?</span>
-          <span class="covtag alt">never estimated</span></div>
-      </div>
     </div>
 
     <div class="bgrid">
@@ -716,6 +692,25 @@ details.d[open] .dbody{animation:dIn .3s cubic-bezier(.22,.68,.3,1)}
         requires.</li>
       </ul>
 
+      <h3 class="step" id="peds">Why children&rsquo;s doses are the weak link</h3>
+
+      <p>Almost every drug a child takes for years was tested in adults first, and the dose a child
+      is given is reached by extrapolation rather than by a trial that measured what children
+      themselves need. The consequence is visible in three drugs within this one clinic. Sirolimus
+      is used in vascular anomalies off-label, at a trough target no trial derived from response in
+      the disease.<sup class="r"><a href="#r22">22</a></sup> Alpelisib is given to children as a flat 50 mg dose
+      regardless of weight, with no concentration target at all.<sup class="r"><a href="#r23">23</a></sup> The
+      international recommendation for tacrolimus in children with steroid-sensitive nephrotic
+      syndrome is graded C and rests in part on indirect evidence borrowed from pediatric kidney
+      transplantation.<sup class="r"><a href="#r24">24</a></sup></p>
+
+      <p>Children are also not small adults in the way an extrapolated dose assumes, because
+      clearance changes with body size and with maturation, and in children with vascular tumors it
+      changes with CYP3A5 genotype as well.<sup class="r"><a href="#r8">8</a>,<a href="#r15">15</a>,<a href="#r25">25</a></sup> <b>Satis Biosciences exists to
+      close that gap for the drugs children stay on longest, by replacing an inherited adult dose
+      with one estimated from measurements made in children, so that a child receives the least
+      exposure that still works rather than the most that can be tolerated.</b></p>
+
       <h3 class="step" id="stepin">Here&rsquo;s where we step in</h3>
 
       <p class="thesis">The first estimate requires no new patients and no laboratory. Published
@@ -862,21 +857,7 @@ details.d[open] .dbody{animation:dIn .3s cubic-bezier(.22,.68,.3,1)}
           <span class="figttl">Four published trough targets, one drug, one disease</span>
         </div>
         <div class="figbox">
-<svg class="mplfig" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 691.2 208.8" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:c2pa="http://c2pa.org/manifest">
- <metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpjMzgyMDUxYy00YjFiLTRkN2QtOTQzNi04ODE1NjdkYjJjYmYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaHh9MxineXjA9wnlkmTuZXEAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoyODlmMTc1OS04MWM4LTQ2MTMtOWFmNi0zN2QzMzUxODgxNzVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoZ7EgMPpOPQ7WHC8Xc1Q/ggAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggHOSoWnJirJ+ax3f1DBgN8Ns5Z2v0jUCrT0tExgrwBP+kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaO2FlQZIvCsrhJ9UyNc+OCcAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIFDfHskUK8HEj8vBLKxUqPH4G/U6qS96H4/a/nkt4rrTZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GQF5Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmMzODIwNTFjLTRiMWItNGQ3ZC05NDM2LTg4MTU2N2RiMmNiZi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmUxNmZhMDNmLTI1NzItNGUxMS1hNzM4LWRhZDBjMTM0ZWRhNnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAc5KhacmKsn5rHd/UMGA3w2zlna/SNQKtPS0TGCvAE/6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg+xN2rjiSlTfPfgnsb6PAoJVO2gX9x+uAfJK6/0ObDeyiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgglxx+O8NO751lChgS8/n7Y1veQQJY4pD+qHB5dJ2P/Bx0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQF0pt5Jumq1BsUlgkhdlfPB6OnO33GxeExL8/gyZOn+zsDKJVg6OfsOMZsvw3byyZBo2+vkduVmLHKkI/+tMufM=</c2pa:manifest>
-  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
-   <cc:Work>
-    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-08T21:24:16.848759</dc:date>
-    <dc:format>image/svg+xml</dc:format>
-    <dc:creator>
-     <cc:Agent>
-      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
-     </cc:Agent>
-    </dc:creator>
-   </cc:Work>
-  </rdf:RDF>
- </metadata>
+<svg class="mplfig" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 691.2 208.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <defs>
   <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
  </defs>
@@ -1718,7 +1699,10 @@ L 622.08 152.424
     described here has been validated in a patient.</p>
     <p><b>Sources and reproducibility.</b> Clinical literature was retrieved from PubMed and every
     numeric claim traces to a numbered reference with a DOI. Figure 1 is generated by a matplotlib
-    script from the published values in those references. The interactive panel is drawn in the
+    script from the published values in those references; the signed original of that figure, and
+    of every brand file, carries its Content Credentials provenance metadata and is published in
+    the <a href="https://github.com/natalierawlingsss/satis/tree/main/figures">repository</a>
+    alongside this page. The interactive panel is drawn in the
     browser: its adverse-reaction curve is labeled schematic because it shows direction only and is
     not a fitted model, while the shaded windows in it are published values. The scale-invariance
     result described under What makes Satis Biosciences different is reproducible from a standalone
